@@ -1,2 +1,0 @@
-wan ket qua: ('/tmp/gradio/6a71b47eeb3d8f3150a0e7e77c451f46d6eb249a582a43ea79bd30232ac50af4/tmphazobzzd.mp4', 2119145630) 65 giay
-ltx loi: AppError('You have exceeded your ZeroGPU quota (120s requested vs. 57s left). Try again in 23:58:55. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')

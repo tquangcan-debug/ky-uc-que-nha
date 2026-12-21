@@ -1,0 +1,106 @@
+name: Dung tap mien phi
+# Moi lan sua lenh/dung-tap.txt (moi dong 1 ten file trong tap-pov, vd tap-13) thi dung cac tap do.
+# Ket qua day len nhanh thanh-pham/<tap>/ (youtube.mp4, tiktok.mp4, thumb.jpg, khung hinh kiem tra).
+on:
+  push:
+    branches: [claude/project-thread-n5j6vv]
+    paths: ["lenh/dung-tap.txt"]
+permissions:
+  contents: write
+jobs:
+  chon:
+    runs-on: ubuntu-latest
+    outputs:
+      taps: ${{ steps.c.outputs.taps }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: echo "taps=$(grep -v '^#' lenh/dung-tap.txt | grep . | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin]))')" >> "$GITHUB_OUTPUT"
+  dung:
+    needs: chon
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        tap: ${{ fromJson(needs.chon.outputs.taps) }}
+    env:
+      TZ: Asia/Ho_Chi_Minh
+      IMAGE_PROVIDER: cloudflare
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-2-klein-4b"
+      CF_W: "768"
+      CF_H: "1344"
+      FONT_FILE: ${{ github.workspace }}/fonts/BeVietnamPro-SemiBold.ttf
+      FONT_NAME: Be Vietnam Pro SemiBold
+      MUSIC_DIR: ${{ github.workspace }}/music
+      SFX_DIR: ${{ github.workspace }}/sfx
+      IMG_CACHE: ${{ github.workspace }}/img-cache
+      TTS_VOICE: vi-VN-NamMinhNeural
+      TTS_RATE: "-12%"
+      TTS_PITCH: "-6Hz"
+      SFX_VOL: "0.8"
+      MUSIC_URL: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Evening%20Fall%20-%20Harp.mp3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cai cong cu
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q edge-tts transformers opencv-python-headless pillow numpy gradio_client
+          mkdir -p fonts music sfx img-cache
+          curl -sL -o fonts/BeVietnamPro-SemiBold.ttf https://github.com/google/fonts/raw/main/ofl/bevietnampro/BeVietnamPro-SemiBold.ttf
+          curl -fsL -o music/nhac.mp3 "$MUSIC_URL" || echo "khong tai duoc nhac"
+          get() { curl -fsL -o "sfx/$1.mp3" "https://bigsoundbank.com/UPLOAD/mp3/$2.mp3" && echo "sfx $1 ok" || echo "sfx $1 KHONG tai duoc"; }
+          get ga_gay 0283; get chim 0222; get nuoc 1302; get buoc_chan 3216; get cho_que 0869; get nen_lang_que 0097
+      - uses: actions/cache/restore@v4
+        with:
+          path: img-cache
+          key: img-${{ github.run_id }}-${{ matrix.tap }}
+          restore-keys: img-
+      - name: Anh (Cloudflare mien phi)
+        run: |
+          mkdir -p jobs/tap && cp tap-pov/${{ matrix.tap }}-*.json jobs/tap/script.json
+          ONLY_IMAGES=1 python3 scripts/pov.py jobs/tap || true
+          ls jobs/tap/images | wc -l
+      - name: Canh chuyen dong that (Wan 2.2 mien phi)
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python3 scripts/ai_motion.py jobs/tap
+      - name: Dung video
+        run: python3 scripts/pov.py jobs/tap | tee jobs/render.log
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: img-cache
+          key: img-${{ github.run_id }}-${{ matrix.tap }}
+      - name: Khung hinh kiem tra
+        run: |
+          d=jobs/tap; mkdir -p $d/khung
+          n=$(python3 -c "import json;print(len(json.load(open('$d/script.json'))['clips']))")
+          python3 - <<'PY'
+          import json,subprocess
+          d="jobs/tap"; sc=json.load(open(d+"/script.json"))
+          t=0
+          for i,c in enumerate(sc["clips"]):
+              s=float(c.get("seconds",sc.get("clip_seconds",5)))
+              subprocess.run(["ffmpeg","-v","error","-y","-ss",f"{t+s/2:.2f}","-i",d+"/youtube.mp4","-frames:v","1","-vf","scale=360:-2",f"{d}/khung/k{i:02d}.jpg"])
+              t+=s
+          PY
+          ffmpeg -v error -y -i $d/youtube.mp4 -af ebur128 -f null - 2>&1 | grep -A1 "Integrated" | tail -2 > $d/loudness.txt || true
+      - name: Day thanh pham len nhanh thanh-pham
+        run: |
+          d=jobs/tap; out=/tmp/out/${{ matrix.tap }}; mkdir -p $out
+          cp $d/youtube.mp4 $d/tiktok.mp4 $d/thumb.jpg $d/script.json jobs/render.log $d/loudness.txt $out/ ; cp -r $d/khung $out/
+          ls $d/motion > $out/motion.txt 2>/dev/null || true
+          git config user.name "dung-tap-bot"; git config user.email "actions@users.noreply.github.com"
+          for k in 1 2 3 4 5; do
+            rm -rf /tmp/tp && git clone -q --depth 1 -b thanh-pham "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/tp 2>/dev/null \
+              || { mkdir -p /tmp/tp && cd /tmp/tp && git init -q -b thanh-pham && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; cd -; }
+            rm -rf /tmp/tp/${{ matrix.tap }} && cp -r $out /tmp/tp/
+            cd /tmp/tp && git config user.name "dung-tap-bot" && git config user.email "actions@users.noreply.github.com"
+            git add -f -A && git commit -qm "Thanh pham ${{ matrix.tap }}" && git push -q origin thanh-pham && break
+            cd - ; sleep $((k*7))
+          done

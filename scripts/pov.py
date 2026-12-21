@@ -112,6 +112,17 @@ def render_clip(img_path, out, seconds, move, mock=False):
         raise SystemExit("ffmpeg loi khi ghi clip")
 
 
+def ai_clip(src, out, seconds):
+    """Clip video AI (vd Wan 2.2) -> khung 1080x1920, keo cham neu ngan, giu khung cuoi neu van thieu."""
+    ln = R.dur(src)
+    k = min(max(seconds / max(ln, 0.1), 1.0), 1.6)
+    look = ENV("LOOK", "noise=alls=3:allf=t,vignette=PI/7,eq=saturation=1.02:contrast=1.03,colorbalance=rs=0.02:bs=-0.02")
+    R.run(["ffmpeg", "-y", "-i", src, "-an", "-vf",
+           f"setpts={k:.3f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
+           f"tpad=stop_mode=clone:stop_duration={seconds:.2f},{look},format=yuv420p",
+           "-t", f"{seconds:.3f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+
+
 # ------------------------------------------------------------ chu tren man hinh
 BN = "\\N"
 def write_ass(path, banner, cues, end_q, total):
@@ -139,7 +150,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         L.append(f"Dialogue: 1,{R.ass_time(a)},{R.ass_time(b)},Cap,,0,0,0,,{{\\fad(180,180)}}{R.ass_escape(txt)}\n")
     if end_q:
         L.append(f"Dialogue: 2,{R.ass_time(total - END + 0.3)},{R.ass_time(total)},End,,0,0,0,,"
-                 f"{{\\fad(300,0)}}{R.ass_escape(end_q)}\\N\\N{{\\fs52\\c&HFFFFFF&}}{R.ass_escape(R.CHANNEL)} · 19h mỗi ngày\n")
+                 f"{{\\fad(300,0)}}{R.ass_escape(end_q)}\\N\\N{{\\fs52\\c&HFFFFFF&}}{R.ass_escape(R.CHANNEL)} · 12h và 19h mỗi ngày\n")
     open(path, "w", encoding="utf-8").write("".join(L))
 
 
@@ -173,10 +184,37 @@ def main():
                     os.makedirs(cache, exist_ok=True)
                     shutil.copy(img, key)
 
+    if ENV("ONLY_IMAGES"):
+        return
+    # 1b) loi ke: tao truoc, moi canh dai bang cau ke cua no (hinh doi dung luc doi cau)
+    vt = {}
+    gap = float(ENV("VOICE_GAP", "0.45"))
+    lines = [k for k, cc in enumerate(clips) if cc.get("voice") and not cc.get("cta")]
+    for i, c in enumerate(clips):
+        if not c.get("voice"):
+            continue
+        os.makedirs(os.path.join(job, "voice"), exist_ok=True)
+        vf_ = os.path.join(job, "voice", f"v_{i:02d}.mp3")
+        if not os.path.exists(vf_) or os.path.getsize(vf_) < 1000:
+            R.tts(c["voice"], vf_, mock=mock)
+        lead = 0.3 + (0.6 if lines and i == lines[-1] else 0.0)   # nghi ~1 giay truoc cau chot
+        ln = R.dur(vf_)
+        durs[i] = max(durs[i] if c.get("seconds") else 0.0, lead + ln + gap)
+        vt[i] = (lead, ln, vf_)
+    starts = [sum(durs[:i]) for i in range(len(clips))]
+    vt = {i: (starts[i] + ld, ln, f) for i, (ld, ln, f) in vt.items()}
+
     # 2) clip chuyen dong
     parts = []
     for i, c in enumerate(clips):
         part = os.path.join(job, "parts", f"c_{i:02d}.mp4")
+        ai = os.path.join(job, "motion", f"clip_{i:02d}.mp4")
+        if not os.path.exists(part) and os.path.exists(ai) and os.path.getsize(ai) > 10000:
+            try:
+                ai_clip(ai, part, durs[i] + XF)
+                log(f"clip {i}: dung video AI chuyen dong that")
+            except SystemExit as e:
+                log(f"clip {i}: video AI loi, dung anh dong:", e)
         if not os.path.exists(part):
             render_clip(os.path.join(job, "images", f"clip_{i:02d}.png"), part, durs[i] + XF, c.get("move", "push"), mock)
         parts.append(part)
@@ -192,21 +230,6 @@ def main():
     n = len(clips)
     total = round(sum(durs) + END, 3)
 
-    # 2b) loi ke: tao truoc de biet do dai, xep noi tiep khong chong nhau
-    vt = {}
-    nxt = 0.0
-    for i, c in enumerate(clips):
-        if not c.get("voice"):
-            continue
-        os.makedirs(os.path.join(job, "voice"), exist_ok=True)
-        vf_ = os.path.join(job, "voice", f"v_{i:02d}.mp3")
-        if not os.path.exists(vf_) or os.path.getsize(vf_) < 1000:
-            R.tts(c["voice"], vf_, mock=mock)
-        st = max(starts[i] + 0.3, nxt)
-        ln = R.dur(vf_)
-        vt[i] = (st, ln, vf_)
-        nxt = st + ln + 0.35
-
     # 3) chu
     cues = []
     for i, c in enumerate(clips):
@@ -216,6 +239,8 @@ def main():
         elif c.get("caption"):
             a = starts[i] + 0.25
             cues.append((a, a + durs[i] - 0.35, c["caption"]))
+    if sc.get("no_captions"):
+        cues = []                          # mau da duyet: chi giu dong cau moc tren cung
     ass = os.path.join(job, "subs.ass")
     write_ass(ass, sc.get("banner", ""), [x for x in cues if x[2]], sc.get("end_question", ""), total)
 
@@ -293,6 +318,11 @@ def main():
                "-map", "[o]", "-t", f"{total:.3f}", "-c:a", "aac", "-b:a", "192k", yt_a])
     else:
         yt_a = tk_a
+    for a in {yt_a, tk_a}:                 # chuan -14 LUFS cho Shorts/TikTok
+        ln_ = a.replace(".m4a", "_ln.m4a")
+        R.run(["ffmpeg", "-y", "-i", a, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
+               "-c:a", "aac", "-b:a", "192k", ln_])
+        os.replace(ln_, a)
     outs = {}
     for name, a in (("youtube", yt_a), ("tiktok", tk_a)):
         o = os.path.join(job, f"{name}.mp4")
