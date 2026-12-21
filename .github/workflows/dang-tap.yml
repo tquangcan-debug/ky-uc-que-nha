@@ -1,0 +1,34 @@
+name: Dang tap (rieng tu + hen gio)
+# Moi dong trong lenh/dang-tap.txt la 1 tap (vd tap-13) da co o nhanh thanh-pham.
+# Tai len YouTube che do rieng tu, hen gio cong khai theo meta.publish trong kich ban.
+on:
+  push:
+    branches: [claude/project-thread-n5j6vv]
+    paths: ["lenh/dang-tap.txt"]
+permissions:
+  contents: write
+jobs:
+  dang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: Tai len
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          YT_CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+          MUSIC_CREDIT: 'Nhạc: "Evening Fall (Harp)" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 http://creativecommons.org/licenses/by/4.0/'
+        run: |
+          git fetch -q --depth 1 origin thanh-pham && git worktree add -q /tmp/tp FETCH_HEAD
+          mkdir -p bao-cao; : > bao-cao/dang-tap.txt
+          for t in $(grep -v '^#' lenh/dang-tap.txt | grep .); do
+            mkdir -p jobs/$t && cp tap-pov/$t-*.json jobs/$t/script.json && cp /tmp/tp/$t/youtube.mp4 /tmp/tp/$t/thumb.jpg jobs/$t/
+            python3 scripts/yt_upload.py jobs/$t 2>&1 | tail -1 | sed "s/^/$t /" >> bao-cao/dang-tap.txt || echo "$t LOI" >> bao-cao/dang-tap.txt
+          done
+          cat bao-cao/dang-tap.txt
+      - name: Ghi ket qua
+        if: always()
+        run: |
+          git config user.name "dang-tap-bot"; git config user.email "actions@users.noreply.github.com"
+          git add bao-cao && git commit -qm "Ket qua dang tap" && git pull -q --rebase && git push -q
