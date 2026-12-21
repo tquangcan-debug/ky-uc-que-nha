@@ -1,0 +1,131 @@
+{
+ "title": "Bữa cơm ngày ấy · Bếp rơm chiều đông khói cay mắt",
+ "banner": "Bạn thức dậy ở một làng quê Bắc Bộ\nhơn 30 năm về trước.",
+ "thumbnail_clip": 2,
+ "thumbnail_text": "BẾP RƠM\nCHIỀU ĐÔNG",
+ "end_question": "Ngày xưa nhà bạn đun bếp rơm, bếp củi hay bếp than tổ ong?",
+ "style": "Photorealistic photograph, cold winter late afternoon, soft grey light outside, warm firelight inside a small smoky kitchen, realistic true-to-life colors, slightly faded like an old memory, a village in northern Vietnam in winter 1991, a thatched-roof kitchen hut with mud walls, straw stacks, a brick courtyard, authentic period details, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "a big golden straw stack in a brick courtyard of a village house in winter late afternoon, a thin column of smoke rising from a thatched kitchen roof, bare trees",
+   "move": "push",
+   "sfx": "ga_gay",
+   "voice": "Chiều đông, khói bếp nhà ai đã bốc lên lặng lẽ trên mái rạ.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a boy in a faded padded jacket seen from behind pulling armfuls of dry straw from a big straw stack in the courtyard",
+   "move": "push",
+   "sfx": "buoc_chan",
+   "voice": "Mình được mẹ sai ra đống rơm, rút từng ôm rơm khô vàng ruộm mang vào bếp."
+  },
+  {
+   "prompt": "a mother in a brown blouse and black trousers with a scarf on her head seen from behind sitting on a low wooden stool in front of a clay hearth with three stones, feeding a bundle of straw into the fire, dim smoky kitchen",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ ngồi trên chiếc ghế con, xoắn từng nắm rơm nhét vào lòng bếp."
+  },
+  {
+   "prompt": "close-up of hands twisting a bundle of dry straw and pushing it into flames under a blackened pot, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Lửa rơm cháy nhanh lắm, cứ phải tiếp tay liên tục, không được lơ là."
+  },
+  {
+   "prompt": "a dim kitchen with mud walls and soot-black rafters, smoke drifting through a beam of late light from a small window",
+   "move": "push",
+   "sfx": "",
+   "voice": "Khói cay xè cả mắt, mình vừa dụi mắt vừa ho mà vẫn chẳng chịu ra."
+  },
+  {
+   "prompt": "a soot-blackened clay pot of rice on a three-stone hearth, steam escaping from the lid, embers glowing below",
+   "move": "push",
+   "sfx": "",
+   "voice": "Nồi cơm sôi lục bục, mẹ ghé tai nghe rồi rút bớt lửa cho cơm khỏi khê."
+  },
+  {
+   "prompt": "close-up of a child's hands burying sweet potatoes into hot grey ashes under the hearth with a stick, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình lén vùi mấy củ khoai lang vào tro nóng, chờ bữa cơm xong là có quà."
+  },
+  {
+   "prompt": "the warm glow of a straw fire lighting the backs of a mother and a small boy sitting close together in front of a hearth, cold blue dusk at the door",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hai mẹ con ngồi sát bên nhau, lửa hồng ấm cả hai bàn tay, ấm cả lưng áo."
+  },
+  {
+   "prompt": "close-up of a hand breaking open a roasted sweet potato covered in ash, golden steaming flesh inside, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Củ khoai nướng tro nứt vỏ, bóc ra vàng ươm, thơm đến tận bây giờ."
+  },
+  {
+   "prompt": "a low wooden tray table with simple dinner bowls on a bamboo mat on the floor of a dim house, oil lamp light, family seen from behind gathering",
+   "move": "push",
+   "sfx": "nen_lang_que",
+   "voice": "Rồi cả nhà quây quần bên mâm cơm, mùi khói vẫn còn vương trên tóc."
+  },
+  {
+   "prompt": "a clean modern kitchen with a gas stove today, empty, soft light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ bếp ga, nồi cơm điện, bấm một cái là xong."
+  },
+  {
+   "prompt": "an old village kitchen hut abandoned today, cold hearth, a few wisps of straw, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Nhưng có những chiều đông, mình vẫn nhớ cái khói bếp rơm cay mắt mà ấm lòng ấy.",
+   "seconds": 6
+  },
+  {
+   "prompt": "an old village kitchen hut abandoned today, cold hearth, a few wisps of straw, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện phiên chợ quê buổi sáng. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "Smoke rises slowly from the thatched kitchen roof into the cold grey sky, straw stack in the foreground, bare branches sway slightly, slow push-in. No faces, no text."
+  },
+  {
+   "clip": 2,
+   "prompt": "The mother seen from behind feeds straw into the hearth, flames flare up and flicker on the mud walls, smoke drifts, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 5,
+   "prompt": "Steam escapes from the lid of the blackened rice pot, embers glow and flicker under it, slow push-in. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở một làng quê Bắc Bộ chiều đông năm 1991, ngồi bên bếp rơm cùng mẹ, khói cay mắt và củ khoai nướng tro.\nNgày xưa nhà bạn đun bếp rơm, bếp củi hay bếp than tổ ong? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: ElevenLabs (elevenlabs.io)\n\n#Shorts #BepRom #LangQue #VietNamXua #KyUcQueNha",
+  "tags": [
+   "bếp rơm",
+   "bếp rơm ngày xưa",
+   "khoai nướng tro",
+   "bữa cơm ngày xưa",
+   "làng quê Việt Nam xưa",
+   "POV Việt Nam xưa",
+   "mùa đông quê",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở làng quê Bắc Bộ chiều đông năm 1991 #beprom #langque #vietnamxua #pov #hoainiem",
+  "playlist": "Bữa cơm ngày ấy",
+  "publish": "2026-12-23T19:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}
