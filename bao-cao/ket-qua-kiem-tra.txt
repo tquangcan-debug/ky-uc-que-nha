@@ -1,6 +1,0 @@
-secrets: {'ELEVENLABS_API_KEY': False, 'CF_ACCOUNT_ID': True, 'CF_API_TOKEN': True, 'YT_TOKEN_JSON': True, 'YT_CLIENT_SECRET_JSON': True}
-cloudflare: 200 ok
-yt refresh: 400 invalid_grant
-space Lightricks/ltx-video-distilled 200 RUNNING zero-a10g
-space zerogpu-aoti/wan2-2-fp8da-aoti-faster 200 RUNNING zero-a10g
-space multimodalart/wan2-1-fast 200 RUNNING zero-a10g
