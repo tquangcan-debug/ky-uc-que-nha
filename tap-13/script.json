@@ -1,0 +1,131 @@
+{
+ "title": "Hà Nội xưa · Bếp than ngô nướng ngày gió mùa",
+ "banner": "Bạn thức dậy ở một góc phố Hà Nội\nhơn 30 năm về trước.",
+ "thumbnail_clip": 3,
+ "thumbnail_text": "NGÔ NƯỚNG\nNGÀY ĐÔNG",
+ "end_question": "Mùa đông năm ấy, bạn hay ăn ngô nướng ở góc phố nào?",
+ "style": "Photorealistic photograph, cold grey winter dusk, misty air, warm orange glow of charcoal, realistic true-to-life colors, slightly faded like an old memory, an old street corner in Hanoi in winter 1993, old yellow colonial walls, bare trees, bicycles, authentic period details, no motorbikes, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "a misty old Hanoi street at dusk in winter, bare trees, dry leaves blowing across the pavement, an old yellow wall, a few bicycles",
+   "move": "push",
+   "sfx": "nen_lang_que",
+   "voice": "Gió mùa đông bắc tràn về, phố cũ lạnh buốt, lá khô bay lả tả trên vỉa hè.",
+   "seconds": 4
+  },
+  {
+   "prompt": "an old woman in a brown padded jacket and woolen headscarf seen from behind squatting beside a small clay charcoal stove at a street corner, glowing coals, smoke rising",
+   "move": "push",
+   "sfx": "",
+   "voice": "Ở góc phố quen, bà cụ đã nhóm xong bếp than hồng từ lúc chập choạng tối."
+  },
+  {
+   "prompt": "close-up of hands in woolen gloves fanning a clay charcoal stove with a palm-leaf fan, sparks flying, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tay bà phe phẩy cái quạt nan, tàn lửa bay lên lấp lánh trong sương."
+  },
+  {
+   "prompt": "close-up of several ears of sticky corn roasting on a wire grill over glowing charcoal, kernels turning golden and charred",
+   "move": "push",
+   "sfx": "",
+   "voice": "Những bắp ngô nếp nằm trên vỉ, nổ lép bép, thơm lừng cả một khúc phố."
+  },
+  {
+   "prompt": "a boy in a thick green army jacket and woolen hat seen from behind walking his bicycle towards a small glowing charcoal stove on the misty pavement",
+   "move": "push",
+   "sfx": "buoc_chan",
+   "voice": "Mình tan học, dắt xe đạp đi chậm lại, cái mũi cứ thế bị mùi ngô kéo đi."
+  },
+  {
+   "prompt": "children's hands holding out toward a glowing charcoal stove to warm up, cold misty evening, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mấy đứa trẻ ngồi xổm quanh bếp, chìa tay hơ cho ấm, vừa xuýt xoa vừa chờ."
+  },
+  {
+   "prompt": "close-up of an old woman's hand turning roasted corn on the grill with bare fingers, charcoal glowing, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà lật từng bắp ngô bằng tay không, chẳng sợ nóng, như đã quen cả đời."
+  },
+  {
+   "prompt": "close-up of a child's hands holding a hot roasted corn wrapped in its own husk, steam rising in the cold air, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bắp ngô đến tay còn nóng bỏng, mình phải chuyền qua chuyền lại hai bàn tay."
+  },
+  {
+   "prompt": "a boy and a girl in winter jackets seen from behind sitting on a low wooden stool under a bare tree, eating roasted corn, steam rising",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hai anh em ngồi trên chiếc ghế gỗ thấp, cắn từng hàng hạt dẻo ngọt, khói bay nghi ngút."
+  },
+  {
+   "prompt": "a bicycle with a boy seen from behind riding away down a misty dark old street, a faint orange glow of a charcoal stove behind",
+   "move": "pull",
+   "sfx": "buoc_chan",
+   "voice": "Về đến nhà, tay áo còn ám mùi khói than, mẹ mắng mà mình vẫn cười."
+  },
+  {
+   "prompt": "a modern brightly lit Hanoi street corner today with traffic lights, no charcoal stove, empty pavement, evening",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ phố đông hơn, đèn sáng hơn, góc phố ấy chẳng còn bếp than nào nữa."
+  },
+  {
+   "prompt": "a single roasted corn cob on an old ceramic plate by a misty window today, soft warm light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Nhưng cứ gió mùa về là mình lại thèm cái mùi ngô cháy cạnh của những tối đông năm ấy.",
+   "seconds": 6
+  },
+  {
+   "prompt": "a single roasted corn cob on an old ceramic plate by a misty window today, soft warm light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện bếp rơm chiều đông ở quê. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 1,
+   "prompt": "Smoke and tiny sparks rise from the glowing charcoal stove, the old woman seen from behind gently fans it, mist drifts across the street, very slow push-in. No faces, no motorbikes, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "Corn cobs roast on the grill, embers glow and pulse, thin smoke curls upward, slow push-in. No faces, no text."
+  },
+  {
+   "clip": 7,
+   "prompt": "Steam rises from the hot roasted corn held in small hands, the child shifts it between hands, cold breath vapour, almost static camera. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở một góc phố Hà Nội mùa đông năm 1993, gió mùa về và bếp than ngô nướng đỏ hồng đầu ngõ.\nMùa đông năm ấy, bạn hay ăn ngô nướng ở góc phố nào? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: ElevenLabs (elevenlabs.io)\n\n#Shorts #HaNoiXua #NgoNuong #MuaDong #KyUcQueNha",
+  "tags": [
+   "Hà Nội xưa",
+   "ngô nướng",
+   "ngô nướng mùa đông",
+   "Hà Nội mùa đông",
+   "gió mùa đông bắc",
+   "POV Việt Nam xưa",
+   "Việt Nam thập niên 90",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở góc phố Hà Nội mùa đông năm 1993 #hanoixua #ngonuong #muadong #vietnamxua #pov",
+  "playlist": "Phố cũ Hà Nội",
+  "publish": "2026-12-23T12:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}
