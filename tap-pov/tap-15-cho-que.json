@@ -1,0 +1,131 @@
+{
+ "title": "Làng quê Việt Nam xưa · Phiên chợ quê buổi sớm",
+ "banner": "Bạn thức dậy ở một làng quê Bắc Bộ\nhơn 30 năm về trước.",
+ "thumbnail_clip": 4,
+ "thumbnail_text": "PHIÊN CHỢ QUÊ",
+ "end_question": "Ngày xưa mẹ đi chợ về, bạn mong nhất món quà gì?",
+ "style": "Photorealistic photograph, early morning soft misty light, realistic true-to-life colors, slightly faded like an old memory, a village in northern Vietnam in 1990, a small village market under old trees near a pond, earthen paths, tiled-roof houses, authentic period details, no motorbikes, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "a misty earthen village path at dawn, rice fields on both sides, several women with shoulder poles and baskets walking in a line far away",
+   "move": "push",
+   "sfx": "ga_gay",
+   "voice": "Năm giờ sáng, sương còn giăng trắng đồng, các bà các mẹ đã gánh hàng ra chợ.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a woman in a brown blouse, black trousers and a conical hat carrying two baskets on a shoulder pole seen from behind walking along an earthen path, baskets of green vegetables swinging",
+   "move": "push",
+   "sfx": "buoc_chan",
+   "voice": "Mẹ cũng quẩy đôi quang gánh rau, bước thoăn thoắt, đòn gánh kẽo kẹt trên vai."
+  },
+  {
+   "prompt": "a small village market under a big old banyan tree by a pond at early morning, women seen from behind sitting with baskets on the ground, mist",
+   "move": "push",
+   "sfx": "nen_lang_que",
+   "voice": "Chợ họp ngay dưới gốc đa đầu làng, chẳng có sạp, chỉ có những mẹt hàng bày dưới đất."
+  },
+  {
+   "prompt": "close-up of flat bamboo trays on the ground with fresh vegetables, eggs, small fish in a basin, morning light, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mớ rau muống, rổ trứng gà, chậu cá rô còn quẫy, cái gì cũng tươi rói."
+  },
+  {
+   "prompt": "women seen from behind bargaining and chatting among baskets at a crowded village market, morning mist, conical hats",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tiếng mặc cả, tiếng gọi nhau í ới, cả chợ rộn ràng mà chẳng ai vội."
+  },
+  {
+   "prompt": "close-up of a woman's hands wrapping sticky rice in a banana leaf at a market stall, steam rising, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Góc chợ có hàng xôi nóng gói lá chuối, hơi bốc lên thơm phức."
+  },
+  {
+   "prompt": "close-up of an old woman's hand counting small worn paper banknotes at a market, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ đếm từng đồng tiền lẻ nhàu nát, tính toán mãi mới mua được miếng thịt."
+  },
+  {
+   "prompt": "a small boy in a faded shirt seen from behind standing at the village gate by a bamboo hedge looking down the path, morning",
+   "move": "push",
+   "sfx": "cho_que",
+   "voice": "Còn mình ở nhà, cứ chốc chốc lại chạy ra đầu ngõ ngóng mẹ."
+  },
+  {
+   "prompt": "a woman with a conical hat and shoulder pole seen from far away walking home along the village path, a small boy running toward her",
+   "move": "push",
+   "sfx": "",
+   "voice": "Thấy bóng nón mẹ từ xa là mình chạy ù ra, lục ngay đáy thúng."
+  },
+  {
+   "prompt": "close-up of a child's hands holding a sticky rice cake wrapped in banana leaf taken from a basket, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Quà chợ chỉ là cái bánh đa, gói xôi nhỏ, vậy mà sướng cả buổi sáng."
+  },
+  {
+   "prompt": "a big modern supermarket aisle today, bright lights, empty, no people",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ siêu thị gần nhà, muốn mua gì cũng có."
+  },
+  {
+   "prompt": "an empty old banyan tree by a village pond in morning mist today, no market, a few fallen leaves",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Nhưng chẳng nơi nào đông vui, ấm áp bằng phiên chợ quê dưới gốc đa năm ấy.",
+   "seconds": 6
+  },
+  {
+   "prompt": "an empty old banyan tree by a village pond in morning mist today, no market, a few fallen leaves",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện đi bơm mực bút máy đầu cổng trường. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 1,
+   "prompt": "The woman seen from behind walks away along the misty path, the shoulder pole bounces and the baskets swing gently, mist drifts, gentle tracking. No faces, no motorbikes, no text."
+  },
+  {
+   "clip": 4,
+   "prompt": "Market women seen from behind move among baskets, conical hats turning, morning mist drifting under the banyan tree, slow pan. No faces, no text."
+  },
+  {
+   "clip": 5,
+   "prompt": "Steam rises from the sticky rice as hands fold the banana leaf, very slow push-in. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở một làng quê Bắc Bộ năm 1990, theo mẹ ra phiên chợ quê buổi sớm dưới gốc đa đầu làng.\nNgày xưa mẹ đi chợ về, bạn mong nhất món quà gì? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: ElevenLabs (elevenlabs.io)\n\n#Shorts #ChoQue #LangQue #VietNamXua #KyUcQueNha",
+  "tags": [
+   "chợ quê",
+   "chợ quê ngày xưa",
+   "phiên chợ quê",
+   "quà mẹ đi chợ",
+   "làng quê Việt Nam xưa",
+   "POV Việt Nam xưa",
+   "Việt Nam thập niên 90",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở làng quê Bắc Bộ năm 1990, theo mẹ đi chợ phiên #choque #langque #vietnamxua #pov #hoainiem",
+  "playlist": "Làng quê ngày ấy",
+  "publish": "2026-12-24T12:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}
