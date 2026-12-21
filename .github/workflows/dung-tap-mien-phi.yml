@@ -63,14 +63,16 @@ jobs:
       - name: Anh (Cloudflare mien phi)
         run: |
           mkdir -p jobs/tap && cp tap-pov/${{ matrix.tap }}-*.json jobs/tap/script.json
-          ONLY_IMAGES=1 python3 scripts/pov.py jobs/tap || true
+          ONLY_IMAGES=1 python3 scripts/pov.py jobs/tap 2>&1 | tee jobs/anh.log || true
           ls jobs/tap/images | wc -l
       - name: Canh chuyen dong that (Wan 2.2 mien phi)
         continue-on-error: true
         timeout-minutes: 25
         run: python3 scripts/ai_motion.py jobs/tap
       - name: Dung video
-        run: python3 scripts/pov.py jobs/tap | tee jobs/render.log
+        run: |
+          set -o pipefail
+          python3 scripts/pov.py jobs/tap 2>&1 | tee jobs/render.log
       - uses: actions/cache/save@v4
         if: always()
         with:
@@ -91,9 +93,11 @@ jobs:
           PY
           ffmpeg -v error -y -i $d/youtube.mp4 -af ebur128 -f null - 2>&1 | grep -A1 "Integrated" | tail -2 > $d/loudness.txt || true
       - name: Day thanh pham len nhanh thanh-pham
+        if: always()
         run: |
+          [ -f jobs/tap/youtube.mp4 ] || { mkdir -p jobs/tap/khung; echo LOI > jobs/tap/LOI.txt; }
           d=jobs/tap; out=/tmp/out/${{ matrix.tap }}; mkdir -p $out
-          cp $d/youtube.mp4 $d/tiktok.mp4 $d/thumb.jpg $d/script.json jobs/render.log $d/loudness.txt $out/ ; cp -r $d/khung $out/
+          cp $d/youtube.mp4 $d/tiktok.mp4 $d/thumb.jpg $d/script.json jobs/render.log jobs/anh.log $d/loudness.txt $d/LOI.txt $out/ 2>/dev/null; cp -r $d/khung $out/
           ls $d/motion > $out/motion.txt 2>/dev/null || true
           git config user.name "dung-tap-bot"; git config user.email "actions@users.noreply.github.com"
           for k in 1 2 3 4 5; do

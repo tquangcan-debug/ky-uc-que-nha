@@ -184,6 +184,9 @@ def main():
                     os.makedirs(cache, exist_ok=True)
                     shutil.copy(img, key)
 
+    # canh cuoi keu goi theo doi: neu trung hinh canh truoc thi quay lai canh mo dau cho do don dieu
+    if len(clips) > 2 and clips[-1].get("cta") and clips[-1]["prompt"] == clips[-2]["prompt"]:
+        shutil.copy(os.path.join(job, "images", "clip_00.png"), os.path.join(job, "images", f"clip_{len(clips) - 1:02d}.png"))
     if ENV("ONLY_IMAGES"):
         return
     # 1b) loi ke: tao truoc, moi canh dai bang cau ke cua no (hinh doi dung luc doi cau)
