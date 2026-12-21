@@ -1,0 +1,131 @@
+{
+ "title": "Nghề xưa · Bơm mực bút máy đầu cổng trường",
+ "banner": "Bạn thức dậy ở một trường làng\nhơn 30 năm về trước.",
+ "thumbnail_clip": 3,
+ "thumbnail_text": "BƠM MỰC\nBÚT MÁY",
+ "end_question": "Chiếc bút máy đầu tiên của bạn là bút gì, màu gì?",
+ "style": "Photorealistic photograph, soft winter morning light, realistic true-to-life colors, slightly faded like an old memory, a village school in northern Vietnam in 1992, a yellow one-storey school building with a tiled roof, a schoolyard with old trees, authentic period details, no motorbikes, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "close-up of an old fountain pen on a wooden school desk, a page of neat handwriting in purple ink half-smudged, morning light, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Chiếc bút máy lại tắc mực đúng lúc sắp vào giờ chính tả.",
+   "seconds": 4
+  },
+  {
+   "prompt": "children in white shirts and red scarves seen from behind walking through an old school gate, a yellow school building, morning",
+   "move": "push",
+   "sfx": "buoc_chan",
+   "voice": "Mình chạy vội ra cổng trường, trong tay nắm chặt mấy đồng tiền lẻ."
+  },
+  {
+   "prompt": "an old man in a grey jacket and beret seen from behind sitting at a small wooden table under a tree by the school gate, bottles of ink on the table",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bác bơm mực ngồi dưới gốc cây, bày lỉnh kỉnh mấy lọ mực tím, mực xanh."
+  },
+  {
+   "prompt": "close-up of an old man's hands filling a fountain pen from a glass ink bottle with a small rubber pump, purple ink, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bác tháo bút, cắm vào lọ, bóp cái bơm cao su mấy cái là ống mực đầy căng."
+  },
+  {
+   "prompt": "close-up of an old man's hands fixing the nib of a fountain pen with a small knife, tiny parts on a cloth, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Ngòi nào toè, bác mài lại cho trơn, viết êm như mới."
+  },
+  {
+   "prompt": "several children in white shirts seen from behind crowding around a small table under a tree at the school gate",
+   "move": "push",
+   "sfx": "",
+   "voice": "Lũ học trò chen nhau đứng xem, đứa nào cũng muốn được bơm trước."
+  },
+  {
+   "prompt": "close-up of a child's ink-stained purple fingers holding a fountain pen, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tay mình tím một mảng mực, rửa mấy cũng không sạch."
+  },
+  {
+   "prompt": "a classroom seen from the back, rows of wooden desks, children in white shirts bent over notebooks, a blackboard far away, morning light through windows",
+   "move": "push",
+   "sfx": "nen_lang_que",
+   "voice": "Về lớp, cả phòng chỉ nghe tiếng ngòi bút sột soạt trên giấy."
+  },
+  {
+   "prompt": "close-up of a child's hand writing careful cursive letters in purple ink in a lined notebook, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình nắn nót từng nét thanh nét đậm, sợ nhất là làm rơi một giọt mực."
+  },
+  {
+   "prompt": "close-up of an open old notebook with neat purple cursive handwriting and a small ink blot, a piece of blotting paper on top",
+   "move": "push",
+   "sfx": "",
+   "voice": "Lỡ có vết mực loang là lại lấy giấy thấm chấm khẽ, tiếc cả buổi."
+  },
+  {
+   "prompt": "a modern pencil case with many cheap plastic ballpoint pens on a desk today, bright light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ bút bi rẻ như cho, hết mực là bỏ đi."
+  },
+  {
+   "prompt": "an old fountain pen and a dried bottle of purple ink on a dusty shelf today, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Nhưng mình vẫn nhớ mãi đôi bàn tay tím mực và tiếng bơm cao su đầu cổng trường năm ấy.",
+   "seconds": 6
+  },
+  {
+   "prompt": "an old fountain pen and a dried bottle of purple ink on a dusty shelf today, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Còn nhiều chuyện ngày xưa lắm, theo dõi kênh để mình kể tiếp cho bạn nghe nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 1,
+   "prompt": "Schoolchildren seen from behind run through the old school gate, red scarves fluttering, leaves falling in the yard, gentle tracking. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "Hands squeeze the rubber pump and purple ink rises into the pen, a drop falls back into the bottle, slow push-in. No faces, no text."
+  },
+  {
+   "clip": 7,
+   "prompt": "Children seen from behind bend over their desks writing, light dust floats in the sunbeams from the windows, almost static camera. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở một trường làng năm 1992, chạy ra cổng trường nhờ bác bơm mực bút máy trước giờ chính tả.\nChiếc bút máy đầu tiên của bạn là bút gì, màu gì? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: ElevenLabs (elevenlabs.io)\n\n#Shorts #NgheXua #ButMay #TuoiTho #KyUcQueNha",
+  "tags": [
+   "bơm mực bút máy",
+   "bút máy ngày xưa",
+   "mực tím",
+   "nghề xưa",
+   "trường làng",
+   "tuổi thơ 8x 9x",
+   "POV Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở trường làng năm 1992, đi bơm mực bút máy #butmay #nghexua #tuoitho #vietnamxua #pov",
+  "playlist": "Nghề xưa",
+  "publish": "2026-12-24T19:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}
