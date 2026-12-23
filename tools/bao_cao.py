@@ -1,0 +1,23 @@
+"""Bao cao kenh: so sub, tong view, view/thich/binh luan 20 video moi nhat, video dang hen gio. Ghi ra stdout."""
+import json, os
+from google.oauth2.credentials import Credentials
+from google.auth.transport.requests import Request
+from googleapiclient.discovery import build
+info = json.loads(os.environ["YT_TOKEN_JSON"])
+if not info.get("client_id"):
+    cs = json.loads(os.environ["YT_CLIENT_SECRET_JSON"]); cs = cs.get("installed") or cs.get("web")
+    info["client_id"], info["client_secret"] = cs["client_id"], cs["client_secret"]
+c = Credentials.from_authorized_user_info(info)
+c.refresh(Request())
+print("token_ok", c.expiry)
+yt = build("youtube", "v3", credentials=c, cache_discovery=False)
+ch = yt.channels().list(part="statistics,contentDetails,snippet", mine=True).execute()["items"][0]
+print("kenh", ch["snippet"]["title"], json.dumps(ch["statistics"]))
+up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+ids = [i["contentDetails"]["videoId"] for i in yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=30).execute()["items"]]
+vs = yt.videos().list(part="snippet,statistics,status", id=",".join(ids)).execute()["items"]
+for v in vs:
+    s, st = v["statistics"], v["status"]
+    print(json.dumps({"id": v["id"], "title": v["snippet"]["title"][:60], "published": v["snippet"]["publishedAt"],
+                      "privacy": st["privacyStatus"], "publishAt": st.get("publishAt"),
+                      "view": s.get("viewCount"), "like": s.get("likeCount"), "cmt": s.get("commentCount")}, ensure_ascii=False))
