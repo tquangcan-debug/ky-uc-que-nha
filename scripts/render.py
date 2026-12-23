@@ -193,7 +193,42 @@ def tts_fpt(text, out, voice):
     raise SystemExit("FPT.AI khong tra file giong doc")
 
 
+EL_KEY = ENV("ELEVENLABS_API_KEY", "")
+EL_VOICE = ENV("EL_VOICE_ID", "JBFqnCBsd6RMkjVDRZzb")      # "George" - giong da duyet o Tap 1 v3
+EL_ON = False                                           # pov.py bat khi con du ky tu cho ca tap
+
+
+def el_remaining():
+    """So ky tu ElevenLabs con lai (0 neu khong co khoa / loi)."""
+    if not EL_KEY:
+        return 0
+    try:
+        req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": EL_KEY})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)
+        return int(d.get("character_limit", 0)) - int(d.get("character_count", 0))
+    except Exception as e:
+        log("khong doc duoc han muc ElevenLabs:", e)
+        return 0
+
+
+def tts_eleven(text, out):
+    body = json.dumps({"text": text, "model_id": ENV("EL_MODEL", "eleven_v3"),
+                       "voice_settings": {"stability": 0.4, "similarity_boost": 0.75, "style": 0.3, "speed": 0.95}}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{EL_VOICE}?output_format=mp3_44100_128",
+                                 data=body, headers={"xi-api-key": EL_KEY, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        open(out, "wb").write(r.read())
+
+
 def tts(text, out, mock=False, accent="bac"):
+    if EL_ON and not mock:
+        try:
+            tts_eleven(text, out)
+            if os.path.getsize(out) > 1000:
+                return
+        except Exception as e:
+            log("ElevenLabs loi, dung giong mien phi:", e)
     if mock:
         secs = max(2.0, len(text.split()) / 2.5)
         run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"sine=frequency=220:duration={secs:.2f}",

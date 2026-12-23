@@ -242,6 +242,15 @@ def main():
         shutil.copy(os.path.join(job, "images", "clip_00.png"), os.path.join(job, "images", f"clip_{len(clips) - 1:02d}.png"))
     if ENV("ONLY_IMAGES"):
         return
+    # giong ElevenLabs (mau da duyet) chi dung khi con du ky tu cho CA tap, de giong khong doi giua chung
+    need = sum(len(c.get("voice", "")) for c in clips)
+    if not mock and R.EL_KEY:
+        left = R.el_remaining()
+        R.EL_ON = left >= need + 50
+        if R.EL_ON:
+            sc.setdefault("meta", {})["voice_credit"] = "Giọng đọc: ElevenLabs (elevenlabs.io)"
+            json.dump(sc, open(os.path.join(job, "script.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        log(f"ElevenLabs con {left} ky tu, tap can {need}: {'dung ElevenLabs' if R.EL_ON else 'dung giong mien phi'}")
     # 1b) loi ke: tao truoc, moi canh dai bang cau ke cua no (hinh doi dung luc doi cau)
     vt = {}
     gap = float(ENV("VOICE_GAP", "0.45"))

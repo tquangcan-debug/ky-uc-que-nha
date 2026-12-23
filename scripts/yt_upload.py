@@ -39,6 +39,8 @@ def main():
     sc = json.load(open(os.path.join(a.job, "script.json"), encoding="utf-8"))
     meta = sc.get("meta", {})
     desc = meta.get("youtube_description", "")
+    if meta.get("voice_credit"):
+        desc = desc.replace("Giọng đọc: AI tổng hợp tiếng Việt", meta["voice_credit"])
     if CREDIT:
         desc += "\n\n" + CREDIT
     if meta.get("sfx_credits"):
