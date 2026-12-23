@@ -8,7 +8,6 @@ NHOM = {
     "mua": ["rain", "rainfall"],
     "gio": ["wind", "wind howling"],
     "ga_gay": ["rooster", "cock crow", "rooster crowing"],
-    "chim": ["birdsong", "bird song", "birds chirping"],
     "de_kenh": ["crickets", "cricket chirping", "insects night"],
     "ve_sau": ["cicada", "cicadas"],
     "cho_bua": ["market", "street market", "market ambience"],
@@ -41,7 +40,7 @@ def get(params):
             if e.code == 429:
                 time.sleep(20 * (k + 1)); continue
             raise
-    return {}
+    print('het luot goi Commons', params.get('gsrsearch'), flush=True); return {}
 
 
 os.makedirs("am-thanh", exist_ok=True)
@@ -52,7 +51,7 @@ for nhom, qs in NHOM.items():
         continue
     done = False
     for q in qs:
-        time.sleep(4)
+        time.sleep(10)
         d = get({"action": "query", "generator": "search", "gsrsearch": f"filetype:audio {q}", "gsrnamespace": 6, "gsrlimit": 20,
                  "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiextmetadatafilter": "LicenseShortName|Artist|Duration"})
         ps = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
@@ -61,7 +60,7 @@ for nhom, qs in NHOM.items():
             md = ii.get("extmetadata", {})
             lic = md.get("LicenseShortName", {}).get("value", "")
             dur = float(re.sub(r"[^0-9.]", "", md.get("Duration", {}).get("value", "0") or "0") or 0)
-            if not OK(lic) or not ii.get("url") or ii.get("size", 0) > 40_000_000 or (dur and dur < 4):
+            if not OK(lic) or not ii.get("url") or ii.get("size", 0) > 40_000_000 or (dur and dur < 4 and 'bell' not in q):
                 continue
             try:
                 time.sleep(3)
