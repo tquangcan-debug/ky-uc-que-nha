@@ -1,0 +1,131 @@
+{
+ "title": "Thời bao cấp · Bốn giờ sáng xếp hàng mua gạo",
+ "banner": "Bạn thức dậy ở Hà Nội thời bao cấp\nhơn 40 năm về trước.",
+ "thumbnail_clip": 3,
+ "thumbnail_text": "XẾP HÀNG\nMUA GẠO",
+ "end_question": "Ngày xưa nhà bạn ai là người đi xếp hàng mua gạo?",
+ "style": "Photorealistic photograph, cold dark blue pre-dawn light turning to grey morning, realistic true-to-life colors, slightly faded like an old memory, Hanoi in 1983, subsidy era, a state food shop with a plain wooden door and a small sign board without readable text, old brick walls, authentic period details, no motorbikes, no modern objects, no readable text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "a dark quiet Hanoi street at four in the morning, a single dim street lamp, a woman in a dark padded jacket and headscarf seen from behind walking with a cloth bag",
+   "move": "push",
+   "sfx": "buoc_chan",
+   "voice": "Bốn giờ sáng, trời còn tối mịt, mẹ đã khẽ khàng ra khỏi nhà.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a line of bricks, small stools and old baskets placed in a row on the pavement in front of a closed wooden shop door at dawn",
+   "move": "push",
+   "sfx": "",
+   "voice": "Trước cửa hàng lương thực, người ta xếp gạch, xếp rổ thay người giữ chỗ."
+  },
+  {
+   "prompt": "close-up of a hand placing a brick on the pavement at the end of a long row of bricks and baskets, dim light, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ đặt một viên gạch vào cuối hàng, coi như mình đã có lượt."
+  },
+  {
+   "prompt": "a long queue of people in padded jackets and conical hats seen from behind waiting along a brick wall in front of a closed shop in grey morning light",
+   "move": "push",
+   "sfx": "",
+   "voice": "Trời sáng dần, hàng người kéo dài tít tắp, ai cũng cầm cuốn sổ gạo trong tay."
+  },
+  {
+   "prompt": "close-up of hands holding a small worn ration book and paper coupons, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Cuốn sổ gạo mỏng dính, mỗi tháng chỉ được mua đúng bấy nhiêu cân."
+  },
+  {
+   "prompt": "a small boy in a padded jacket seen from behind standing in a queue holding a cloth bag, adults around him",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình được giao đứng giữ chỗ để mẹ chạy về lo bữa sáng cho các em."
+  },
+  {
+   "prompt": "people in a queue seen from behind pushing slightly toward an opening wooden shop door, morning light",
+   "move": "push",
+   "sfx": "",
+   "voice": "Cửa hàng vừa mở, cả hàng xô lên một chút, ai cũng sợ hết phần."
+  },
+  {
+   "prompt": "close-up of a scale with iron weights and a pile of rice with some small stones, a scoop pouring rice into a cloth bag, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Gạo đổ vào túi có cả sạn, cả thóc, có khi còn lẫn bo bo."
+  },
+  {
+   "prompt": "a woman seen from behind carrying a small bag of rice on her shoulder walking home along a street, a small boy walking beside her",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hai mẹ con khệ nệ vác túi gạo về, mệt mà vui vì nhà lại có cơm."
+  },
+  {
+   "prompt": "close-up of hands picking small stones out of rice on a flat bamboo tray, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tối đến cả nhà ngồi nhặt sạn, nhặt thóc, chẳng ai bỏ sót hạt nào."
+  },
+  {
+   "prompt": "a modern supermarket shelf full of bags of rice today, bright light, no people",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ gạo bày đầy siêu thị, muốn mua bao nhiêu cũng có."
+  },
+  {
+   "prompt": "an old worn ration book and a few rice grains on a wooden table today, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Nhưng mình chẳng quên được những sáng tinh mơ xếp hàng cùng mẹ năm ấy.",
+   "seconds": 6
+  },
+  {
+   "prompt": "an old worn ration book and a few rice grains on a wooden table today, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Còn nhiều chuyện ngày xưa lắm, theo dõi kênh để mình kể tiếp cho bạn nghe nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "The mother seen from behind walks away along the dark street under the dim lamp, her breath visible in the cold air, gentle tracking. No faces, no motorbikes, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "The long queue seen from behind shuffles slightly forward, people shift their weight, morning mist drifts, slow pan. No faces, no text."
+  },
+  {
+   "clip": 7,
+   "prompt": "Rice pours from the scoop into the cloth bag, grains bouncing, the scale needle moves, slow push-in. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở Hà Nội năm 1983, bốn giờ sáng theo mẹ ra xếp hàng mua gạo bằng sổ gạo. Thời bao cấp.\nNgày xưa nhà bạn ai là người đi xếp hàng mua gạo? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #BaoCap #SoGao #VietNamXua #KyUcQueNha",
+  "tags": [
+   "thời bao cấp",
+   "xếp hàng mua gạo",
+   "sổ gạo",
+   "tem phiếu",
+   "Hà Nội thập niên 80",
+   "POV Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm",
+   "bao cấp"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở Hà Nội năm 1983, 4 giờ sáng đi xếp hàng mua gạo #baocap #sogao #tamphieu #vietnamxua #pov",
+  "playlist": "Thời bao cấp",
+  "publish": "2026-12-27T19:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}
