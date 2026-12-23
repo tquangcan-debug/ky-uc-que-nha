@@ -7,6 +7,9 @@ on:
     paths: ["lenh/dung-tap.txt"]
 permissions:
   contents: write
+concurrency:
+  group: dung-tap
+  cancel-in-progress: true
 jobs:
   chon:
     runs-on: ubuntu-latest
@@ -47,9 +50,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Cai cong cu
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q edge-tts transformers opencv-python-headless pillow numpy gradio_client
+          mkdir -p jobs
+          { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+            pip install -q edge-tts transformers opencv-python-headless pillow numpy gradio_client; } > jobs/cai.log 2>&1 || { tail -40 jobs/cai.log; exit 1; }
           mkdir -p fonts music sfx img-cache
           curl -sL -o fonts/BeVietnamPro-SemiBold.ttf https://github.com/google/fonts/raw/main/ofl/bevietnampro/BeVietnamPro-SemiBold.ttf
           curl -fsL -o music/nhac.mp3 "$MUSIC_URL" || echo "khong tai duoc nhac"
@@ -68,7 +72,7 @@ jobs:
       - name: Canh chuyen dong that (Wan 2.2 mien phi)
         continue-on-error: true
         timeout-minutes: 25
-        run: python3 scripts/ai_motion.py jobs/tap
+        run: python3 scripts/ai_motion.py jobs/tap 2>&1 | tee jobs/motion.log
       - name: Dung video
         run: |
           set -o pipefail
@@ -95,9 +99,11 @@ jobs:
       - name: Day thanh pham len nhanh thanh-pham
         if: always()
         run: |
-          [ -f jobs/tap/youtube.mp4 ] || { mkdir -p jobs/tap/khung; echo LOI > jobs/tap/LOI.txt; }
+          set +e
+          mkdir -p jobs/tap/khung
+          [ -f jobs/tap/youtube.mp4 ] || echo LOI > jobs/tap/LOI.txt
           d=jobs/tap; out=/tmp/out/${{ matrix.tap }}; mkdir -p $out
-          cp $d/youtube.mp4 $d/tiktok.mp4 $d/thumb.jpg $d/script.json jobs/render.log jobs/anh.log $d/loudness.txt $d/LOI.txt $out/ 2>/dev/null; cp -r $d/khung $out/
+          cp $d/youtube.mp4 $d/tiktok.mp4 $d/thumb.jpg $d/script.json jobs/*.log $d/loudness.txt $d/LOI.txt $out/ 2>/dev/null; cp -r $d/khung $out/
           ls $d/motion > $out/motion.txt 2>/dev/null || true
           git config user.name "dung-tap-bot"; git config user.email "actions@users.noreply.github.com"
           for k in 1 2 3 4 5; do
