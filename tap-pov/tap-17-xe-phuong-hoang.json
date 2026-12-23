@@ -1,0 +1,131 @@
+{
+ "title": "Thời bao cấp · Chiếc xe đạp Phượng Hoàng cả xóm ra xem",
+ "banner": "Bạn thức dậy ở một xóm nhỏ Hà Nội\nhơn 35 năm về trước.",
+ "thumbnail_clip": 2,
+ "thumbnail_text": "XE ĐẠP\nPHƯỢNG HOÀNG",
+ "end_question": "Nhà bạn ngày xưa có chiếc xe đạp nào, Phượng Hoàng, Thống Nhất hay Mi-pha?",
+ "style": "Photorealistic photograph, soft warm late afternoon light, realistic true-to-life colors, slightly faded like an old memory, a small neighbourhood on the edge of Hanoi in 1987, subsidy era, simple brick houses with tiled roofs, a shared courtyard, authentic period details, no motorbikes, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "close-up of a shiny chrome bicycle bell on the handlebar of a brand new black old-style Chinese bicycle, warm afternoon light",
+   "move": "push",
+   "sfx": "nen_lang_que",
+   "voice": "Kính coong! Tiếng chuông xe đạp mới tinh vang lên ngay đầu ngõ.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a man in a grey shirt and green army trousers seen from behind proudly walking a brand new black old-style bicycle into a brick courtyard, neighbours looking from doorways far away",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bố dắt chiếc xe về, cả xóm nghe tiếng là ùa ra xem."
+  },
+  {
+   "prompt": "a brand new black old-style Chinese bicycle with a chrome bell and a rear rack standing in the middle of a brick courtyard, gleaming in the sun, people seen from behind gathering around",
+   "move": "push",
+   "sfx": "",
+   "voice": "Chiếc Phượng Hoàng đen bóng, vành sáng loáng, đứng giữa sân như một báu vật."
+  },
+  {
+   "prompt": "close-up of an old man's hand gently touching the shiny black frame of a new bicycle, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Ông hàng xóm sờ tay lên khung xe, gật gù khen mãi không thôi."
+  },
+  {
+   "prompt": "close-up of a hand holding a small worn paper coupon and old banknotes, a wooden table, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ bảo phải dành dụm mấy năm, lại có tem phiếu mới mua được."
+  },
+  {
+   "prompt": "a small boy in a white shirt seen from behind squatting beside a new black bicycle, polishing the wheel rim with a cloth",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình ngồi lau từng nan hoa, chẳng để bụi bám một hạt nào."
+  },
+  {
+   "prompt": "a new black bicycle carefully parked inside a small dim room of a brick house, covered partly with a cloth, a window with light",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tối đến, xe được dắt hẳn vào trong nhà, đắp cái chăn mỏng cho khỏi xước."
+  },
+  {
+   "prompt": "a man in a grey shirt and green army trousers seen from behind riding a black bicycle along a quiet tree-lined Hanoi street at dawn, a small boy sitting on the rear rack holding on, seen from behind",
+   "move": "push",
+   "sfx": "buoc_chan",
+   "voice": "Sáng ra bố đèo mình đi học, mình ngồi sau ưỡn ngực, oai hơn cả đi ô tô."
+  },
+  {
+   "prompt": "children in white shirts seen from behind turning their heads to look at a black bicycle passing by at a school gate",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bạn bè ngoái lại nhìn theo, mình sướng suốt cả buổi học."
+  },
+  {
+   "prompt": "close-up of a child's hand ringing the chrome bell of an old bicycle, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Thỉnh thoảng mình lại lén bấm chuông, chỉ để nghe cái tiếng kính coong ấy."
+  },
+  {
+   "prompt": "a crowded modern Hanoi street full of motorbikes and cars today, daytime",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ ngoài phố toàn xe máy, ô tô, chẳng ai còn ngoái nhìn một chiếc xe đạp."
+  },
+  {
+   "prompt": "an old rusty black bicycle leaning against a moss-covered brick wall today, soft light, a faded chrome bell",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Nhưng chiếc Phượng Hoàng năm ấy, với mình, vẫn là chiếc xe đẹp nhất trên đời.",
+   "seconds": 6
+  },
+  {
+   "prompt": "an old rusty black bicycle leaning against a moss-covered brick wall today, soft light, a faded chrome bell",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện đá cầu, nhảy dây giờ ra chơi. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "The chrome bicycle bell glints in the warm sunlight, the handlebar moves slightly as the bicycle is wheeled, slow push-in. No faces, no text."
+  },
+  {
+   "clip": 7,
+   "prompt": "The father seen from behind rides the bicycle away along the quiet tree-lined street with the boy on the rear rack, wheels turning, leaves falling, gentle tracking. No faces, no motorbikes, no text."
+  },
+  {
+   "clip": 2,
+   "prompt": "Neighbours seen from behind slowly gather around the gleaming new bicycle in the courtyard, sunlight sparkles on the chrome, slow pan. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở một xóm nhỏ Hà Nội năm 1987, bố dắt chiếc xe đạp Phượng Hoàng mới về và cả xóm ùa ra xem. Thời bao cấp.\nNhà bạn ngày xưa có chiếc xe đạp nào, Phượng Hoàng, Thống Nhất hay Mi-pha? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #BaoCap #XeDapPhuongHoang #VietNamXua #KyUcQueNha",
+  "tags": [
+   "xe đạp Phượng Hoàng",
+   "thời bao cấp",
+   "xe đạp ngày xưa",
+   "Hà Nội thập niên 80",
+   "tem phiếu",
+   "POV Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm",
+   "old Hanoi"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở Hà Nội năm 1987, nhà vừa có xe đạp Phượng Hoàng #baocap #xedapphuonghoang #vietnamxua #pov",
+  "playlist": "Thời bao cấp",
+  "publish": "2026-12-26T12:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}

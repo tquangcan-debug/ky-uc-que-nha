@@ -1,0 +1,131 @@
+{
+ "title": "Hà Nội xưa · Gánh xôi nóng lúc năm giờ sáng phố cổ",
+ "banner": "Bạn thức dậy ở phố cổ Hà Nội\nhơn 30 năm về trước.",
+ "thumbnail_clip": 4,
+ "thumbnail_text": "XÔI NÓNG\nPHỐ CỔ",
+ "end_question": "Sáng ngày xưa bạn hay ăn xôi gì, xôi xéo, xôi lạc hay xôi gấc?",
+ "style": "Photorealistic photograph, cold blue misty dawn, a few warm yellow lights from windows, realistic true-to-life colors, slightly faded like an old memory, the Old Quarter of Hanoi in winter 1992, narrow tube houses with old wooden shutters, tiled roofs, empty streets, authentic period details, no motorbikes, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "a narrow empty Old Quarter street in Hanoi at dawn in blue mist, old wooden shutters closed, a single street lamp",
+   "move": "push",
+   "sfx": "ga_gay",
+   "voice": "Ai xôi nóng đây! Tiếng rao vọng lên giữa phố cổ còn ngái ngủ.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a woman in a brown blouse and conical hat carrying two baskets on a shoulder pole seen from behind walking along a narrow misty Old Quarter street at dawn, baskets covered with cloth, steam rising",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà hàng xôi quẩy đôi quang gánh, bước chậm qua từng ô cửa còn đóng im."
+  },
+  {
+   "prompt": "an old wooden shutter of a tube house half open at dawn, warm yellow light inside, a small boy in a padded jacket seen from behind peeking out",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ đánh thức mình dậy, dúi vào tay mấy đồng, bảo chạy ra mua xôi."
+  },
+  {
+   "prompt": "a woman in a brown blouse and conical hat carrying two baskets on a shoulder pole seen from behind setting down her baskets on the pavement under a street lamp in the misty dawn",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà hạ gánh xuống vỉa hè, mở lớp vải phủ, hơi nóng bốc lên nghi ngút."
+  },
+  {
+   "prompt": "close-up of a basket of steaming sticky rice with yellow mung bean, fried shallots and a wooden scoop, misty dawn light, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Thúng xôi xéo vàng ươm, rắc hành phi giòn rụm, thơm cả một góc phố."
+  },
+  {
+   "prompt": "close-up of an old woman's hands scooping sticky rice onto a banana leaf, then sprinkling fried shallots, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà xới một nắm xôi lên lá chuối, rưới chút mỡ hành, nắm lại thật khéo."
+  },
+  {
+   "prompt": "close-up of hands wrapping sticky rice in a banana leaf and old newspaper, tying it with a thin straw string, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Gói xôi được bọc thêm lớp giấy báo cũ, buộc lạt, ấm sực trong lòng bàn tay."
+  },
+  {
+   "prompt": "a small boy in a padded jacket seen from behind running back along a misty Old Quarter street at dawn holding a small package close to his chest",
+   "move": "push",
+   "sfx": "buoc_chan",
+   "voice": "Mình ôm gói xôi chạy về, vừa chạy vừa hít hà cái mùi thơm ấy."
+  },
+  {
+   "prompt": "a family seen from behind sitting on low stools around a small table inside a narrow dim tube house at dawn, unwrapping sticky rice on banana leaves",
+   "move": "push",
+   "sfx": "",
+   "voice": "Cả nhà ngồi quanh cái bàn con, mỗi người một nắm, ăn xong là đi làm, đi học."
+  },
+  {
+   "prompt": "a woman in a brown blouse and conical hat carrying two baskets on a shoulder pole seen from behind walking away into the mist at the end of a narrow Old Quarter street, the sky turning lighter",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tiếng rao xa dần, phố cổ bắt đầu thức dậy."
+  },
+  {
+   "prompt": "a busy modern Hanoi Old Quarter street today with shops and neon signs, daytime, no people close",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ phố cổ sáng đèn cả đêm, xôi bán trong hộp nhựa ở khắp nơi."
+  },
+  {
+   "prompt": "a small parcel of sticky rice wrapped in banana leaf on an old wooden table by a window today, soft misty light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Nhưng gói xôi lá chuối ấm tay trong buổi sáng đông năm ấy, mình vẫn nhớ hoài.",
+   "seconds": 6
+  },
+  {
+   "prompt": "a small parcel of sticky rice wrapped in banana leaf on an old wooden table by a window today, soft misty light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện bốn giờ sáng đi xếp hàng mua gạo thời bao cấp. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 1,
+   "prompt": "The woman seen from behind walks slowly along the misty street, the shoulder pole bounces, steam rises from the baskets, gentle tracking. No faces, no motorbikes, no text."
+  },
+  {
+   "clip": 4,
+   "prompt": "Thick steam rises from the basket of sticky rice in the cold dawn air, very slow push-in. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "The woman lifts the cloth from her baskets under the street lamp, steam billows into the blue mist, almost static camera. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở phố cổ Hà Nội một sáng đông năm 1992, nghe tiếng rao \"ai xôi nóng đây\" và chạy ra mua gói xôi lá chuối.\nSáng ngày xưa bạn hay ăn xôi gì, xôi xéo, xôi lạc hay xôi gấc? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #HaNoiXua #PhoCo #XoiXeo #KyUcQueNha",
+  "tags": [
+   "Hà Nội xưa",
+   "phố cổ Hà Nội",
+   "xôi xéo",
+   "gánh hàng rong",
+   "tiếng rao Hà Nội",
+   "POV Việt Nam xưa",
+   "Việt Nam thập niên 90",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở phố cổ Hà Nội năm 1992, tiếng rao xôi nóng lúc 5 giờ sáng #hanoixua #phoco #xoixeo #vietnamxua #pov",
+  "playlist": "Phố cũ Hà Nội",
+  "publish": "2026-12-27T12:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}

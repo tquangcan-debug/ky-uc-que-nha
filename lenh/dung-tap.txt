@@ -1,7 +1,5 @@
 # moi dong 1 tap trong tap-pov
-tap-11
-tap-12
-tap-13
-tap-14
-tap-15
-tap-16
+tap-17
+tap-18
+tap-19
+tap-20

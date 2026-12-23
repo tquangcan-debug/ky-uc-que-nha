@@ -1,0 +1,131 @@
+{
+ "title": "Tuổi thơ 8x 9x · Đá cầu, nhảy dây giờ ra chơi",
+ "banner": "Bạn thức dậy ở một trường làng\nhơn 30 năm về trước.",
+ "thumbnail_clip": 3,
+ "thumbnail_text": "ĐÁ CẦU\nNHẢY DÂY",
+ "end_question": "Giờ ra chơi ngày xưa bạn mê trò gì nhất?",
+ "style": "Photorealistic photograph, bright soft morning light, realistic true-to-life colors, slightly faded like an old memory, a village primary school in northern Vietnam in 1993, a yellow one-storey school building with a tiled roof, a dusty schoolyard with big old trees, children in white shirts and dark blue shorts or skirts, authentic period details, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "close-up of children's hands tying chicken feathers onto a stack of rubber bands and a small metal washer to make a shuttlecock, on a wooden desk, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Từ tối hôm trước, mình đã ngồi buộc quả cầu bằng lông gà với mấy vòng cao su.",
+   "seconds": 4
+  },
+  {
+   "prompt": "an old school bell, a metal piece hanging from a big tree in a schoolyard, a man seen from behind striking it, children rushing out of classrooms far away",
+   "move": "push",
+   "sfx": "buoc_chan",
+   "voice": "Trống ra chơi vừa điểm, cả trường ùa ra sân như ong vỡ tổ."
+  },
+  {
+   "prompt": "boys in white shirts seen from behind standing in a circle in a dusty schoolyard kicking a feather shuttlecock in the air",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bọn con trai đứng thành vòng tròn, chuyền quả cầu qua lại bằng má bàn chân."
+  },
+  {
+   "prompt": "a feather shuttlecock flying high in the air above a dusty schoolyard, big old trees, a yellow school building behind",
+   "move": "push",
+   "sfx": "",
+   "voice": "Quả cầu bay vút lên, lông gà xòe ra, đứa nào cũng ngửa cổ nhìn theo."
+  },
+  {
+   "prompt": "girls in white blouses and long hair seen from behind skipping over a long rubber band rope held by two other girls in a schoolyard",
+   "move": "push",
+   "sfx": "",
+   "voice": "Góc bên kia, bọn con gái căng dây chun, nhảy thoăn thoắt, tóc tung bay."
+  },
+  {
+   "prompt": "close-up of a long chain of coloured rubber bands looped together being held at knee height between two girls' legs, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Sợi dây làm từ cả trăm vòng chun nối lại, càng lên cao càng khó nhảy."
+  },
+  {
+   "prompt": "close-up of children's feet in worn plastic sandals kicking up dust in a schoolyard, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bụi bay mù mịt, dép đứt quai lúc nào chẳng hay."
+  },
+  {
+   "prompt": "a boy in a white shirt seen from behind lying flat on the dusty ground reaching for a shuttlecock under a wooden bench",
+   "move": "push",
+   "sfx": "",
+   "voice": "Quả cầu rơi xuống gầm ghế đá, cả bọn bò ra tranh nhau nhặt."
+  },
+  {
+   "prompt": "children seen from behind laughing and running across a schoolyard toward classrooms, a teacher standing at a doorway far away",
+   "move": "push",
+   "sfx": "nen_lang_que",
+   "voice": "Trống vào lớp, đứa nào cũng mồ hôi nhễ nhại mà vẫn còn tiếc."
+  },
+  {
+   "prompt": "close-up of a feather shuttlecock tucked inside an old school bag under a wooden desk, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Quả cầu được giấu vội vào cặp, chờ giờ ra chơi sau."
+  },
+  {
+   "prompt": "a modern empty schoolyard today with a few children seen from behind looking at phones, bright light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ trẻ con ra chơi nhiều đứa chỉ cúi đầu vào điện thoại."
+  },
+  {
+   "prompt": "an old feather shuttlecock lying on a sunlit windowsill today, a schoolyard with old trees outside",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Còn mình vẫn nhớ tiếng cười giòn tan và quả cầu lông gà tự buộc của những giờ ra chơi năm ấy.",
+   "seconds": 6
+  },
+  {
+   "prompt": "an old feather shuttlecock lying on a sunlit windowsill today, a schoolyard with old trees outside",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện gánh xôi nóng lúc năm giờ sáng ở phố cổ. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 2,
+   "prompt": "Boys seen from behind kick the feather shuttlecock up into the air in a circle, dust rises, the shuttlecock flips and falls, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 4,
+   "prompt": "A girl seen from behind jumps over the stretched rubber band rope, her hair bouncing, the other girls sway, slow pan. No faces, no text."
+  },
+  {
+   "clip": 1,
+   "prompt": "Children run out from the classrooms into the schoolyard, leaves move in the breeze, gentle push-in. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở một trường làng năm 1993, trống ra chơi vừa điểm là cả trường ùa ra đá cầu, nhảy dây. Tuổi thơ 8x 9x.\nGiờ ra chơi ngày xưa bạn mê trò gì nhất? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #TuoiTho #8x9x #TroChoiDanGian #KyUcQueNha",
+  "tags": [
+   "đá cầu",
+   "nhảy dây",
+   "trò chơi dân gian",
+   "giờ ra chơi",
+   "tuổi thơ 8x 9x",
+   "trường làng",
+   "POV Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "ký ức tuổi thơ"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở trường làng năm 1993, giờ ra chơi đá cầu nhảy dây #tuoitho #8x9x #trochoidangian #vietnamxua #pov",
+  "playlist": "Tuổi thơ 8x 9x",
+  "publish": "2026-12-26T19:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}
