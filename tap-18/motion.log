@@ -1,0 +1,5 @@
+motion clip 1: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 59s)
+motion clip 2: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 58s)
+motion clip 4: zerogpu-aoti/wan2-2-fp8da-aoti-faster loi: AppError('You have exceeded your ZeroGPU quota (105s requested vs. 65s left). Try again in 23:58:03. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
+het han muc video AI mien phi hom nay, cac canh con lai dung anh dong
+{"motion_clips": 2}
