@@ -3,3 +3,12 @@ nuoc: File:Bathtub water splashes.ogg - gradha - Public domain - https://commons
 nuoc_soi: File:Boiling water being poured into a mug for tea.ogg - cori - Public domain - https://commons.wikimedia.org/wiki/File%3ABoiling_water_being_poured_into_a_mug_for_tea.ogg
 tieng_bep: File:Frying fries going in and out of oil.ogg - ezwa - Public domain - https://commons.wikimedia.org/wiki/File%3AFrying_fries_going_in_and_out_of_oil.ogg
 la_cay: File:Rustling leaves (Gravity Sound).wav - Gravity Sound - CC BY 4.0 - https://commons.wikimedia.org/wiki/File%3ARustling_leaves_%28Gravity_Sound%29.wav
+lua_chay: File:Bones breaking wood fire ice crackling.ogg - stephan - Public domain - https://commons.wikimedia.org/wiki/File%3ABones_breaking_wood_fire_ice_crackling.ogg
+mua: File:बारिश.ogg - RandomPenguin24 - CC0 - https://commons.wikimedia.org/wiki/File%3A%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B6.ogg
+ga_gay: File:Call of Brown hawk-owl (Ninox scutulata) from South Bengal.wav - Kingshuk Mondal - CC BY 4.0 - https://commons.wikimedia.org/wiki/File%3ACall_of_Brown_hawk-owl_%28Ninox_scutulata%29_from_South_Bengal.wav
+chuong_xe_dap: File:Bicycle-bell-3.wav - Soundscape_Leuphana - CC0 - https://commons.wikimedia.org/wiki/File%3ABicycle-bell-3.wav
+chuong_nha_tho: File:Church bells - Leverkusen, 2007.oga - natalie - Public domain - https://commons.wikimedia.org/wiki/File%3AChurch_bells_-_Leverkusen%2C_2007.oga
+dan_hat_nha_tho: File:Choral Compline 29 May 2016.ogg - Trinity Church Boston - CC BY 3.0 - https://commons.wikimedia.org/wiki/File%3AChoral_Compline_29_May_2016.ogg
+phao_tet: File:Firecracker sounds 2022-12-31T23-13-02.ogg - Almanta - CC0 - https://commons.wikimedia.org/wiki/File%3AFirecracker_sounds_2022-12-31T23-13-02.ogg
+but_viet: File:292934-152 Writing-pen-paper-various marks and lines.wav - soundsnap - CC0 - https://commons.wikimedia.org/wiki/File%3A292934-152_Writing-pen-paper-various_marks_and_lines.wav
+song_que: File:Desembocadura del río Quillcay en el Río Santa.wav - Huandy Laguna Ibarra - CC BY 4.0 - https://commons.wikimedia.org/wiki/File%3ADesembocadura_del_r%C3%ADo_Quillcay_en_el_R%C3%ADo_Santa.wav
