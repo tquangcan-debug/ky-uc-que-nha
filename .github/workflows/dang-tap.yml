@@ -23,7 +23,9 @@ jobs:
           git fetch -q --depth 1 origin thanh-pham && git worktree add -q /tmp/tp FETCH_HEAD
           mkdir -p bao-cao; : > bao-cao/dang-tap.txt
           for t in $(grep -v '^#' lenh/dang-tap.txt | grep .); do
-            mkdir -p jobs/$t && cp tap-pov/$t-*.json jobs/$t/script.json && cp /tmp/tp/$t/youtube.mp4 /tmp/tp/$t/thumb.jpg jobs/$t/
+            mkdir -p jobs/$t && cp tap-pov/$t-*.json jobs/$t/script.json
+            if [ -f /tmp/tp/$t/script.json ]; then cp /tmp/tp/$t/script.json jobs/$t/script.json; python3 scripts/gop_meta.py jobs/$t/script.json tap-pov/$t-*.json; fi
+            cp /tmp/tp/$t/youtube.mp4 /tmp/tp/$t/thumb.jpg jobs/$t/
             python3 scripts/yt_upload.py jobs/$t 2>&1 | tail -1 | sed "s/^/$t /" >> bao-cao/dang-tap.txt || echo "$t LOI" >> bao-cao/dang-tap.txt
           done
           cat bao-cao/dang-tap.txt

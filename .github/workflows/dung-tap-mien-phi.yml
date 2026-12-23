@@ -69,7 +69,7 @@ jobs:
           mkdir -p jobs/tap && cp tap-pov/${{ matrix.tap }}-*.json jobs/tap/script.json
           ONLY_IMAGES=1 python3 scripts/pov.py jobs/tap 2>&1 | tee jobs/anh.log || true
           ls jobs/tap/images | wc -l
-      - name: Tieng dong that theo tung canh (Wikimedia Commons CC0)
+      - name: Tieng dong that theo tung canh (thu vien am-thanh)
         continue-on-error: true
         run: python3 scripts/sfx_commons.py jobs/tap sfx 2>&1 | tee jobs/sfx.log
       - name: Canh chuyen dong that (Wan 2.2 mien phi)

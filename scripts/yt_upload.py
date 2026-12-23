@@ -41,6 +41,8 @@ def main():
     desc = meta.get("youtube_description", "")
     if CREDIT:
         desc += "\n\n" + CREDIT
+    if meta.get("sfx_credits"):
+        desc += "\n" + meta["sfx_credits"]
     publish = a.publish_at if a.publish_at is not None else meta.get("publish")
     status = {"privacyStatus": a.privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
     if publish and a.privacy == "private":
