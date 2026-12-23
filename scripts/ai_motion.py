@@ -17,6 +17,12 @@ def main():
     job = sys.argv[1]
     sc = json.load(open(os.path.join(job, "script.json"), encoding="utf-8"))
     items = sorted(sc.get("kling", []), key=lambda k: k["clip"])
+    have = {int(k["clip"]) for k in items}
+    # con han muc thi lam them cac canh khac (chuyen dong nhe, tu nhien), uu tien canh dau video
+    for i, c in enumerate(sc["clips"]):
+        if i not in have and not c.get("cta") and "today" not in c["prompt"]:
+            items.append({"clip": i, "prompt": "Subtle natural motion in the scene: " + c["prompt"] +
+                          ". Gentle slow camera movement, light breeze, realistic. No faces, no text."})
     os.makedirs(os.path.join(job, "motion"), exist_ok=True)
     clients = {}
     done, quota = 0, False
@@ -34,7 +40,7 @@ def main():
                 clients[sp] = c
                 t = time.time()
                 r = c.predict(input_image=handle_file(img), prompt=it["prompt"], negative_prompt=NEG, steps=6,
-                              duration_seconds=max(secs, 3.5), randomize_seed=True, api_name="/generate_video")
+                              duration_seconds=float(os.environ.get('AI_CLIP_SECONDS', '3.5')), randomize_seed=True, api_name="/generate_video")
                 v = r[0] if isinstance(r, (list, tuple)) else r
                 v = v.get("video", v) if isinstance(v, dict) else v
                 shutil.copy(v, out)

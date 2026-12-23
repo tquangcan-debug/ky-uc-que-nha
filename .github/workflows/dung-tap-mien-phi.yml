@@ -53,7 +53,7 @@ jobs:
           mkdir -p jobs
           { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
             pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-            pip install -q edge-tts transformers opencv-python-headless pillow numpy gradio_client; } > jobs/cai.log 2>&1 || { tail -40 jobs/cai.log; exit 1; }
+            pip install -q edge-tts transformers 'opencv-python-headless<5' pillow numpy gradio_client; } > jobs/cai.log 2>&1 || { tail -40 jobs/cai.log; exit 1; }
           mkdir -p fonts music sfx img-cache
           curl -sL -o fonts/BeVietnamPro-SemiBold.ttf https://github.com/google/fonts/raw/main/ofl/bevietnampro/BeVietnamPro-SemiBold.ttf
           curl -fsL -o music/nhac.mp3 "$MUSIC_URL" || echo "khong tai duoc nhac"
@@ -69,6 +69,9 @@ jobs:
           mkdir -p jobs/tap && cp tap-pov/${{ matrix.tap }}-*.json jobs/tap/script.json
           ONLY_IMAGES=1 python3 scripts/pov.py jobs/tap 2>&1 | tee jobs/anh.log || true
           ls jobs/tap/images | wc -l
+      - name: Tieng dong that theo tung canh (Wikimedia Commons CC0)
+        continue-on-error: true
+        run: python3 scripts/sfx_commons.py jobs/tap sfx 2>&1 | tee jobs/sfx.log
       - name: Canh chuyen dong that (Wan 2.2 mien phi)
         continue-on-error: true
         timeout-minutes: 25

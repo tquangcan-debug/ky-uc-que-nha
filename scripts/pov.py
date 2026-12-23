@@ -50,6 +50,34 @@ def depth_map(img_bgr, mock=False):
         return fallback
 
 
+# ------------------------------------------------------------ cham diem anh
+_face = None
+
+
+def image_score(path):
+    """1.0 = tot. Tru diem khi co mat nguoi nhin thang ro (mau da duyet: khong can mat), anh mo."""
+    global _face
+    img = cv2.imread(path)
+    if img is None:
+        return 0.0
+    g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    h, w = g.shape
+    score = 1.0
+    try:
+        if _face is None:
+            xml = ENV("FACE_XML", os.path.join(os.path.dirname(os.path.abspath(__file__)), "haarcascade_frontalface_default.xml"))
+            _face = cv2.CascadeClassifier(xml)
+        faces = _face.detectMultiScale(g, scaleFactor=1.1, minNeighbors=6, minSize=(max(24, w // 40), max(24, w // 40)))
+        for (_, _, fw, fh) in faces:
+            score -= min(0.6, 25.0 * fw * fh / (w * h))   # mat cang to cang tru nhieu
+    except Exception as e:
+        log("khong cham diem mat duoc:", e)
+    sharp = cv2.Laplacian(g, cv2.CV_64F).var()
+    if sharp < 60:
+        score -= 0.2
+    return score
+
+
 # ------------------------------------------------------------ chuyen dong 2.5D
 def ease(t):
     return 0.5 - 0.5 * math.cos(math.pi * t)
@@ -168,24 +196,49 @@ def main():
     for d in ("images", "parts"):
         os.makedirs(os.path.join(job, d), exist_ok=True)
 
-    # 1) anh
+    # 1) anh: moi canh tao IMG_TRIES ban, cham diem (it mat nguoi lo ro, net) roi chon ban tot nhat
     style = sc.get("style", "")
+    tries = 1 if mock else int(ENV("IMG_TRIES", "2"))
     for i, c in enumerate(clips):
         img = os.path.join(job, "images", f"clip_{i:02d}.png")
-        if not os.path.exists(img):
-            full = c["prompt"] + ", " + style
-            cache = ENV("IMG_CACHE", "")
-            key = os.path.join(cache, provider + "-" + hashlib.sha1(full.encode()).hexdigest()[:16] + ".png") if cache else ""
-            if key and os.path.exists(key):
-                shutil.copy(key, img)              # hinh da tao o lan chay truoc: khong ton luot
-            else:
-                R.gen_image(full, img, provider, mock_idx=i)
-                if key and not mock:
-                    os.makedirs(cache, exist_ok=True)
-                    shutil.copy(img, key)
+        if os.path.exists(img):
+            continue
+        if c.get("cta") and i > 0 and c["prompt"] == clips[i - 1]["prompt"]:
+            continue                                   # canh cuoi dung lai canh mo dau, khong ton luot
+        dup = next((k for k in range(i) if clips[k]["prompt"] == c["prompt"]), None)
+        if dup is not None:                            # canh trung prompt: dung chung anh
+            shutil.copy(os.path.join(job, "images", f"clip_{dup:02d}.png"), img)
+            continue
+        full = c["prompt"] + ", " + style
+        cache = ENV("IMG_CACHE", "")
+        key = os.path.join(cache, provider + "-" + hashlib.sha1(full.encode()).hexdigest()[:16] + ".png") if cache else ""
+        if key and os.path.exists(key):
+            shutil.copy(key, img)                      # hinh da tao o lan chay truoc: khong ton luot
+            continue
+        best, best_s = None, None
+        for t in range(tries):
+            cand = os.path.join(job, "images", f"cand_{i:02d}_{t}.png")
+            try:
+                R.gen_image(full, cand, provider, mock_idx=i)
+            except SystemExit as e:
+                if best is None:
+                    raise
+                log(f"canh {i}: dung ban da co ({e})")
+                break
+            sc_ = image_score(cand)
+            log(f"canh {i} ban {t}: diem {sc_:.2f}")
+            if best_s is None or sc_ > best_s:
+                best, best_s = cand, sc_
+            if sc_ >= 0.9:                             # khong lo mat, du net: khoi tao them
+                break
+        shutil.copy(best, img)
+        if key and not mock:
+            os.makedirs(cache, exist_ok=True)
+            shutil.copy(img, key)
 
     # canh cuoi keu goi theo doi: neu trung hinh canh truoc thi quay lai canh mo dau cho do don dieu
-    if len(clips) > 2 and clips[-1].get("cta") and clips[-1]["prompt"] == clips[-2]["prompt"]:
+    last_p = os.path.join(job, "images", f"clip_{len(clips) - 1:02d}.png")
+    if len(clips) > 2 and clips[-1].get("cta") and clips[-1]["prompt"] == clips[-2]["prompt"] and not os.path.exists(last_p):
         shutil.copy(os.path.join(job, "images", "clip_00.png"), os.path.join(job, "images", f"clip_{len(clips) - 1:02d}.png"))
     if ENV("ONLY_IMAGES"):
         return
