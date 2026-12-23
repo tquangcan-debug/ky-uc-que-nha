@@ -1,0 +1,131 @@
+{
+ "title": "Làng quê Việt Nam xưa · Đêm đông chậu than, ổ rơm",
+ "banner": "Bạn thức dậy ở một làng quê Bắc Bộ\nhơn 30 năm về trước.",
+ "thumbnail_clip": 2,
+ "thumbnail_text": "ĐÊM ĐÔNG\nỔ RƠM",
+ "end_question": "Mùa đông ngày xưa nhà bạn sưởi ấm bằng gì?",
+ "style": "Photorealistic photograph, cold winter night, warm orange glow of embers and an oil lamp inside a small house, realistic true-to-life colors, slightly faded like an old memory, a village in northern Vietnam in winter 1990, a small house with mud walls and a thatched roof, wooden doors, authentic period details, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "a thatched-roof village house at night in winter, cold wind bending bamboo trees, a faint orange light through the wooden door",
+   "move": "push",
+   "sfx": "nen_lang_que",
+   "voice": "Gió bấc rít qua khe cửa, đêm đông ở quê lạnh thấu xương.",
+   "seconds": 4
+  },
+  {
+   "prompt": "an old woman in a brown jacket and headscarf seen from behind carrying a clay brazier of glowing embers into a dim room",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà gắp than hồng từ bếp cho vào cái chậu đất, bưng lên nhà trên."
+  },
+  {
+   "prompt": "a clay brazier of glowing red embers in the middle of a dim room, a family seen from behind sitting around it on a bamboo mat, oil lamp",
+   "move": "push",
+   "sfx": "",
+   "voice": "Cả nhà ngồi quây quanh chậu than, chìa tay hơ cho ấm."
+  },
+  {
+   "prompt": "close-up of small hands and old wrinkled hands held out over glowing embers in a clay brazier, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bàn tay bé xíu của mình đặt cạnh bàn tay nhăn nheo của bà, cùng hơ trên lửa hồng."
+  },
+  {
+   "prompt": "close-up of a few chestnuts and small sweet potatoes buried in hot embers in a clay brazier, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà vùi thêm mấy củ khoai, ít hạt dẻ, chẳng mấy chốc đã thơm lừng."
+  },
+  {
+   "prompt": "a boy in a faded padded jacket seen from behind spreading a thick layer of golden straw on a wooden bed in a dim room, oil lamp light",
+   "move": "push",
+   "sfx": "",
+   "voice": "Trước khi ngủ, mẹ trải một lớp rơm thật dày dưới chiếu cho ấm lưng."
+  },
+  {
+   "prompt": "a wooden bed covered with a thick layer of golden straw and an old woven mat, a thin old blanket, warm lamp light, no people",
+   "move": "push",
+   "sfx": "",
+   "voice": "Ổ rơm mới phơi khô, nằm xuống nghe sột soạt, thơm mùi nắng."
+  },
+  {
+   "prompt": "two children seen from behind curled up together under an old blanket on a straw bed, only their hair visible, dim lamp light",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hai anh em chui vào chăn, rúc vào nhau, chân lạnh cóng mà vẫn khúc khích cười."
+  },
+  {
+   "prompt": "an old woman seen from behind sitting by a dying clay brazier at night, telling stories, the room dim and warm",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà ngồi bên chậu than kể chuyện cổ tích, giọng đều đều, mình nghe đến đâu díp mắt đến đó."
+  },
+  {
+   "prompt": "an oil lamp on a wooden table with its flame turned down low, embers dimming in a clay brazier, dark quiet room",
+   "move": "push",
+   "sfx": "",
+   "voice": "Đèn dầu vặn nhỏ dần, than tàn dần, ngoài kia gió vẫn thổi."
+  },
+  {
+   "prompt": "a modern bedroom with an electric heater and a thick duvet today, soft light, empty",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ có điều hòa, có chăn bông dày, chẳng còn ai phải nằm ổ rơm nữa."
+  },
+  {
+   "prompt": "a handful of golden straw and a cold clay brazier on an old wooden bed today, soft winter window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Vậy mà mình vẫn nhớ cái ấm áp của ổ rơm và chậu than bên bà những đêm đông năm ấy.",
+   "seconds": 6
+  },
+  {
+   "prompt": "a handful of golden straw and a cold clay brazier on an old wooden bed today, soft winter window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Còn nhiều chuyện ngày xưa lắm, theo dõi kênh để mình kể tiếp cho bạn nghe nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "Cold wind bends the bamboo trees around the thatched house at night, the warm light through the door flickers, slow push-in. No faces, no text."
+  },
+  {
+   "clip": 2,
+   "prompt": "Embers glow and pulse in the clay brazier, faint smoke rises, the family seen from behind shifts slightly, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "Small hands and old hands hover over the glowing embers, sparks drift up, very slow push-in. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở một làng quê Bắc Bộ mùa đông năm 1990, ngồi bên chậu than hồng với bà rồi ngủ trong ổ rơm thơm mùi nắng.\nMùa đông ngày xưa nhà bạn sưởi ấm bằng gì? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #LangQue #MuaDong #VietNamXua #KyUcQueNha",
+  "tags": [
+   "làng quê Việt Nam xưa",
+   "mùa đông ngày xưa",
+   "ổ rơm",
+   "chậu than",
+   "ký ức tuổi thơ",
+   "bà kể chuyện",
+   "POV Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở làng quê Bắc Bộ đêm đông năm 1990 #langque #muadong #orom #vietnamxua #pov",
+  "playlist": "Làng quê ngày ấy",
+  "publish": "2026-12-27T07:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}

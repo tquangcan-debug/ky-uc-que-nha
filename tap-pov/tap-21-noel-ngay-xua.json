@@ -1,0 +1,131 @@
+{
+ "title": "Hà Nội xưa · Đêm Noel đi xem hang đá nhà thờ",
+ "banner": "Bạn thức dậy ở Hà Nội\nmột đêm Noel hơn 30 năm về trước.",
+ "thumbnail_clip": 3,
+ "thumbnail_text": "ĐÊM NOEL\nNGÀY XƯA",
+ "end_question": "Đêm Noel ngày xưa bạn đi chơi ở đâu, với ai?",
+ "style": "Photorealistic photograph, cold winter night, warm yellow street lamps and small coloured light bulbs, light mist, realistic true-to-life colors, slightly faded like an old memory, Hanoi in December 1994, old streets with bare trees, bicycles, authentic period details, no motorbikes, no modern objects, no readable text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "clips": [
+  {
+   "prompt": "a string of small coloured light bulbs blinking above an old Hanoi street at night in winter mist, bare trees, a few bicycles passing far away",
+   "move": "push",
+   "sfx": "nen_lang_que",
+   "voice": "Những bóng đèn nhấp nháy xanh đỏ vừa được giăng lên, phố cũ bỗng sáng bừng giữa đêm đông.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a boy in a thick padded jacket and woolen hat seen from behind and a girl in a red coat seen from behind riding on the rear rack of a bicycle pedalled by a man, cold night street, warm lamps",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tối hôm ấy bố chở hai anh em đi xem Noel, ngồi sau xe co ro mà háo hức lắm."
+  },
+  {
+   "prompt": "a large crowd of people in winter coats seen from behind walking slowly toward an old gothic cathedral lit by warm lights at night, bicycles parked along the street",
+   "move": "push",
+   "sfx": "",
+   "voice": "Đường đến nhà thờ đông nghịt, người đi bộ, người dắt xe, ai cũng mặc áo bông dày cộp."
+  },
+  {
+   "prompt": "a simple nativity scene made of rocks and straw with small figurines and a star made of paper, lit by warm bulbs, in front of an old cathedral at night, people seen from behind looking",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hang đá dựng bằng rơm với giấy bồi, có ngôi sao lấp lánh trên cao, nhìn mãi không chán."
+  },
+  {
+   "prompt": "close-up of a child's gloved hand holding a small paper star lantern on a stick at night, warm light, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình được bố mua cho cái đèn ông sao nhỏ, cầm khư khư suốt buổi tối."
+  },
+  {
+   "prompt": "a street vendor seen from behind roasting sweet potatoes and corn over a small charcoal stove on the pavement near a cathedral at night, smoke rising",
+   "move": "push",
+   "sfx": "",
+   "voice": "Ven đường có bà bán khoai nướng, mùi thơm bay lẫn trong sương lạnh."
+  },
+  {
+   "prompt": "close-up of children's hands sharing a steaming roasted sweet potato broken in half, cold night, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hai anh em bẻ đôi củ khoai, thổi phù phù, ăn ngon hơn cả bánh kẹo."
+  },
+  {
+   "prompt": "a man in a padded jacket seen from behind lifting a small girl onto his shoulders in a crowd at night to see the lights of a cathedral",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bố công em gái lên vai cho em nhìn cho rõ, còn mình kiễng chân đứng bên cạnh."
+  },
+  {
+   "prompt": "a choir singing heard from far away, warm light coming from the open doors of an old cathedral at night, silhouettes of people at the doorway",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tiếng hát từ trong nhà thờ vọng ra, êm như ru giữa trời đông."
+  },
+  {
+   "prompt": "a bicycle with a man and two children seen from behind riding home along a quiet misty street lit by yellow lamps late at night",
+   "move": "pull",
+   "sfx": "buoc_chan",
+   "voice": "Đêm khuya cả nhà đạp xe về, em gái ngủ gục sau lưng bố lúc nào chẳng hay."
+  },
+  {
+   "prompt": "a modern brightly decorated shopping street with big LED Christmas decorations and crowds today, night",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ Noel đèn sáng rực khắp nơi, đi đâu cũng có cây thông lớn."
+  },
+  {
+   "prompt": "a small paper star lantern lying on an old wooden table by a misty window at night today, warm lamp light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Nhưng đêm Noel đẹp nhất với mình vẫn là cái đêm co ro sau xe bố năm ấy.",
+   "seconds": 6
+  },
+  {
+   "prompt": "a small paper star lantern lying on an old wooden table by a misty window at night today, warm lamp light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện những đêm đông ngồi bên chậu than, ngủ trong ổ rơm. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "Small coloured light bulbs blink along the old street at night, mist drifts slowly, a bicycle passes far away, slow push-in. No faces, no motorbikes, no text."
+  },
+  {
+   "clip": 2,
+   "prompt": "The crowd seen from behind walks slowly toward the lit cathedral, coats and scarves moving, warm lights flicker, gentle tracking. No faces, no text."
+  },
+  {
+   "clip": 5,
+   "prompt": "Smoke and embers rise from the small charcoal stove as the vendor turns the sweet potatoes, mist drifts, almost static camera. No faces, no text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở Hà Nội một đêm Noel năm 1994, ngồi sau xe đạp của bố đi xem hang đá nhà thờ, ăn củ khoai nướng giữa trời đông.\nĐêm Noel ngày xưa bạn đi chơi ở đâu, với ai? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #Noel #HaNoiXua #GiangSinh #KyUcQueNha",
+  "tags": [
+   "Noel ngày xưa",
+   "Giáng sinh ngày xưa",
+   "Hà Nội xưa",
+   "đêm Noel Hà Nội",
+   "nhà thờ Lớn",
+   "Hà Nội thập niên 90",
+   "POV Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "hoài niệm"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở Hà Nội đêm Noel năm 1994 #noel #giangsinh #hanoixua #vietnamxua #pov",
+  "playlist": "Phố cũ Hà Nội",
+  "publish": "2026-12-25T07:00:00+07:00"
+ },
+ "retention": {
+  "hook_first_clip_motion": true,
+  "loudnorm": "-14 LUFS",
+  "sfx_louder": true
+ }
+}
