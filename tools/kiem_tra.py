@@ -1,12 +1,12 @@
-"""Xem ket qua tim am thanh tren Wikimedia Commons va giay phep."""
-import sys
-sys.path.insert(0, "scripts")
-import sfx_commons as S
-for q in ["fire crackling", "fire", "rooster", "rain", "wind", "crickets", "birds", "market", "children playing", "bicycle bell", "footsteps", "water"]:
+"""Xem cach tim am thanh tren BigSoundBank."""
+import urllib.request, re
+UA = {"User-Agent": "Mozilla/5.0"}
+for u in ["https://bigsoundbank.com/search?q=fire", "https://bigsoundbank.com/search.php?q=fire", "https://bigsoundbank.com/?s=fire"]:
     try:
-        d = S.get({"action": "query", "generator": "search", "gsrsearch": f"filetype:audio {q}", "gsrnamespace": 6, "gsrlimit": 10,
-                   "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiextmetadatafilter": "LicenseShortName"})
-        ps = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
-        print(q, "->", [(p["title"][5:45], (p.get("imageinfo") or [{}])[0].get("extmetadata", {}).get("LicenseShortName", {}).get("value")) for p in ps])
+        h = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30).read().decode("utf-8", "ignore")
+        print(u, len(h))
+        print(sorted(set(re.findall(r'href="([^"]*(?:sound|detail)[^"]*)"', h)))[:25])
+        print(sorted(set(re.findall(r'UPLOAD/mp3/(\d+)\.mp3', h)))[:25])
+        print(re.findall(r'<title>(.*?)</title>', h))
     except Exception as e:
-        print(q, "loi", e)
+        print(u, "loi", e)
