@@ -122,7 +122,8 @@
   "tiktok": "POV: Bạn thức dậy ở Hà Nội đêm Noel năm 1994 #noel #giangsinh #hanoixua #vietnamxua #pov",
   "playlist": "Phố cũ Hà Nội",
   "publish": "2026-12-25T07:00:00+07:00",
-  "sfx_credits": "Âm thanh (Wikimedia Commons): Choral Compline 29 May 2016.ogg - Trinity Church Boston - CC BY 3.0"
+  "sfx_credits": "Âm thanh (Wikimedia Commons): Choral Compline 29 May 2016.ogg - Trinity Church Boston - CC BY 3.0",
+  "voice_credit": "Giọng đọc: ElevenLabs (elevenlabs.io)"
  },
  "retention": {
   "hook_first_clip_motion": true,
