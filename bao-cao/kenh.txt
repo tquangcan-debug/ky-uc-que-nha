@@ -1,5 +1,7 @@
-token_ok 2026-12-24 12:54:59.009302
-kenh Ký Ức Quê Nhà {"viewCount": "5194", "subscriberCount": "31", "hiddenSubscriberCount": false, "videoCount": "13"}
+refresh_token_expires_in 477455
+token_ok 2026-12-24 13:02:20.717682
+kenh Ký Ức Quê Nhà {"viewCount": "5194", "subscriberCount": "31", "hiddenSubscriberCount": false, "videoCount": "14"}
+{"id": "WCZqjemyFr0", "title": "Bữa cơm ngày ấy · Bếp rơm chiều đông khói cay mắt", "published": "2026-12-24T12:00:02Z", "privacy": "public", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT1M29S", "tags": 10}
 {"id": "0IX4nDtW4tI", "title": "Hà Nội xưa · Bếp than ngô nướng ngày gió mùa", "published": "2026-12-24T05:00:24Z", "privacy": "public", "publishAt": null, "view": "4", "like": "0", "cmt": "0", "dur": "PT1M34S", "tags": 10}
 {"id": "Vq5nQB860jI", "title": "Làng quê Việt Nam xưa · Đêm đông chậu than, ổ rơm", "published": "2026-12-24T03:26:08Z", "privacy": "private", "publishAt": "2026-12-28T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M27S", "tags": 10}
 {"id": "0buETqq5WPk", "title": "Thời bao cấp · Bốn giờ sáng xếp hàng mua gạo", "published": "2026-12-24T03:25:59Z", "privacy": "private", "publishAt": "2026-12-27T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M24S", "tags": 10}
@@ -11,7 +13,6 @@ kenh Ký Ức Quê Nhà {"viewCount": "5194", "subscriberCount": "31", "hiddenSu
 {"id": "C7iuwfUA_hA", "title": "Thời bao cấp · Chiếc xe đạp Phượng Hoàng cả xóm ra xem", "published": "2026-12-23T02:03:29Z", "privacy": "private", "publishAt": "2026-12-26T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M27S", "tags": 10}
 {"id": "8Fzhr-XlUuc", "title": "Nghề xưa · Bơm mực bút máy đầu cổng trường", "published": "2026-12-23T00:42:22Z", "privacy": "private", "publishAt": "2026-12-25T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M22S", "tags": 10}
 {"id": "397fQQIM81w", "title": "Làng quê Việt Nam xưa · Phiên chợ quê buổi sớm", "published": "2026-12-23T00:42:13Z", "privacy": "private", "publishAt": "2026-12-25T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M30S", "tags": 10}
-{"id": "WCZqjemyFr0", "title": "Bữa cơm ngày ấy · Bếp rơm chiều đông khói cay mắt", "published": "2026-12-23T00:42:07Z", "privacy": "private", "publishAt": "2026-12-24T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M29S", "tags": 10}
 {"id": "eDDohwfKmdQ", "title": "Nghề xưa Việt Nam · Bác sửa xe đạp đầu ngõ", "published": "2026-11-30T05:00:41Z", "privacy": "public", "publishAt": null, "view": "485", "like": "6", "cmt": "0", "dur": "PT1M4S", "tags": 10}
 {"id": "tUKXyIs18Yw", "title": "Hà Nội xưa · Gánh cốm Vòng mùa thu", "published": "2026-11-29T12:00:36Z", "privacy": "public", "publishAt": null, "view": "229", "like": "2", "cmt": "0", "dur": "PT1M9S", "tags": 10}
 {"id": "aQD8vZ0bDuc", "title": "Làng quê Việt Nam xưa · Buổi chiều chăn trâu ngoài đồng", "published": "2026-11-29T05:00:21Z", "privacy": "public", "publishAt": null, "view": "603", "like": "6", "cmt": "0", "dur": "PT1M4S", "tags": 10}
@@ -25,4 +26,4 @@ kenh Ký Ức Quê Nhà {"viewCount": "5194", "subscriberCount": "31", "hiddenSu
 {"id": "I7_S1PyvoEs", "title": "🌱 Tập 1: \"Theo Sunny Gieo Hạt\"", "published": "2025-05-08T16:05:39Z", "privacy": "private", "publishAt": null, "view": "7", "like": "1", "cmt": "0", "dur": "PT41S", "tags": 10}
 {"id": "yTTEvkcIyOc", "title": "Kiên trì – Sức mạnh âm thầm tạo nên kỳ tích", "published": "2025-05-07T00:01:03Z", "privacy": "private", "publishAt": null, "view": "2", "like": "0", "cmt": "0", "dur": "PT12S", "tags": 0}
 {"id": "LTMaSYi94e0", "title": "Khó khăn – Cơ hội để trưởng thành", "published": "2025-05-06T23:30:05Z", "privacy": "private", "publishAt": null, "view": "8", "like": "0", "cmt": "0", "dur": "PT18S", "tags": 0}
-Thu Dec 24 11:55:00 UTC 2026
+Thu Dec 24 12:02:22 UTC 2026
