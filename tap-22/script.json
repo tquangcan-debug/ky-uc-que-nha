@@ -4,12 +4,12 @@
  "thumbnail_clip": 2,
  "thumbnail_text": "ĐÊM ĐÔNG\nỔ RƠM",
  "end_question": "Mùa đông ngày xưa nhà bạn sưởi ấm bằng gì?",
- "style": "Photorealistic photograph, cold winter night, warm orange glow of embers and an oil lamp inside a small house, realistic true-to-life colors, slightly faded like an old memory, a village in northern Vietnam in winter 1990, a small house with mud walls and a thatched roof, wooden doors, authentic period details, no modern objects, no text, no logos, no close-up faces",
+ "style": "Photorealistic photograph, cold winter night, warm orange glow of embers and an oil lamp inside a small house, realistic true-to-life colors, slightly faded like an old memory, a village in northern Vietnam in winter 1990, a small house with mud walls and a thatched roof, wooden doors, authentic period details, no modern objects, northern Vietnam never has snow, no snow, no frost, no white ground, no text, no logos, no close-up faces",
  "clip_seconds": 5,
  "no_captions": true,
  "clips": [
   {
-   "prompt": "a thatched-roof village house at night in winter, cold wind bending bamboo trees, a faint orange light through the wooden door",
+   "prompt": "a long rectangular three-room village house with a thick thatched straw roof and yellow mud walls in the Red River Delta at night in winter, a dry brick courtyard, cold wind bending bamboo trees, a faint orange light through the wooden door, no snow, no frost",
    "move": "push",
    "sfx": "nen_lang_que",
    "voice": "Gió bấc rít qua khe cửa, đêm đông ở quê lạnh thấu xương.",
@@ -22,7 +22,7 @@
    "voice": "Bà gắp than hồng từ bếp cho vào cái chậu đất, bưng lên nhà trên."
   },
   {
-   "prompt": "a clay brazier of glowing red embers in the middle of a dim room, a family seen from behind sitting around it on a bamboo mat, oil lamp",
+   "prompt": "a clay brazier of glowing red embers in the middle of a dim room, a family all seen from behind with their backs to the camera sitting around it on a bamboo mat, oil lamp, faces not visible",
    "move": "push",
    "sfx": "tv_lua_chay",
    "voice": "Cả nhà ngồi quây quanh chậu than, chìa tay hơ cho ấm."
