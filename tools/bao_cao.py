@@ -15,9 +15,9 @@ ch = yt.channels().list(part="statistics,contentDetails,snippet", mine=True).exe
 print("kenh", ch["snippet"]["title"], json.dumps(ch["statistics"]))
 up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
 ids = [i["contentDetails"]["videoId"] for i in yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=30).execute()["items"]]
-vs = yt.videos().list(part="snippet,statistics,status", id=",".join(ids)).execute()["items"]
+vs = yt.videos().list(part="snippet,statistics,status,contentDetails", id=",".join(ids)).execute()["items"]
 for v in vs:
     s, st = v["statistics"], v["status"]
     print(json.dumps({"id": v["id"], "title": v["snippet"]["title"][:60], "published": v["snippet"]["publishedAt"],
                       "privacy": st["privacyStatus"], "publishAt": st.get("publishAt"),
-                      "view": s.get("viewCount"), "like": s.get("likeCount"), "cmt": s.get("commentCount")}, ensure_ascii=False))
+                      "view": s.get("viewCount"), "like": s.get("likeCount"), "cmt": s.get("commentCount"), "dur": v["contentDetails"]["duration"], "tags": len(v["snippet"].get("tags", []))}, ensure_ascii=False))
