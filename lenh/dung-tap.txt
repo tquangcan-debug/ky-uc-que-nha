@@ -1,5 +1,5 @@
-# moi dong 1 tap trong tap-pov (chay lai 23/12 lan 2)
-tap-17
-tap-18
+# moi dong 1 tap trong tap-pov (24/12)
+tap-21
 tap-19
 tap-20
+tap-22
