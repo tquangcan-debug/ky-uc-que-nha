@@ -4,12 +4,12 @@
  "thumbnail_clip": 2,
  "thumbnail_text": "XE ĐẠP\nPHƯỢNG HOÀNG",
  "end_question": "Nhà bạn ngày xưa có chiếc xe đạp nào, Phượng Hoàng, Thống Nhất hay Mi-pha?",
- "style": "Photorealistic photograph, soft warm late afternoon light, realistic true-to-life colors, slightly faded like an old memory, a small neighbourhood on the edge of Hanoi in 1987, subsidy era, simple brick houses with tiled roofs, a shared courtyard, authentic period details, no motorbikes, no modern objects, no text, no logos, no close-up faces",
+ "style": "Photorealistic photograph, soft warm late afternoon light, realistic true-to-life colors, slightly faded like an old memory, a small neighbourhood on the edge of Hanoi in 1987, subsidy era, simple brick houses with tiled roofs, a shared courtyard, authentic period details, no motorbikes, no modern objects, every bicycle is a black 1980s Chinese roadster with straight chrome handlebars and rod brakes, no hand brake levers, no cables, no mountain bikes, no text, no logos, no close-up faces",
  "clip_seconds": 5,
  "no_captions": true,
  "clips": [
   {
-   "prompt": "close-up of a shiny chrome bicycle bell on the handlebar of a brand new black old-style Chinese bicycle, warm afternoon light",
+   "prompt": "close-up of a shiny chrome bicycle bell on the straight flat chrome handlebar of a brand new black 1980s Chinese Phoenix roadster bicycle, plain black rubber grips, rod brakes, no hand brake levers, no cables, warm afternoon light",
    "move": "push",
    "sfx": "nen_lang_que",
    "voice": "Kính coong! Tiếng chuông xe đạp mới tinh vang lên ngay đầu ngõ.",
@@ -64,7 +64,7 @@
    "voice": "Bạn bè ngoái lại nhìn theo, mình sướng suốt cả buổi học."
   },
   {
-   "prompt": "close-up of a child's hand ringing the chrome bell of an old bicycle, no face",
+   "prompt": "close-up of a child's hand ringing the chrome bell on the straight chrome handlebar of an old black 1980s roadster bicycle with rod brakes, no brake levers, no face",
    "move": "push",
    "sfx": "",
    "voice": "Thỉnh thoảng mình lại lén bấm chuông, chỉ để nghe cái tiếng kính coong ấy."
