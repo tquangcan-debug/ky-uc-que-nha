@@ -1,5 +1,3 @@
-# moi dong 1 tap trong tap-pov (24/12 9h40)
-tap-21
-tap-19
-tap-20
-tap-22
+# 24/12 19h: ban ngan 55s
+tap-23
+tap-24

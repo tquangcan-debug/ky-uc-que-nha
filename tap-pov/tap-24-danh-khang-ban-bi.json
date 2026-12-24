@@ -1,0 +1,95 @@
+{
+ "title": "Tuổi thơ 8x 9x · Đánh khăng, bắn bi ở sân đình",
+ "banner": "Bạn thức dậy ở sân đình làng\nhơn 30 năm về trước.",
+ "thumbnail_clip": 2,
+ "thumbnail_text": "ĐÁNH KHĂNG\nBẮN BI",
+ "end_question": "Hồi bé bạn chơi bi hay đánh khăng giỏi hơn?",
+ "style": "Photorealistic photograph, warm late afternoon winter sunlight, realistic true-to-life colors, slightly faded like an old memory, the brick courtyard of an old village communal house in northern Vietnam in 1991, curved tiled roofs, a huge old banyan tree, dry leaves on the ground, village boys in faded shirts and shorts, authentic period details, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "A boy seen from behind flicks a short bamboo stick up from a small hole with a long stick and strikes it, the short stick flies away, dust rises, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 2,
+   "prompt": "A finger flicks a glass marble across the dusty brick ground, it rolls and hits another marble, close low camera. No faces, no text."
+  },
+  {
+   "clip": 4,
+   "prompt": "Boys seen from behind run across the courtyard chasing each other, dry leaves swirl, banyan branches sway, slow pan. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "a boy seen from behind in a faded blue shirt swinging a long bamboo stick to strike a short bamboo stick flying up from a small hole in the dusty ground, other boys watching from far behind, banyan tree",
+   "move": "push",
+   "sfx": "tre_choi",
+   "voice": "Tan học là cả bọn chạy thẳng ra sân đình, đứa nào cũng giắt sẵn cây khăng.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a short bamboo stick flying through the air over a brick courtyard, boys seen from behind looking up, curved tiled roof of the communal house",
+   "move": "pan",
+   "sfx": "tre_choi",
+   "voice": "Một cú đánh thật căng, que khăng bay vèo qua cả gốc đa."
+  },
+  {
+   "prompt": "close-up low angle of colorful glass marbles on dusty brick ground, a child's finger about to flick one, small hole dug in the ground, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Chán khăng thì bò ra đất bắn bi, áo quần lấm lem hết."
+  },
+  {
+   "prompt": "a small cloth pouch spilling colorful glass marbles into a child's dirty palm, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Túi bi đầy là cả một gia tài, tối về còn giấu dưới gối."
+  },
+  {
+   "prompt": "boys seen from behind running and chasing each other across the courtyard of the communal house, dry banyan leaves swirling, golden sunset light",
+   "move": "pan",
+   "sfx": "tre_choi",
+   "voice": ""
+  },
+  {
+   "prompt": "a mother seen from far away standing at the gate of the communal house at dusk calling, boys running towards her seen from behind, smoke from kitchens rising over the village",
+   "move": "push",
+   "sfx": "la_cay",
+   "voice": "Chỉ đến khi mẹ đứng đầu ngõ gọi về ăn cơm, cả bọn mới chịu tan."
+  },
+  {
+   "prompt": "the courtyard of the same communal house today, clean new tiles, nobody playing, the old banyan tree, quiet afternoon",
+   "move": "pull",
+   "sfx": "la_cay",
+   "voice": "Sân đình bây giờ vẫn còn đó, chỉ là chẳng còn tiếng trẻ con gọi nhau nữa."
+  },
+  {
+   "prompt": "a few old glass marbles and a bamboo stick lying on a wooden table today, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện nồi bánh chưng đêm cuối năm. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở sân đình làng năm 1991, tan học là cả bọn ra đánh khăng, bắn bi tới tối mịt.\nHồi bé bạn chơi bi hay đánh khăng giỏi hơn? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #TuoiTho #8x9x #TroChoiDanGian #KyUcQueNha",
+  "tags": [
+   "đánh khăng",
+   "bắn bi",
+   "trò chơi dân gian",
+   "sân đình",
+   "tuổi thơ 8x 9x",
+   "làng quê Việt Nam xưa",
+   "POV Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "ký ức tuổi thơ"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở sân đình năm 1991, đánh khăng bắn bi tới tối #tuoitho #8x9x #trochoidangian #vietnamxua #pov",
+  "playlist": "Tuổi thơ 8x 9x",
+  "publish": "2026-12-29T12:00:00+07:00"
+ }
+}

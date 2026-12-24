@@ -1,0 +1,101 @@
+{
+ "title": "Làng quê Việt Nam xưa · Tát ao bắt cá cuối năm",
+ "banner": "Bạn thức dậy ở một làng quê\nhơn 30 năm về trước.",
+ "thumbnail_clip": 3,
+ "thumbnail_text": "TÁT AO\nBẮT CÁ",
+ "end_question": "Ngày bé bạn đã từng lội ao bắt cá chưa?",
+ "style": "Photorealistic photograph, soft overcast winter light, realistic true-to-life colors, slightly faded like an old memory, a village in the Red River Delta of northern Vietnam in 1992, a small muddy pond behind a tiled-roof house with bamboo groves and banana trees, villagers in rolled-up trousers and faded shirts, a boy of about nine in a faded brown shirt and rolled-up black shorts, authentic period details, no modern objects, no text, no logos, no close-up faces",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "Two men seen from behind swing a woven bamboo bucket on ropes, scooping muddy water out of the pond and throwing it over the bank, water splashes, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "Hands grab a wriggling fish in the thick mud, mud splashes, the fish flaps its tail, almost static close camera. No faces, no text."
+  },
+  {
+   "clip": 5,
+   "prompt": "Children seen from behind run along the pond bank laughing, carrying a bamboo basket, bamboo leaves sway, slow pan. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "two men seen from behind standing on a pond bank swinging a woven bamboo bucket on ropes to bail muddy water out of a half-empty pond, water splashing over the bank, a boy watching from the side, seen from behind",
+   "move": "push",
+   "sfx": "nuoc",
+   "voice": "Cuối năm, cả xóm kéo nhau ra tát cạn cái ao sau nhà.",
+   "seconds": 4
+  },
+  {
+   "prompt": "the pond almost empty, a thin layer of brown water over thick mud, fish fins breaking the surface, bamboo groves around, overcast sky",
+   "move": "pan",
+   "sfx": "nuoc",
+   "voice": "Nước rút đến đâu, cá quẫy lên trắng cả mặt bùn đến đấy."
+  },
+  {
+   "prompt": "a boy of about nine seen from behind, faded brown shirt, rolled-up black shorts, stepping barefoot into the thick mud of the pond, mud up to his knees",
+   "move": "push",
+   "sfx": "nuoc",
+   "voice": "Mình xắn quần lội xuống, bùn ngập tới đầu gối, lạnh buốt mà chẳng ai chịu lên."
+  },
+  {
+   "prompt": "close-up of muddy hands catching a wriggling silver carp in thick pond mud, splashes of mud, no faces",
+   "move": "push",
+   "sfx": "nuoc",
+   "voice": "Con cá chép to bằng bắp tay, trơn tuột, ôm mãi mới giữ được."
+  },
+  {
+   "prompt": "a woven bamboo basket on the pond bank full of fish, snakehead and carp and small catfish, muddy footprints around",
+   "move": "pull",
+   "sfx": "",
+   "voice": ""
+  },
+  {
+   "prompt": "children seen from behind running along the muddy pond bank carrying a bamboo basket together, faded clothes covered in mud, bamboo groves and banana trees",
+   "move": "pan",
+   "sfx": "tre_choi",
+   "voice": "Cá to để dành cho Tết, cá nhỏ chia đều cho cả xóm mang về."
+  },
+  {
+   "prompt": "a mother seen from behind in a brown blouse cleaning fish beside a well in a brick courtyard, a small charcoal stove smoking nearby, evening light",
+   "move": "push",
+   "sfx": "tieng_bep",
+   "voice": "Tối hôm ấy, nồi cá kho của mẹ thơm lừng cả nhà."
+  },
+  {
+   "prompt": "a quiet pond today with clear still water and a concrete bank, a few bamboo trees left, overcast winter sky, nobody around",
+   "move": "pull",
+   "sfx": "la_cay",
+   "voice": "Giờ ao làng kè bê tông cả rồi, chẳng còn mùa tát ao nữa."
+  },
+  {
+   "prompt": "a woven bamboo basket lying on a pond bank today, still water behind",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện đánh khăng, bắn bi ở sân đình. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Bạn thức dậy ở một làng quê năm 1992, cuối năm cả xóm tát ao bắt cá chuẩn bị Tết.\nNgày bé bạn đã từng lội ao bắt cá chưa? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #LangQue #TuoiTho #VietNamXua #KyUcQueNha",
+  "tags": [
+   "tát ao",
+   "bắt cá",
+   "làng quê Việt Nam xưa",
+   "cuối năm",
+   "tuổi thơ 8x 9x",
+   "miền Bắc xưa",
+   "POV Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "ký ức tuổi thơ"
+  ],
+  "tiktok": "POV: Bạn thức dậy ở làng quê năm 1992, cuối năm cả xóm tát ao bắt cá #langque #tuoitho #vietnamxua #pov",
+  "playlist": "Làng quê ngày ấy",
+  "publish": "2026-12-28T19:00:00+07:00"
+ }
+}
