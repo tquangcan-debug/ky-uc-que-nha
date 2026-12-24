@@ -29,3 +29,10 @@ for v in vs:
     print(json.dumps({"id": v["id"], "title": v["snippet"]["title"][:60], "published": v["snippet"]["publishedAt"],
                       "privacy": st["privacyStatus"], "publishAt": st.get("publishAt"),
                       "view": s.get("viewCount"), "like": s.get("likeCount"), "cmt": s.get("commentCount"), "dur": v["contentDetails"]["duration"], "tags": len(v["snippet"].get("tags", []))}, ensure_ascii=False))
+# Kiem tra binh luan co bi tat khong
+for v in [x for x in vs if x["status"]["privacyStatus"] == "public"][:4]:
+    try:
+        n = len(yt.commentThreads().list(part="id", videoId=v["id"], maxResults=5).execute().get("items", []))
+        print("binh_luan", v["id"], "mo", n, "madeForKids", v["status"].get("madeForKids"))
+    except Exception as e:
+        print("binh_luan", v["id"], "loi", str(e)[:160])
