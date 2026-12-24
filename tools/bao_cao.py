@@ -7,6 +7,14 @@ info = json.loads(os.environ["YT_TOKEN_JSON"])
 if not info.get("client_id"):
     cs = json.loads(os.environ["YT_CLIENT_SECRET_JSON"]); cs = cs.get("installed") or cs.get("web")
     info["client_id"], info["client_secret"] = cs["client_id"], cs["client_secret"]
+try:
+    import urllib.request, urllib.parse
+    body = urllib.parse.urlencode({"grant_type": "refresh_token", "refresh_token": info["refresh_token"],
+                                   "client_id": info["client_id"], "client_secret": info["client_secret"]}).encode()
+    r = json.loads(urllib.request.urlopen("https://oauth2.googleapis.com/token", body, timeout=30).read())
+    print("refresh_token_expires_in", r.get("refresh_token_expires_in"))  # chi in so giay, khong in token
+except Exception as e:
+    print("refresh_token_expires_in loi", type(e).__name__)
 c = Credentials.from_authorized_user_info(info)
 c.refresh(Request())
 print("token_ok", c.expiry)
