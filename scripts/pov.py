@@ -153,7 +153,7 @@ def ai_clip(src, out, seconds):
 
 # ------------------------------------------------------------ chu tren man hinh
 BN = "\\N"
-def write_ass(path, banner, cues, end_q, total):
+def write_ass(path, banner, cues, end_q, total, banner_size=58):
     fn = R.FONT_NAME
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -163,7 +163,7 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Banner,{fn},58,&H0040E6FF,&H0040E6FF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,40,40,{int(ENV('BANNER_MARGIN', '260'))},1
+Style: Banner,{fn},{int(banner_size)},&H0040E6FF,&H0040E6FF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,40,40,{int(ENV('BANNER_MARGIN', '260'))},1
 Style: Cap,{fn},58,&H0040E6FF,&H0040E6FF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,2,50,50,{int(ENV("CAP_MARGIN", "430"))},1
 Style: End,{fn},78,&H00B8F2FF,&H00FFFFFF,&H00101010,&H78000000,1,0,0,0,100,100,0,0,1,6,3,5,80,80,0,1
 
@@ -307,7 +307,7 @@ def main():
     if sc.get("no_captions"):
         cues = []                          # mau da duyet: chi giu dong cau moc tren cung
     ass = os.path.join(job, "subs.ass")
-    write_ass(ass, sc.get("banner", ""), [x for x in cues if x[2]], sc.get("end_question", ""), total)
+    write_ass(ass, sc.get("banner", ""), [x for x in cues if x[2]], sc.get("end_question", ""), total, sc.get("banner_size", 58))
 
     # 4) noi clip bang xfade + chu
     inputs, fc = [], []

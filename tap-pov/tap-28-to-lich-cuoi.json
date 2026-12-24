@@ -1,0 +1,104 @@
+{
+ "title": "Bố bóc tờ lịch cuối cùng của năm · 31/12/1993",
+ "banner": "31/12/1993.\nTờ lịch cuối cùng.",
+ "banner_size": 80,
+ "thumbnail_clip": 1,
+ "thumbnail_text": "TỜ LỊCH\nCUỐI CÙNG",
+ "end_question": "Nhà bạn ngày xưa ai là người bóc lịch mỗi sáng?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the last day of December 1993, authentic period details, no modern objects, no snow, no frost, no text, no logos, no close-up faces, people seen from behind or far away, a tiled-roof brick house with lime-washed yellow walls, a thick paper tear-off day calendar block hanging on a nail on the wall, a father in an old green army jacket, a boy of about nine in a faded blue knitted sweater, soft grey winter light",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "A hand tears off the last thin sheet from a paper day calendar block on a yellow wall, the sheet flutters, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "A man seen from behind hangs a thick new red calendar block on a nail, the boy beside him, gentle push-in. No faces, no text."
+  },
+  {
+   "clip": 6,
+   "prompt": "A boy seen from behind runs out into a brick courtyard holding a thin calendar sheet, wind lifts the paper, slow pan. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "close-up of a man's hand tearing the last thin sheet from a nearly empty paper tear-off calendar block hanging on a lime-washed yellow wall, morning light, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Sáng nào bố cũng bóc một tờ lịch, mà hôm ấy là tờ cuối cùng.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a nearly empty calendar block with only its cardboard back left hanging on the wall, a boy seen from behind looking up at it",
+   "move": "push",
+   "sfx": "",
+   "voice": "Cái bloc lịch dày cộp ngày nào giờ chỉ còn trơ lại tấm bìa."
+  },
+  {
+   "prompt": "close-up of a boy's hands holding a thin calendar sheet with printed lunar date and a short proverb, no face, no readable text",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình giữ tờ lịch ấy, đọc câu ca dao in dưới chân, thấy một năm sao mà nhanh."
+  },
+  {
+   "prompt": "a father seen from behind in an old green army jacket hanging a thick new tear-off calendar block with a red cover on a nail on the yellow wall, the boy seen from behind beside him",
+   "move": "pull",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "close-up of a finger flipping through the thick pages of a new calendar block, counting, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bố treo bloc lịch mới, hai bố con lật lật đếm xem còn bao nhiêu tờ nữa là Tết."
+  },
+  {
+   "prompt": "a boy seen from behind folding thin old calendar sheets into small paper boats and planes on a wooden table, soft light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Những tờ lịch cũ thì thành thuyền giấy, máy bay giấy của mình."
+  },
+  {
+   "prompt": "a boy seen from behind running across a brick courtyard throwing a paper plane made from a calendar sheet, cold wind, bamboo trees",
+   "move": "pan",
+   "sfx": "la_cay",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "a phone screen glow on a bedside table today showing a digital calendar, out of focus, an old nail on a yellow wall above",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ ngày tháng nằm trong điện thoại, chẳng còn ai bóc lịch mỗi sáng nữa."
+  },
+  {
+   "prompt": "an old faded tear-off calendar sheet tucked into a book today, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện đêm cuối năm cả xóm ngồi nghe đài. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Ngày 31/12/1993, bố bóc tờ lịch cuối cùng, treo bloc lịch mới, hai bố con đếm ngày tới Tết.\nNhà bạn ngày xưa ai là người bóc lịch mỗi sáng? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #langque #tuoitho8x9x",
+  "tags": [
+   "tờ lịch",
+   "bloc lịch",
+   "cuối năm",
+   "năm mới",
+   "tuổi thơ 8x 9x",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "POV Việt Nam xưa"
+  ],
+  "tiktok": "31/12/1993, bố bóc tờ lịch cuối cùng #kyuctuoitho #langque #tuoitho8x9x #pov",
+  "playlist": "Làng quê ngày ấy",
+  "publish": "2026-12-31T12:00:00+07:00"
+ }
+}
