@@ -66,7 +66,7 @@
   {
    "prompt": "close-up of hands picking small stones out of rice on a flat bamboo tray, no faces",
    "move": "push",
-   "sfx": "",
+   "sfx": "tv_la_cay",
    "voice": "Tối đến cả nhà ngồi nhặt sạn, nhặt thóc, chẳng ai bỏ sót hạt nào."
   },
   {
@@ -121,7 +121,8 @@
   ],
   "tiktok": "POV: Bạn thức dậy ở Hà Nội năm 1983, 4 giờ sáng đi xếp hàng mua gạo #baocap #sogao #tamphieu #vietnamxua #pov",
   "playlist": "Thời bao cấp",
-  "publish": "2026-12-27T19:00:00+07:00"
+  "publish": "2026-12-27T19:00:00+07:00",
+  "sfx_credits": "Âm thanh (Wikimedia Commons): Rustling leaves (Gravity Sound).wav - Gravity Sound - CC BY 4.0"
  },
  "retention": {
   "hook_first_clip_motion": true,
