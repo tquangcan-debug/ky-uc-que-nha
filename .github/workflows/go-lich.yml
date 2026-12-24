@@ -1,0 +1,22 @@
+name: Go lich hen (dua ve rieng tu)
+on:
+  push:
+    branches: [claude/project-thread-n5j6vv]
+    paths: ["lenh/go-lich.txt"]
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-api-python-client google-auth
+      - env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          YT_CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+        run: mkdir -p bao-cao; python3 tools/go_lich.py > bao-cao/go-lich.txt 2>&1 || true; cat bao-cao/go-lich.txt
+      - if: always()
+        run: |
+          git config user.name "go-lich-bot"; git config user.email "actions@users.noreply.github.com"
+          git add bao-cao && git commit -qm "Ket qua go lich" && git pull -q --rebase && git push -q
