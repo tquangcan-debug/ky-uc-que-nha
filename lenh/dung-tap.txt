@@ -1,3 +1,5 @@
-# 25/12 sua canh loi T17 T22
-tap-17
+# 25/12 7h05
 tap-22
+tap-25
+tap-26
+tap-27
