@@ -1,1 +1,7 @@
-{"motion_clips": 0}
+motion clip 0: zerogpu-aoti/wan2-2-fp8da-aoti-faster loi: AppError('No GPU was available after 60s. <a style="white-space: nowrap;text-underline-offset: 2px;color: var(--body-text-color)" href="https://huggingface.co/join">Create a free account</a> to get a higher priority in ZeroGPU queues.')
+motion clip 3: zerogpu-aoti/wan2-2-fp8da-aoti-faster loi: HTTPStatusError("Client error '403 Forbidden' for url 'https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space/gradio_api/file=/tmp/gradio/a549ef68aad5de7f6d0ad9cec80ab7373c31fca751f2a721bfa8602bde2a8e9a/tmp2fgsb6vt.mp4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S
+motion clip 5: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 40s)
+motion clip 1: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 34s)
+motion clip 2: zerogpu-aoti/wan2-2-fp8da-aoti-faster loi: AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
+het han muc video AI mien phi hom nay, cac canh con lai dung anh dong
+{"motion_clips": 2}
