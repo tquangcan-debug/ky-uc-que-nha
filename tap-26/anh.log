@@ -1,2 +1,13 @@
-[render] cloudflare loi 429 b'{"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare\'s Workers Paid plan if you would like to continue usage. (5d264f79-4bff-4ee4-b854-33a7e92e1ce2)","code":4006}],"success":false,"result":{},"messages":[]}'
-HET_HAN_MUC_CLOUDFLARE: het luot mien phi trong ngay
+[render] canh 0 ban 0: diem 0.78
+[render] canh 0 ban 1: diem 0.94
+[render] canh 1 ban 0: diem 0.64
+[render] canh 1 ban 1: diem 0.93
+[render] canh 2 ban 0: diem 1.00
+[render] canh 3 ban 0: diem 1.00
+[render] canh 4 ban 0: diem 0.32
+[render] canh 4 ban 1: diem 1.00
+[render] canh 5 ban 0: diem 1.00
+[render] canh 6 ban 0: diem 0.97
+[render] canh 7 ban 0: diem 0.79
+[render] canh 7 ban 1: diem 0.84
+[render] canh 8 ban 0: diem 1.00
