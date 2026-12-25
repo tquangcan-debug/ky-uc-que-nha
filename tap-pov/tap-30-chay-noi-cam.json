@@ -1,0 +1,80 @@
+{
+ "title": "Bà dặn trông nồi cám, hai anh em mải nướng khoai | Tuổi thơ 8x 9x",
+ "banner": "Bà dặn trông nồi cám.\nHai anh em mải nướng khoai.",
+ "banner_size": 80,
+ "thumbnail_clip": 3,
+ "thumbnail_text": "CHÁY\nNỒI CÁM",
+ "end_question": "Ngày bé bạn có từng làm cháy nồi gì chưa?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the winter of 1993, a tiled-roof brick house with lime-washed yellow walls, two brothers: the elder about ten in a worn brown knitted sweater and dark blue trousers, the younger about seven in a faded light blue knitted sweater, short black hair, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, children seen from behind or far away, a smoky village kitchen with a clay stove, a big blackened pot of pig feed bubbling, a pile of rice straw, sweet potatoes, an old grandmother in a black velvet headwrap",
+ "clip_seconds": 4,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "Two boys seen from behind push sweet potatoes into glowing ashes under a stove, sparks fly, smoke curls, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "Thick grey smoke pours out of a big blackened pot on a clay stove, the lid rattles, static camera. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "two brothers seen from behind crouching by a clay stove in a smoky kitchen burying sweet potatoes in the hot ashes with a stick, a big pot above",
+   "move": "push",
+   "sfx": "lua_chay",
+   "voice": "Bà dặn trông nồi cám, hai anh em lại lén vùi khoai vào bếp.",
+   "seconds": 3.5
+  },
+  {
+   "prompt": "close-up of a blackened sweet potato being pulled from glowing ashes with two sticks, steam rising, no face",
+   "move": "push",
+   "sfx": "lua_chay",
+   "voice": "Khoai vừa chín, thơm lừng, hai đứa thổi phù phù chia nhau."
+  },
+  {
+   "prompt": "two brothers seen from behind sitting on a straw pile behind the house eating roasted sweet potatoes, hands black with ash",
+   "move": "pan",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "thick grey smoke pouring from a big blackened pot of pig feed on a clay stove in a dim kitchen",
+   "move": "push",
+   "sfx": "nuoc_soi",
+   "voice": "Đến lúc ngửi thấy mùi khét thì nồi cám đã cháy đen."
+  },
+  {
+   "prompt": "an old grandmother seen from behind in a black velvet headwrap standing in the smoky kitchen doorway, two boys seen from behind frozen beside the stove",
+   "move": "pull",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "the grandmother seen from behind scraping the burnt pot while the two brothers seen from behind hand her a roasted sweet potato",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Bà chẳng mắng, chỉ hỏi: khoai đâu, phần bà một củ."
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Mùa đông 1993, bà dặn trông nồi cám, hai anh em mải nướng khoai đến cháy cả nồi.\nNgày bé bạn có từng làm cháy nồi gì chưa? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tuoitho8x9x #langque",
+  "tags": [
+   "nồi cám",
+   "nướng khoai",
+   "bếp rơm",
+   "bà nội",
+   "tuổi thơ 8x 9x",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "mùa đông"
+  ],
+  "tiktok": "Trông nồi cám mà mải nướng khoai #kyuctuoitho #tuoitho8x9x #langque",
+  "playlist": "Tuổi thơ 8x 9x",
+  "publish": "2027-01-01T19:00:00+07:00"
+ }
+}
