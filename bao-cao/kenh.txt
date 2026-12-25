@@ -1,6 +1,8 @@
-refresh_token_expires_in 438292
-token_ok 2026-12-24 23:55:03.424427
-kenh Ký Ức Quê Nhà {"viewCount": "5199", "subscriberCount": "32", "hiddenSubscriberCount": false, "videoCount": "14"}
+refresh_token_expires_in None
+token_ok 2026-12-25 01:41:14.212194
+kenh Ký Ức Quê Nhà {"viewCount": "5199", "subscriberCount": "32", "hiddenSubscriberCount": false, "videoCount": "15"}
+{"id": "cx7v904qvkk", "title": "Hà Nội xưa · Đêm Noel đi xem hang đá nhà thờ", "published": "2026-12-25T00:00:15Z", "privacy": "public", "publishAt": null, "view": "2", "like": "0", "cmt": "0", "dur": "PT1M20S", "tags": 10}
+{"id": "fB8P1Olw7dw", "title": "Thời bao cấp · Chiếc xe đạp Phượng Hoàng cả xóm ra xem", "published": "2026-12-24T23:06:44Z", "privacy": "private", "publishAt": "2026-12-26T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M27S", "tags": 10}
 {"id": "uUEX2K434BA", "title": "Tuổi thơ 8x 9x · Đánh khăng, bắn bi ở sân đình", "published": "2026-12-24T15:25:55Z", "privacy": "private", "publishAt": "2026-12-29T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT53S", "tags": 10}
 {"id": "4CIJYb4FuzI", "title": "Làng quê Việt Nam xưa · Tát ao bắt cá cuối năm", "published": "2026-12-24T15:25:48Z", "privacy": "private", "publishAt": "2026-12-28T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M", "tags": 10}
 {"id": "WCZqjemyFr0", "title": "Bữa cơm ngày ấy · Bếp rơm chiều đông khói cay mắt", "published": "2026-12-24T12:00:02Z", "privacy": "public", "publishAt": null, "view": "17", "like": "1", "cmt": "0", "dur": "PT1M29S", "tags": 10}
@@ -8,11 +10,10 @@ kenh Ký Ức Quê Nhà {"viewCount": "5199", "subscriberCount": "32", "hiddenSu
 {"id": "Vq5nQB860jI", "title": "Làng quê Việt Nam xưa · Đêm đông chậu than, ổ rơm", "published": "2026-12-24T03:26:08Z", "privacy": "private", "publishAt": "2026-12-28T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M27S", "tags": 10}
 {"id": "0buETqq5WPk", "title": "Thời bao cấp · Bốn giờ sáng xếp hàng mua gạo", "published": "2026-12-24T03:25:59Z", "privacy": "private", "publishAt": "2026-12-27T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M24S", "tags": 10}
 {"id": "xor_Cfam5ok", "title": "Hà Nội xưa · Gánh xôi nóng lúc năm giờ sáng phố cổ", "published": "2026-12-24T03:25:48Z", "privacy": "private", "publishAt": "2026-12-27T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M31S", "tags": 10}
-{"id": "cx7v904qvkk", "title": "Hà Nội xưa · Đêm Noel đi xem hang đá nhà thờ", "published": "2026-12-24T02:51:45Z", "privacy": "private", "publishAt": "2026-12-25T00:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M20S", "tags": 10}
 {"id": "Zf-K8NfppIE", "title": "Tuổi thơ 8x 9x · Tiếng rao kem que trưa hè", "published": "2026-12-23T12:00:30Z", "privacy": "public", "publishAt": null, "view": "130", "like": "1", "cmt": "0", "dur": "PT1M24S", "tags": 10}
 {"id": "hXcXstiyWtg", "title": "Thời bao cấp · Cả xóm xem chung một chiếc ti vi", "published": "2026-12-23T05:00:31Z", "privacy": "public", "publishAt": null, "view": "15", "like": "0", "cmt": "0", "dur": "PT1M29S", "tags": 10}
 {"id": "XDITAheKHnU", "title": "Tuổi thơ 8x 9x · Đá cầu, nhảy dây giờ ra chơi", "published": "2026-12-23T02:03:36Z", "privacy": "private", "publishAt": "2026-12-26T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M27S", "tags": 10}
-{"id": "C7iuwfUA_hA", "title": "Thời bao cấp · Chiếc xe đạp Phượng Hoàng cả xóm ra xem", "published": "2026-12-23T02:03:29Z", "privacy": "private", "publishAt": "2026-12-26T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M27S", "tags": 10}
+{"id": "C7iuwfUA_hA", "title": "Thời bao cấp · Chiếc xe đạp Phượng Hoàng cả xóm ra xem", "published": "2026-12-23T02:03:29Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT1M27S", "tags": 10}
 {"id": "8Fzhr-XlUuc", "title": "Nghề xưa · Bơm mực bút máy đầu cổng trường", "published": "2026-12-23T00:42:22Z", "privacy": "private", "publishAt": "2026-12-25T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M22S", "tags": 10}
 {"id": "397fQQIM81w", "title": "Làng quê Việt Nam xưa · Phiên chợ quê buổi sớm", "published": "2026-12-23T00:42:13Z", "privacy": "private", "publishAt": "2026-12-25T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT1M30S", "tags": 10}
 {"id": "eDDohwfKmdQ", "title": "Nghề xưa Việt Nam · Bác sửa xe đạp đầu ngõ", "published": "2026-11-30T05:00:41Z", "privacy": "public", "publishAt": null, "view": "485", "like": "6", "cmt": "0", "dur": "PT1M4S", "tags": 10}
@@ -28,8 +29,8 @@ kenh Ký Ức Quê Nhà {"viewCount": "5199", "subscriberCount": "32", "hiddenSu
 {"id": "I7_S1PyvoEs", "title": "🌱 Tập 1: \"Theo Sunny Gieo Hạt\"", "published": "2025-05-08T16:05:39Z", "privacy": "private", "publishAt": null, "view": "7", "like": "1", "cmt": "0", "dur": "PT41S", "tags": 10}
 {"id": "yTTEvkcIyOc", "title": "Kiên trì – Sức mạnh âm thầm tạo nên kỳ tích", "published": "2025-05-07T00:01:03Z", "privacy": "private", "publishAt": null, "view": "2", "like": "0", "cmt": "0", "dur": "PT12S", "tags": 0}
 {"id": "LTMaSYi94e0", "title": "Khó khăn – Cơ hội để trưởng thành", "published": "2025-05-06T23:30:05Z", "privacy": "private", "publishAt": null, "view": "8", "like": "0", "cmt": "0", "dur": "PT18S", "tags": 0}
-binh_luan WCZqjemyFr0 loi <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=id&videoId=WCZqjemyFr0&maxResults=5&alt=json returned "Request had 
-binh_luan 0IX4nDtW4tI loi <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=id&videoId=0IX4nDtW4tI&maxResults=5&alt=json returned "Request had 
-binh_luan Zf-K8NfppIE loi <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=id&videoId=Zf-K8NfppIE&maxResults=5&alt=json returned "Request had 
-binh_luan hXcXstiyWtg loi <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=id&videoId=hXcXstiyWtg&maxResults=5&alt=json returned "Request had 
-Thu Dec 24 22:55:05 UTC 2026
+binh_luan cx7v904qvkk mo 0 madeForKids False
+binh_luan WCZqjemyFr0 mo 0 madeForKids False
+binh_luan 0IX4nDtW4tI mo 0 madeForKids False
+binh_luan Zf-K8NfppIE mo 0 madeForKids False
+Fri Dec 25 00:41:16 UTC 2026
