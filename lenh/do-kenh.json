@@ -1,11 +1,56 @@
 {
+ "lan": "2026-12-25-2",
  "ngay": 30,
  "tim": [
-  "ký ức tuổi thơ", "làng quê việt nam xưa", "tuổi thơ 8x 9x", "ngày xưa ở quê", "thời bao cấp", "hoài niệm tuổi thơ AI",
-  "tết xưa", "ngóng tết", "về quê ăn tết", "xa quê nhớ nhà", "con có về không mẹ", "gói bánh chưng ngày xưa",
-  "bạn thức dậy ở năm 1990", "POV tuổi thơ làng quê", "việt nam xưa AI", "sài gòn xưa", "hà nội xưa",
-  "cuộc sống ở quê bếp củi", "món ăn tuổi thơ quê", "phim ngắn AI gia đình cảm động", "chuyện mẹ và con xúc động"
+  "kỉ niệm 9x tuổi thơ",
+  "hồi bé 8x 9x",
+  "hoạt hình tuổi thơ 8x 9x làng quê",
+  "hồi ấy 8x 9x",
+  "mô hình tí hon làng quê AI",
+  "ký ức làng quê 1990",
+  "thời bao cấp ăn uống",
+  "tuổi thơ dữ dội ở quê",
+  "tết ngày xưa tuổi thơ",
+  "mẹ chờ con về tết",
+  "đi làm xa nhớ mẹ",
+  "phim AI làng quê việt nam xưa",
+  "tuổi thơ trốn ngủ trưa",
+  "trò chơi dân gian ngày xưa",
+  "mùa đông ngày xưa ở quê"
  ],
- "tim_ngoai": ["phim ngắn AI", "hoạt hình AI việt nam", "lịch sử việt nam AI", "kể chuyện nhân sinh", "shorts viral việt nam", "POV you wake up in 1990", "nostalgia AI 90s childhood", "rural life ASMR cooking"],
- "so_kenh": 60
+ "tim_ngoai": [
+  "AI nostalgia village 1990s childhood",
+  "昔の暮らし AI 昭和",
+  "90년대 추억 AI",
+  "農村 童年 回憶 AI",
+  "kỷ niệm học trò AI hoạt hình"
+ ],
+ "kenh_theo_doi": [
+  "UCkD4HqRFTvDtYXD9UDU0VCw",
+  "UCiDCMer3rCHla9EkjlifHmw",
+  "UCakVGnnqmPA_EWCi3Dbshsg",
+  "UCY1ooLZP5smMMdfkJ-Go9wA",
+  "UCyKKm2-TLoEtIPvTwdsKBQg",
+  "UC-1CNx8JK6qkm4IRLbZxLmQ",
+  "UCScUHOsTPe_3bnQzQVwiGHQ",
+  "UCJxfzxSzdLcftG7WIZgiNEw",
+  "UCINVUjI8IinGQ1GrAXM_piQ",
+  "UC3-FqePQzb74tWk6M-bwy2Q",
+  "UCumr4g2W1UaiaagmDDjbFIg",
+  "UCHeV0Y608l2Q-debTWpe6KA",
+  "UCfuHt1ySJjSUoGHYu2Q8Ymg",
+  "UCcWStKDgsEdMe2Qab_LdYeA",
+  "UC-t8axLSKrvfSQ3-dVH5JKg",
+  "UCBuROflDszMSxTZaM_1Mr2w",
+  "UC-OAXKGvWAWjWRCA5u8mn9A",
+  "UCARTj7J82NQE5Y5F0TzmbQg",
+  "UC7PLsU7hRHHCixgdiD6fJFw",
+  "UCDXI7SZNV1jd2OOIGdDnscQ",
+  "UCzPwl_YSDO0Ho887K9XFY8Q",
+  "UCP_0c_gAutxowtuF5k2VpqQ",
+  "UCIWYmRY54IlLStzpZo1-Y4w",
+  "UCs9T_cVAvkrxe3BFNo0cKeQ"
+ ],
+ "so_kenh": 36,
+ "so_binh_luan": 30
 }

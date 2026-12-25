@@ -2,7 +2,7 @@
 
 Han muc: moi truy van tim kiem ton 1/100 luot search.list moi ngay; phan con lai khoang 3-4 don vi moi kenh.
 """
-import json, os, re, statistics, sys
+import csv, json, os, re, statistics, sys
 from datetime import datetime, timedelta, timezone
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
@@ -48,7 +48,7 @@ def lay_video(ids):
                 "dang": s["publishedAt"], "giay": giay(v["contentDetails"].get("duration")),
                 "view": int(st.get("viewCount", 0)), "thich": int(st.get("likeCount", 0)),
                 "bl": int(st["commentCount"]) if "commentCount" in st else None,
-                "mo_ta": s.get("description", "")[:300], "the": s.get("tags", [])[:12]}
+                "mo_ta": s.get("description", "")[:160]}
     return ra
 
 
@@ -84,7 +84,7 @@ for nhom, n in (("cung", lenh["so_kenh"] * 2 // 3), ("ngoai", lenh["so_kenh"] //
         if n and nhom in v["nhom"] and v["kenh"] not in chon:
             chon.append(v["kenh"])
             n -= 1
-for k in lenh.get("kenh_them", []):
+for k in lenh.get("kenh_theo_doi", []):
     if k not in chon:
         chon.append(k)
 
@@ -107,16 +107,51 @@ for nhom in lo(chon):
             "video_30n": len(moi), "trung_vi_30n": statistics.median([x["view"] for x in moi]) if moi else 0,
             "tong_view_30n": sum(x["view"] for x in moi), "video": v})
 
-# Binh luan noi bat (khong luu ten nguoi viet) cho video cung the loai nhieu view nhat.
+# Binh luan noi bat (khong luu ten nguoi viet): video cung the loai va video manh nhat cua kenh theo doi.
+theo_doi = set(lenh.get("kenh_theo_doi", []))
+bl_ds = [max(k["video"], key=lambda x: x["view"]) for k in kq["kenh"] if k["id"] in theo_doi and k["video"]]
+bl_ds += [x for x in kq["video_tim"] if "cung" in x["nhom"]]
 kq["binh_luan"] = {}
-for v in [x for x in kq["video_tim"] if "cung" in x["nhom"]][:lenh.get("so_binh_luan", 25)]:
+for v in bl_ds[:lenh.get("so_binh_luan", 25)]:
     try:
         r = yt.commentThreads().list(part="snippet", videoId=v["id"], order="relevance", maxResults=10, textFormat="plainText").execute()
-        kq["binh_luan"][v["id"]] = [[t["snippet"]["topLevelComment"]["snippet"]["textDisplay"][:200],
-                                     t["snippet"]["topLevelComment"]["snippet"]["likeCount"]] for t in r["items"]]
+        kq["binh_luan"][v["id"]] = [v["ten_kenh"], v["tieu_de"]] + [
+            [t["snippet"]["topLevelComment"]["snippet"]["textDisplay"][:200], t["snippet"]["topLevelComment"]["snippet"]["likeCount"]] for t in r["items"]]
     except HttpError as e:
         kq["loi"].append(["bl " + v["id"], loi(e)])
 
-json.dump(kq, open("bao-cao/kenh-khac.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+# So theo doi: moi lan chay them mot dong moi kenh, de biet kenh nao dang tang nhanh.
+so = "bao-cao/kenh-theo-doi.csv"
+moi_tao = not os.path.exists(so)
+truoc = {}
+if not moi_tao:
+    for r in csv.DictReader(open(so, encoding="utf-8")):
+        truoc[r["id"]] = r
+with open(so, "a", encoding="utf-8", newline="") as f:
+    w = csv.writer(f)
+    if moi_tao:
+        w.writerow(["luc", "id", "ten", "sub", "tong_view", "so_video"])
+    for k in kq["kenh"]:
+        if k["id"] in theo_doi:
+            w.writerow([now.isoformat(timespec="minutes"), k["id"], k["ten"], k["sub"], k["tong_view"], k["so_video"]])
+
+# Ban tom tat de doc nhanh.
+with open("bao-cao/kenh-khac.md", "w", encoding="utf-8") as f:
+    f.write(f"# So lieu kenh khac ({now:%d/%m/%Y %H:%M} UTC, {lenh['ngay']} ngay)\n\n## Kenh theo doi\n")
+    f.write("| Kenh | Sub | View tang tu lan truoc | Video 30 ngay | Trung vi view | Video manh nhat 30 ngay |\n|---|---|---|---|---|---|\n")
+    for k in sorted((k for k in kq["kenh"] if k["id"] in theo_doi), key=lambda k: -k["trung_vi_30n"]):
+        m = max((x for x in k["video"] if x["dang"] >= tu), key=lambda x: x["view"], default=None)
+        t = truoc.get(k["id"])
+        tang = f"{k['tong_view'] - int(t['tong_view']):+,}" if t else "-"
+        tot = f"{m['view']:,} / {m['giay']}s / {m['tieu_de'][:70]}" if m else "-"
+        f.write("| " + " | ".join(str(x).replace("|", "/") for x in (k["ten"], f"{k['sub']:,}", tang, k["video_30n"], f"{int(k['trung_vi_30n']):,}", tot)) + " |\n")
+    for nhom, ten in (("cung", "Cung the loai"), ("ngoai", "Khac the loai")):
+        f.write(f"\n## {ten}: video nhieu view moi ngay nhat\n")
+        ds = [v for v in kq["video_tim"] if nhom in v["nhom"]]
+        ds.sort(key=lambda v: -v["view"] / max(1, (now - datetime.fromisoformat(v["dang"].replace("Z", "+00:00"))).days))
+        for v in ds[:40]:
+            f.write(f"- {v['view']:,} view, {v['giay']}s, {v['dang'][:10]}, {v['ten_kenh'][:30]}: {v['tieu_de'][:90]} (youtu.be/{v['id']})\n")
+
+json.dump(kq, open("bao-cao/kenh-khac.json", "w", encoding="utf-8"), ensure_ascii=False, indent=None)
 print("video", len(vs), "kenh", len(kq["kenh"]), "loi", len(kq["loi"]))
 sys.exit(0 if vs else 1)
