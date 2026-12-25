@@ -1,0 +1,104 @@
+{
+ "title": "Ba anh em, một cái chăn con công · Mùa rét 1991",
+ "banner": "Rét 1991.\nBa anh em, một cái chăn.",
+ "banner_size": 80,
+ "thumbnail_clip": 1,
+ "thumbnail_text": "BA ANH EM\nMỘT CÁI CHĂN",
+ "end_question": "Ngày bé nhà bạn có mấy anh em nằm chung một chăn?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the winter of 1991, authentic period details, no modern objects, no snow, no frost, no text, no logos, no close-up faces, people seen from behind or far away, a dim bedroom of a tiled-roof brick house with lime-washed yellow walls, a wooden bed with a mosquito net tied up, three brothers aged about 6, 9 and 12 with short black hair in faded knitted sweaters, a mother in a brown blouse and dark woolen headscarf, warm oil lamp light, cold blue night outside",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "Three boys seen from behind tug a big red peacock-pattern blanket back and forth on a wooden bed, the blanket slides and flaps, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "A mother's hands tuck the edge of a peacock-pattern blanket under sleeping children, the oil lamp flame flickers, gentle push-in. No faces, no text."
+  },
+  {
+   "clip": 5,
+   "prompt": "Wind blows the bamboo trees outside a dark window at night, rain drops on the glass, slow push-in. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "three boys seen from behind on a wooden bed tugging a thick red and green peacock-pattern cotton blanket between them, the blanket stretched tight, oil lamp on a small table",
+   "move": "push",
+   "sfx": "tre_choi",
+   "voice": "Rét năm ấy, cả nhà chỉ có một cái chăn bông con công cho ba anh em.",
+   "seconds": 4
+  },
+  {
+   "prompt": "the eldest brother seen from behind rolling himself in the peacock blanket, the two younger brothers left shivering in their sweaters, dim lamp light",
+   "move": "pan",
+   "sfx": "tre_choi",
+   "voice": "Thằng anh cả cuộn tròn một mình, hai đứa em co ro kéo mãi chẳng ra."
+  },
+  {
+   "prompt": "a mother seen from behind standing in the doorway holding an oil lamp, looking at three boys on the bed",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ đứng ở cửa, chỉ nói một câu: nằm sát vào nhau thì ấm."
+  },
+  {
+   "prompt": "close-up of a mother's hands tucking the edge of a red peacock-pattern blanket under three small sleeping bodies on a straw mat, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "close-up of an oil lamp flame turned down low on a wooden table next to the bed, the peacock blanket in soft focus",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Ba anh em nằm nép vào nhau, chân đứa này gác lên chân đứa kia, ấm dần lên lúc nào không biết."
+  },
+  {
+   "prompt": "a dark wooden window at night, bamboo trees bending in the cold wind outside, rain on the glass",
+   "move": "push",
+   "sfx": "mua",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "the same bedroom at dawn, the peacock blanket now covering the three brothers evenly, seen from the foot of the bed, the mother's hand resting on the blanket",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Sáng ra mới biết, đêm ấy mẹ đã đắp thêm cả chiếc áo bông của mẹ lên chân chúng mình."
+  },
+  {
+   "prompt": "three separate modern rooms with three thick duvets today, empty, soft light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ mỗi đứa một phòng, một chăn riêng, mà chẳng đêm nào ấm như năm ấy."
+  },
+  {
+   "prompt": "an old faded red peacock-pattern blanket folded on an old wooden bed today, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện chiếc áo len mẹ tháo ra đan lại. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Mùa rét năm 1991, ba anh em chung nhau một cái chăn bông con công, và tấm áo bông mẹ lặng lẽ đắp thêm.\nNgày bé nhà bạn có mấy anh em nằm chung một chăn? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #langque #tuoitho8x9x",
+  "tags": [
+   "chăn con công",
+   "mùa rét",
+   "tuổi thơ 8x 9x",
+   "anh em",
+   "tình mẹ",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "POV Việt Nam xưa"
+  ],
+  "tiktok": "Rét 1991, ba anh em một cái chăn con công #kyuctuoitho #langque #tuoitho8x9x #pov",
+  "playlist": "Tuổi thơ 8x 9x",
+  "publish": "2026-12-29T19:00:00+07:00"
+ }
+}
