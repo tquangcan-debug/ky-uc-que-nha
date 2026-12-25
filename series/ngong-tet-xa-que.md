@@ -41,3 +41,9 @@
 - Âm thanh: pháo (am-thanh/phao_tet), lửa nồi bánh (lua_chay), mưa phùn (mua), tiếng còi tàu (cần thêm), chuông chùa (cần thêm).
 - Cảnh động Wan ưu tiên: khói nồi bánh chưng, lửa, hoa đào rung, mưa phùn, tàu chạy.
 - Tránh chiến tranh/chính trị, không cận mặt.
+
+## Điều chỉnh 25/12 (theo báo cáo phan-tich/bao-cao-xu-huong-chi-tiet.md)
+- Từ 31/12 mỗi ngày 1 tập NGẮN (25-30s, 5-6 cảnh, hai anh em cố định, tình huống: làm chuyện không được phép → vướng → suýt lộ → cái kết + 1 câu hỏi, KHÔNG giới thiệu tập sau) + 1 tập KỂ (50-55s). Đổi giờ 12h/19h luân phiên; lịch từng ngày ở mục Lộ trình của báo cáo.
+- Hai anh em cố định: anh ~10 tuổi áo len nâu sờn, quần xanh đậm; em ~7 tuổi áo len xanh lam bạc, tóc cắt ngắn; luôn nhìn từ sau lưng hoặc xa.
+- Ngóng Tết: mỗi tập một tình huống/đối lập, dòng móc riêng từng tập (không lặp "Bạn đang ở xa quê, còn N ngày...").
+- Chấm view lúc 5 ngày tuổi; 14/1 so trung vị Ngắn vs Kể.
