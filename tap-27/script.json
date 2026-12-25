@@ -1,0 +1,104 @@
+{
+ "title": "Con lợn đất nuôi cả năm chờ Tết · 1992",
+ "banner": "1992. Cả năm chỉ chờ\nđập con lợn đất.",
+ "banner_size": 80,
+ "thumbnail_clip": 2,
+ "thumbnail_text": "CON LỢN ĐẤT",
+ "end_question": "Ngày bé bạn có nuôi lợn đất không, đập ra được bao nhiêu?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in 1992, authentic period details, no modern objects, no snow, no frost, no text, no logos, no close-up faces, people seen from behind or far away, a tiled-roof brick house with lime-washed yellow walls, a wooden family altar, a girl of about seven with short black hair in a faded red knitted sweater, a clay piggy bank painted pink with a black slot, old Vietnamese paper banknotes of 100 and 200 dong, soft winter daylight",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "A girl's hands seen from behind shake a pink clay piggy bank, coins rattle inside, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 4,
+   "prompt": "A clay piggy bank breaks on a straw mat, shards and folded paper banknotes and coins spill out, static camera. No faces, no text."
+  },
+  {
+   "clip": 6,
+   "prompt": "A girl seen from behind runs along a village lane toward a Tet market holding her mother's hand, peach blossoms, slow pan. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "close-up of a girl's small hands shaking a pink clay piggy bank with a black coin slot, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Con lợn đất mua ở phiên chợ đầu năm, cả năm mình nuôi nó bằng từng đồng tiền lẻ.",
+   "seconds": 4
+  },
+  {
+   "prompt": "close-up of small fingers folding a worn 200 dong paper banknote and pushing it into the slot of a pink clay piggy bank on a wooden table, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tiền bà cho ăn quà, mình nhịn, gấp nhỏ lại nhét vào bụng lợn."
+  },
+  {
+   "prompt": "a pink clay piggy bank sitting on a wooden shelf beside the family altar, soft winter light through a window",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tối nào cũng lắc thử, nghe xem nó đã nặng thêm chưa."
+  },
+  {
+   "prompt": "a girl seen from behind in a faded red sweater holding a pink clay piggy bank above a straw mat, her mother seen from behind beside her, late December",
+   "move": "push",
+   "sfx": "",
+   "voice": "Đến cuối năm, mẹ gật đầu, mình mới dám giơ nó lên."
+  },
+  {
+   "prompt": "a broken pink clay piggy bank on a straw mat, shards scattered, folded old paper banknotes and a few aluminium coins spilled out",
+   "move": "pull",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "close-up of small hands smoothing out crumpled old Vietnamese paper banknotes one by one on a straw mat, counting, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hai bàn tay vuốt phẳng từng tờ tiền nhàu, đếm đi đếm lại mãi vẫn chưa tin là nhiều thế."
+  },
+  {
+   "prompt": "a girl seen from behind walking hand in hand with her mother into a crowded village Tet market, peach blossom branches, red paper decorations, seen from far",
+   "move": "pan",
+   "sfx": "phao_tet",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "a mother seen from behind buying a small pair of red cloth shoes at a market stall, the girl beside her seen from behind",
+   "move": "push",
+   "sfx": "",
+   "voice": "Năm ấy mình tự mua được đôi dép mới đi Tết, mẹ còn bù thêm một ít."
+  },
+  {
+   "prompt": "a small old pink clay piggy bank shard kept on a shelf today, soft window light, a phone with a banking app nearby out of focus",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ tiền nằm cả trong điện thoại, chẳng còn tiếng lợn đất vỡ đón Tết nữa. Tập sau, mình kể chuyện tờ lịch cuối cùng của năm. Theo dõi kênh nhé.",
+   "seconds": 6,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Năm 1992, cả năm nhịn quà nuôi con lợn đất, chỉ chờ cuối năm đập ra mua đôi dép mới đi Tết.\nNgày bé bạn có nuôi lợn đất không, đập ra được bao nhiêu? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tetxua #tuoitho8x9x",
+  "tags": [
+   "lợn đất",
+   "tiết kiệm",
+   "Tết xưa",
+   "tuổi thơ 8x 9x",
+   "chợ Tết",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "POV Việt Nam xưa"
+  ],
+  "tiktok": "1992, đập con lợn đất nuôi cả năm để đi chợ Tết #kyuctuoitho #tetxua #tuoitho8x9x #pov",
+  "playlist": "Tuổi thơ 8x 9x",
+  "publish": "2026-12-30T19:00:00+07:00"
+ }
+}
