@@ -15,6 +15,7 @@ for vid in [l.strip() for l in open("lenh/go-lich.txt") if l.strip() and not l.s
         new = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia") if k in st}
         new["privacyStatus"] = "private"; new["publishAt"] = None
         yt.videos().update(part="status", body={"id": vid, "status": new}).execute()
+        import time; time.sleep(20)
         st2 = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
         print(vid, "ok", st2["privacyStatus"], st2.get("publishAt"))
     except Exception as e:
