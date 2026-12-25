@@ -1,58 +1,84 @@
 # Xu hướng hoài niệm, làng quê, xa quê
-Cập nhật: 25/12/2026, sáng (giờ Việt Nam). Số liệu kênh mình chụp lúc 19h02 ngày 24/12.
+Cập nhật: 26/12/2026, 5h51 (giờ Việt Nam). So với lần đo 7h56 ngày 25/12, cách nhau 21,9 giờ. 514 video tìm được, 59 kênh.
 
-## Điểm mới trong 7 ngày qua
-- **Trào lưu "đưa con gái xuyên không về thời thanh xuân của mẹ"** (báo 22/12): con mặc đồ, làm tóc, đứng giữa phố phường thời mẹ còn trẻ. Báo nói tương tác lớn, không có số view [1].
-- **Vé Tết đang là chuyện thời sự**: hơn 80% vé tàu Tết đã bán tính đến 8/12; cao điểm về quê 30/1-3/2 [2]. Có công nhân Thanh Hóa ngại giá vé máy bay cho cả nhà [2].
-- **Miền Bắc rét sâu từ đêm 25/12** [3]: hợp chuyện chăn bông, chậu than, áo len.
-- Mẫu cũ hơn nhưng sát series Tết: clip 43 giây, Tết nhà đầy con cháu, mùng 5 bà ngồi một mình, hàng triệu view (2/2026) [4]. Clip mẹ 78 tuổi đạp xe ra ngồi chơi với con ở tiệm cắt tóc, 1,9 triệu view (9/2026) [5].
+## Ba điều mới nhất
+1. **Có kênh Việt nhỏ đang thắng bằng đúng kiểu trầm ấm của mình: Góc Bếp Của Ngoại.** 2.410 người đăng ký, 20 video trong 30 ngày được 568 nghìn view, video 48-50 giây. Khác mình ở chỗ mọi tập đều là bà và cháu, có cử chỉ và lời nói qua lại.
+2. **Kiểu 25 giây không còn chắc ăn.** Hai kênh mình lấy làm mẫu đang chững: Lũ Trẻ Làng Xưa có 12 video dưới 20 ngày tuổi thì cao nhất 6.893 view; Hồi Ấy 8x9x có 5 video mới nhất trung vị 123 view (trước đó khoảng 20-27 nghìn). Video mới còn có thể lên, nhưng không nên dồn hết vào tập Ngắn.
+3. **"Mẹ chờ con về Tết" vẫn rất đông, rất khó nổi:** 35 video trên 5 ngày tuổi, trung vị 1.066 view, chỉ 4 video vượt 10 nghìn.
+
+## Kênh tăng nhanh nhất trong 22 giờ
+| Kênh Việt | Đăng ký | View tăng | Trung vị 30 ngày | Ghi chú |
+|---|---|---|---|---|
+| Hướng nội review | 266.000 | +1,47 triệu | 206.234 | "Nỗi oan trộm kẹo", 47 giây, 343 nghìn view sau khoảng 1 ngày |
+| Ngọc Đức Official | 391.000 | +540 nghìn | 252.468 | Đồ ăn bao cấp, chủ yếu từ video cũ |
+| HUY HAM HỌC | 107.000 | +389 nghìn | 86.568 | Mẹo và chuyện thời xưa, hài, 32-52 giây |
+| Phạm Vinh Official | 249.000 | +155 nghìn | 305.581 | "Súng bẹ chuối, quần áo Tết mới" 639 nghìn |
+| Miền Ký Ức 9x | 418 (+159) | +94 nghìn | 1.404 | Kênh lập 14/12, tăng 61% người đăng ký |
+| Nhà của Na và Đậu Đậu | 5.580 (+60) | +70 nghìn | 24.238 | Mỗi tập một "lệ" lạ của xóm, 171-179 giây |
+| **Ký Ức Quê Nhà** | **32 (+0)** | **+64** | 17 (tính cả tập chưa đăng) | |
+
+Ngoài nước, AM Ghibli storylines +2,44 triệu, Bunty +1,74 triệu, 90s Wala Gaon +1,64 triệu: làng Ấn Độ thập niên 90 vẫn rất mạnh. Góc Bếp mới được theo dõi từ hôm nay nên chưa có số tăng.
+
+## Video vượt hẳn mức thường của kênh (dưới 7 ngày tuổi)
+| Video | View / trung vị kênh | Dài | Vì sao nổi (nhận định) |
+|---|---|---|---|
+| Miền Ký Ức 9x: Xem trộm đĩa DVD | 252.863 / 1.404 | 84s | Làm chuyện vụng trộm rồi bị vấp |
+| Miền Ký Ức 9x: Trốn net bị gank | 189.303 / 1.404 | 84s | Trốn đi chơi, bị bắt; đạt mức này sau 17 giờ |
+| Góc Bếp: Chỉ cần ở bên bà là đủ | 153.757 / 6.977 | 49s | Bát nước cơm, bà lau mép cho cháu |
+| Nhà của Na: Sáu người chung một chăn bông | 151.784 / 24.238 | 172s | Thiếu thốn thành chuyện vui, có luật chia chỗ ấm |
+| Góc Bếp: Đôi dép hàn lửa, gáo dừa rửa chân | 85.415 / 6.977 | 49s | Vật cụ thể, tay bà làm cho cháu |
+| Nhà Cao Cửa Lùn: Xoay nữa đi, sắp nét rồi | 30.240 / 1.732 | 33s | Mở bằng câu thoại; cùng đề tài tập 29 của mình |
+
+Tỉ lệ thích ở Góc Bếp trung vị 3,2%, các kênh hoài niệm Việt khác đa số 0,3-1,3%.
 
 ## Kênh mình
-| Nhóm (10 tập tháng 11) | View |
-|---|---|
-| Làng quê, trẻ con ngoài trời | Thả diều 1304, Giếng làng 1260, Chăn trâu 603 (trung bình 1056) |
-| Phố, nghề, bao cấp, bữa cơm | Sửa xe 485, Cắt tóc 336, Tem phiếu 303, Cốm 229, Tàu điện 219, Xe lam 212, Cơm độn 100 (trung bình 269) |
-
-- Đợt mới còn quá sớm để kết luận: Kem que 130 (sau 24 giờ), Ti vi 13 (sau 31 giờ), Ngô nướng 4 (sau 7 giờ), Bếp rơm vừa đăng.
-- Mới 10 tập, đăng khác ngày giờ, nên đây là gợi ý nghiêng về làng quê, chưa phải bằng chứng. 31 người đăng ký, chưa có bình luận nào.
+- Ti vi 17 view (2,7 ngày), Kem que 132 (2,5 ngày), Ngô nướng 9, Bếp rơm 18, Noel 33, Chợ quê 21, Bơm mực 16. Trong 22 giờ, bốn tập đầu chỉ thêm 1-2 view mỗi tập.
+- Chưa tập nào đủ 5 ngày nên chưa chấm. Mốc đầu tiên: trưa và tối 28/12 (Ti vi, Kem que). Nếu vẫn dưới 200, đó là dấu hiệu cần đổi mở đầu, dù chưa chỉ ra được nguyên nhân.
+- Vẫn 0 bình luận.
 
 ## 5 điều kênh đang lên làm tốt mà mình thiếu
-1. **Có một mối quan hệ, không chỉ có cảnh**: mẹ với con, bà với cháu. Mình chủ yếu tả không khí.
-2. **Có tương phản trong một clip**: đông rồi vắng, xưa rồi nay. Mình đi một mạch, không có cú chuyển.
-3. **Gắn với chuyện người xem đang sống tuần này** (vé xe, trời rét). Mình chưa bám thời điểm.
-4. **Việc nhỏ, tiếng động thật dẫn chuyện**: Hồi ức 1997 (hơn 900 nghìn người theo dõi TikTok) dùng bếp củi, nồi cơm, tiếng muôi chạm nồi [6]. Tiếng của mình còn làm nền.
-5. **Câu móc nói ngay chuyện gì xảy ra**. Mình lặp "Bạn thức dậy ở... hơn N năm về trước" ở mọi tập.
+1. **Một người thân có mặt suốt tập.** Góc Bếp luôn có bà; mình thường tả cảnh và đồ vật.
+2. **Cử chỉ chăm sóc nhìn thấy được:** lau mép, hàn dép, rửa chân, phần quà.
+3. **Có lời nói qua lại.** Mình chỉ có một giọng kể.
+4. **Tiêu đề gọi đúng người xem:** "Đứa trẻ 7x, 8x, 9x từng ngồi đầu ngõ ngóng bà...". Mình mở bằng tên chuyên mục.
+5. **Một cái "lệ" làm người ta tò mò:** "Hồi bé, nhà tôi sáu người...". Nhà của Na giữ khuôn này đều, nhiều tập trên 60 nghìn.
 
-## 8 chủ đề cho tuần tới (từ khung trống 19h ngày 29/12)
-1. **Chăn bông con công đêm rét**: anh em giành chăn, mẹ dém góc chăn. Làm trước, đang rét.
-2. **Áo len mẹ đan lại**: tháo áo cũ của bố, đan thành áo cho con.
-3. **Con theo mẹ về năm mẹ hai mươi** (theo trào lưu [1], dùng nhân vật hư cấu): mẹ tóc tết, áo phin nõn, đạp xe qua đê.
-4. **Tờ lịch cuối cùng** (31/12 hoặc 1/1): bố bóc tờ cuối, treo bloc lịch mới, cả nhà đếm ngày tới Tết.
-5. **Cuộc gọi của mẹ** (2/1, còn 35 ngày): mở series Ngóng Tết.
-6. **Tấm vé về quê**: con nhìn giá vé, nhớ chuyến xe khách năm xưa bố đưa đi. Không nêu giá thật.
-7. **Con lợn đất dành cho Tết**: trẻ lắc ống tiền, nghe tiếng xu.
-8. **Mẹ ra ngõ ngóng con**: nhà vắng rồi có tiếng bước chân ở cổng.
+## 8 chủ đề cho tuần tới
+1. **Bà đi xem chiếu bóng mà không xem:** bà chỉ giữ chỗ và che gió cho cháu.
+2. **Bà giấu hồng xiêm trong thúng gạo:** cháu ngày nào cũng thò tay nắn, quả nào cũng lõm.
+3. **Bà đi ăn cỗ về, có gói lá chuối phần cháu:** bà bảo bà no rồi.
+4. **Chậu nước ấm sáng rét:** mẹ pha nước rửa mặt, mấy anh em tranh rửa trước. Miền Bắc còn rét tới khoảng 3/1 [1].
+5. **Hết vé về quê:** con tải lại trang vé, nhớ chuyến xe năm xưa ngồi trong lòng bố. Vé tàu từ Sài Gòn ra Bắc 27/1-3/2 cơ bản đã hết [2].
+6. **Lén mặc áo Tết, rơi mất cúc** (đã có trong lộ trình, đề tài áo Tết đang có người xem).
+7. **Xin bong bóng lợn làm bóng đá:** trẻ con chờ từ sáng sớm hôm xóm chung lợn.
+8. **Con nói dối là bận:** giữ cho 2/1, nhưng cái kết phải lật, ví dụ mẹ đã biết từ đầu.
 
 ## 3 mẫu câu móc
-- Tình huống: "Rét 1991. Ba anh em, một cái chăn."
-- Lời thoại: "Tết này con có về không?"
-- Tương phản: "Mẹ dọn sáu cái bát. Chỉ có hai người ăn."
+- Lệ nhà: "Nhà tôi có lệ: ai dậy sớm nhất được rửa nước ấm."
+- Lời thoại: "Bà no rồi, cháu ăn đi."
+- Bí mật nhỏ: "Bà giấu một thứ trong thúng gạo."
 
-## Tiêu đề và hashtag
-- Khuôn: [người] + [việc cụ thể] + [năm]. Bỏ phần đầu "Làng quê Việt Nam xưa ·" ở vài tập để thử.
-- "Mẹ tháo áo len của bố đan cho con, mùa đông 1991" / "Mẹ gọi hỏi Tết này con có về không" / "Ba anh em một cái chăn con công"
-- Hashtag 3-5 cái: #kyuctuoitho #langque #tuoitho8x9x; tập Tết thêm #tetxua #xaque. Đây là gợi ý, chưa đo được lượng tìm kiếm.
+## Nên đổi trong lộ trình 31/12-13/1
+- Giữ 1 Ngắn + 1 Kể mỗi ngày, chưa tăng tỉ lệ Ngắn.
+- **3/1 12h:** chiếu bóng, đổi thành chuyện bà và cháu (chủ đề 1).
+- **7/1 12h:** thay tiếng mõ tuần đêm bằng hồng xiêm trong thúng gạo (chủ đề 2).
+- **2/1 19h:** chung lợn Tết, kể qua chuyện xin bong bóng lợn (chủ đề 7).
+- **Tiêu đề từ tập chưa đăng:** đưa người và việc lên trước, bỏ "Làng quê Việt Nam xưa ·" ở đầu.
+- Tập 25 (chăn con công, 29/12) trùng đề tài với video 151 nghìn view ở trên: tín hiệu tốt, giữ nguyên chuyện ba anh em của mình, không mượn chi tiết của họ.
 
-## Thử nghiệm đề xuất
-Tập 1 và 2 ở trên: giữ nhạc, giọng; chỉ đổi câu móc theo mẫu mới, đăng cùng khung 19h, so view sau 24 giờ với Kem que (130).
+## Thử nghiệm nên chạy
+Bốn tập Kể cùng khung 12h, cùng độ dài, giọng và nhạc. **Có bà + 2 câu thoại:** 3/1 và 7/1. **Như hiện tại:** 1/1 và 5/1. Chấm mỗi tập lúc đủ 5 ngày, xong ngày 12/1. Hai tập mỗi bên là ít, chỉ đủ để chọn hướng thử tiếp.
+
+## Ngoài YouTube
+- Báo 30/11: kênh quay ông bà, cha mẹ đời thường có video tới 13 triệu view; người làm nói sức hút là sự gần gũi [3]. Khớp với hướng bà và cháu.
+- Tổng kết trào lưu 2026 (24/12) có "2016 nói chuyện với 2026", hai mốc thời gian đối thoại [4]. Có thể thử một tập đứa bé năm 1992 hỏi người lớn hôm nay.
 
 ## Giới hạn
-TikTok chặn đọc, YouTube không trả danh sách video hay lượt xem. Có kênh cùng thể loại (Sau Lũy Tre Làng, Làng Bắc Bộ 1995) nhưng chưa đo được họ có đang lên không. Vì vậy chưa có bảng video 7 ngày với câu móc, nhạc, hashtag, view; nhận định dựa trên báo và là suy luận, chưa xem trực tiếp clip.
+Chưa xem trực tiếp video; "vì sao nổi" suy từ tiêu đề, mô tả, số liệu. Không đo được TikTok, Facebook. Danh sách tìm theo từ khóa nên nghiêng về video thành công. Số tăng 22 giờ chỉ là một lần đo. Lần đo ngày mai thêm Góc Bếp Của Ngoại (UCuDX1Z3mFjhKXJxgGOUWSGg) vào kenh_theo_doi.
 
 ## Nguồn
-[1] https://vtcnews.vn/trao-luu-dua-con-gai-xuyen-khong-ve-thoi-thanh-xuan-cua-me-gay-sot-coi-mang-ar1058986.html
-[2] https://cafef.vn/ve-tau-may-bay-tet-them-chuyen-nhung-gia-kho-ha-nhiet-188261213004029061.chn
-[3] https://cafef.vn/dot-ret-dam-ret-hai-moi-o-mien-bac-nhiet-do-giam-sau-sau-dem-giang-sinh-188261222064424869.chn
-[4] https://soha.vn/canh-cu-ba-co-doc-trong-can-nha-rong-sau-tet-khien-dan-mang-rung-rung-198260225140107322.htm
-[5] https://soha.vn/me-78-tuoi-ngay-ngay-dap-xe-den-tiem-hot-toc-cua-con-trai-hut-19-trieu-luot-xem-xuc-dong-ly-do-phia-sau-198260919220048845.htm
-[6] https://vietnamnet.vn/hoi-uc-1997-suc-manh-lan-toa-cua-nhung-dieu-binh-di-2445513.html
+Số liệu: bao-cao/kenh-khac.json (YouTube Data API). Video: youtu.be/ozI8KSjqX6E, youtu.be/xMxb9rWqFfA, youtu.be/F9WUDB5znDg, youtu.be/Z78PVxNVhmk, youtu.be/nHeECFK8JAc, youtu.be/uVSJz3FdJmI
+[1] https://cafef.vn/mien-bac-sap-don-dot-ret-dam-moi-co-mua-tro-lai-188261223163350174.chn
+[2] https://www.vietnamplus.vn/nhieu-chang-het-ve-tau-duong-sat-bo-sung-them-27000-cho-dip-cao-diem-tet-post1156268.vnp
+[3] https://thanhnien.vn/dua-ong-ba-cha-me-vao-khung-hinh-nhung-khoanh-khac-doi-thuong-hut-trieu-view-18526112915214846.htm
+[4] https://tienphong.vn/trend-tim-con-thu-giong-minh-chot-ha-top-trao-luu-hot-nhat-mang-xa-hoi-2026-post1905478.tpo
