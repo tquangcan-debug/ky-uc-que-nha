@@ -54,6 +54,9 @@ def depth_map(img_bgr, mock=False):
 _face = None
 
 
+SHOW_FACES = False
+
+
 def image_score(path):
     """1.0 = tot. Tru diem khi co mat nguoi nhin thang ro (mau da duyet: khong can mat), anh mo."""
     global _face
@@ -69,7 +72,11 @@ def image_score(path):
             _face = cv2.CascadeClassifier(xml)
         faces = _face.detectMultiScale(g, scaleFactor=1.1, minNeighbors=6, minSize=(max(24, w // 40), max(24, w // 40)))
         for (_, _, fw, fh) in faces:
-            score -= min(0.6, 25.0 * fw * fh / (w * h))   # mat cang to cang tru nhieu
+            a = fw * fh / (w * h)
+            if SHOW_FACES:
+                score -= 0.5 if a > 0.08 else 0.0   # chi tru mat qua to
+            else:
+                score -= min(0.6, 25.0 * a)   # mat cang to cang tru nhieu
     except Exception as e:
         log("khong cham diem mat duoc:", e)
     sharp = cv2.Laplacian(g, cv2.CV_64F).var()
@@ -153,7 +160,7 @@ def ai_clip(src, out, seconds):
 
 # ------------------------------------------------------------ chu tren man hinh
 BN = "\\N"
-def write_ass(path, banner, cues, end_q, total, banner_size=58):
+def write_ass(path, banner, cues, end_q, total, banner_size=58, banner_until=None):
     fn = R.FONT_NAME
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -172,7 +179,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     L = [head]
     if banner:
-        L.append(f"Dialogue: 2,{R.ass_time(0)},{R.ass_time(total - END + 0.2)},Banner,,0,0,0,,"
+        L.append(f"Dialogue: 2,{R.ass_time(0)},{R.ass_time(min(total - END + 0.2, banner_until or 1e9))},Banner,,0,0,0,,"
                  f"{{\\fad(250,300)}}{BN.join(R.ass_escape(x) for x in banner.split(chr(10)))}\n")
     for a, b, txt in cues:
         L.append(f"Dialogue: 1,{R.ass_time(a)},{R.ass_time(b)},Cap,,0,0,0,,{{\\fad(180,180)}}{R.ass_escape(txt)}\n")
@@ -188,6 +195,13 @@ def main():
     mock = "--mock" in sys.argv
     R.font_ok()
     sc = json.load(open(os.path.join(job, "script.json"), encoding="utf-8"))
+    global SHOW_FACES
+    SHOW_FACES = bool(sc.get("show_faces"))
+    if SHOW_FACES:  # thu nghiem: cho thay mat o trung canh
+        i = R.STYLE.find(" People appear small")
+        if i >= 0:
+            R.STYLE = R.STYLE[:i]
+        R.STYLE += " Medium shot, natural relaxed faces with gentle real expressions, no extreme close-up, natural hands."
     clips = sc["clips"]
     provider = "mock" if mock else ENV("IMAGE_PROVIDER", "cloudflare")
     base = float(sc.get("clip_seconds", CLIP))
@@ -307,7 +321,7 @@ def main():
     if sc.get("no_captions"):
         cues = []                          # mau da duyet: chi giu dong cau moc tren cung
     ass = os.path.join(job, "subs.ass")
-    write_ass(ass, sc.get("banner", ""), [x for x in cues if x[2]], sc.get("end_question", ""), total, sc.get("banner_size", 58))
+    write_ass(ass, sc.get("banner", ""), [x for x in cues if x[2]], sc.get("end_question", ""), total, sc.get("banner_size", 58), sc.get("banner_until"))
 
     # 4) noi clip bang xfade + chu
     inputs, fc = [], []
