@@ -1,0 +1,105 @@
+{
+ "title": "Cả xóm chung nhau một con lợn Tết | Ngóng Tết",
+ "banner": "Hai mươi sáu Tết năm 1993.\nNăm nhà chung một con lợn.",
+ "banner_size": 80,
+ "banner_until": 4.5,
+ "thumbnail_clip": 3,
+ "thumbnail_text": "CHUNG NHAU\nCON LỢN TẾT",
+ "end_question": "Ngày xưa xóm bạn có chung nhau thịt lợn Tết không?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, a village in the Red River Delta of northern Vietnam in late January 1993 a few days before Tet, a brick courtyard of a tiled-roof house with yellow lime walls, an areca palm, banana leaves, neighbours in faded padded jackets and woolen hats, a boy about eight in a faded light blue knitted sweater, his father in an old green army jacket, cold grey morning, authentic period details, no modern objects, no phones, no snow, no text, no logos, no close-up faces, people seen from behind or far away, no blood, no gore",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "Villagers seen from behind gather around a huge black pot steaming over a wood fire in a courtyard, smoke and steam swirl, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "An old man seen from behind lifts a hand-held steel scale with a banana-leaf parcel, the scale arm sways, villagers lean in, static camera. No faces, no text."
+  },
+  {
+   "clip": 5,
+   "prompt": "A boy seen from behind walks along a misty village lane holding a banana-leaf parcel with both hands, bamboo hedges sway, slow tracking. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "a crowd of village men and women seen from behind gathered in a brick courtyard at dawn around a big wooden tray and banana leaves, steam rising from a huge pot on a wood fire",
+   "move": "push",
+   "sfx": "lua_chay",
+   "voice": "Hai mươi sáu Tết năm ấy, năm nhà trong xóm góp tiền chung nhau một con lợn.",
+   "seconds": 4
+  },
+  {
+   "prompt": "a boy seen from behind squeezing between the legs of adults to see, fire under a huge black pot, steam",
+   "move": "push",
+   "sfx": "lua_chay",
+   "voice": "Trẻ con dậy từ tờ mờ sáng, chen chân đứng xem người lớn làm."
+  },
+  {
+   "prompt": "close-up of hands dividing pork pieces wrapped in green banana leaves into five equal piles on a big woven bamboo tray, a hand scale, no faces, no blood",
+   "move": "push",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "an old man seen from behind weighing a parcel of pork wrapped in banana leaves on an old hand-held steel scale, villagers watching",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Ông trưởng xóm cầm cân chia từng phần, lệch một lạng cũng phải cân lại."
+  },
+  {
+   "prompt": "a father seen from behind in an old green army jacket handing a small banana-leaf parcel to the boy seen from behind",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bố đưa mình một gói nhỏ: mang sang biếu bà cụ đầu ngõ, nhà bà không góp được."
+  },
+  {
+   "prompt": "the boy seen from behind walking along a narrow village lane carrying a banana-leaf parcel carefully with both hands, bamboo hedges, cold mist",
+   "move": "pan",
+   "sfx": "la_cay",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "an old woman seen from far away in a doorway of a small thatched house receiving a banana-leaf parcel from the boy seen from behind",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Bà cụ cầm gói thịt, đứng ở cửa nhìn theo mình mãi."
+  },
+  {
+   "prompt": "a big pot of boiling water and a wood fire in the courtyard at noon, villagers seen from behind laughing, sharing a pot of porridge, children around",
+   "move": "pull",
+   "sfx": "nuoc_soi",
+   "voice": "Trưa ấy cả xóm ngồi chung nồi cháo, Tết như đến sớm hơn mấy ngày."
+  },
+  {
+   "prompt": "a quiet modern village courtyard today, concrete, a supermarket plastic bag of pork on a table, nobody around",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Giờ thịt mua ở siêu thị, chẳng còn buổi sáng nào cả xóm quây quần như thế. Tập sau, mình kể đêm chiếu bóng ngoài bãi. Theo dõi kênh nhé.",
+   "seconds": 6,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "Hai mươi sáu Tết năm 1993, năm nhà trong xóm chung nhau một con lợn, chia từng phần lá chuối, và một gói nhỏ mang biếu bà cụ đầu ngõ.\nNgày xưa xóm bạn có chung nhau thịt lợn Tết không? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #ngongtet #tetxua #langque",
+  "tags": [
+   "chung lợn Tết",
+   "Tết xưa",
+   "làng quê Việt Nam xưa",
+   "ngóng Tết",
+   "Tết 1993",
+   "ký ức Tết",
+   "tuổi thơ 8x 9x",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "xa quê"
+  ],
+  "tiktok": "26 Tết năm 1993, năm nhà chung một con lợn #ngongtet #tetxua #langque",
+  "playlist": "Tết xưa",
+  "publish": "2027-01-02T19:00:00+07:00"
+ }
+}
