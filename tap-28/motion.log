@@ -1,0 +1,6 @@
+motion clip 0: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 35s)
+motion clip 3: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 44s)
+motion clip 6: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 40s)
+motion clip 1: zerogpu-aoti/wan2-2-fp8da-aoti-faster loi: AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
+het han muc video AI mien phi hom nay, cac canh con lai dung anh dong
+{"motion_clips": 3}
