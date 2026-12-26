@@ -1,0 +1,98 @@
+{
+ "title": "Bà không xem phim, bà chỉ ngồi che gió cho mình | Ký ức tuổi thơ",
+ "banner": "Ai 7x 8x 9x từng được bà\ndắt đi xem chiếu bóng\nngoài bãi như này chưa?",
+ "banner_size": 96,
+ "thumbnail_clip": 3,
+ "thumbnail_text": "BÀ DẮT ĐI\nCHIẾU BÓNG",
+ "end_question": "Ngày bé, ai dắt bạn đi xem chiếu bóng?",
+ "style": "Photorealistic photograph, true-to-life colors, northern Vietnam village in the winter of 1992, authentic period details, medium shot, faces clearly visible with natural gentle expressions, people looking at each other and not at the camera, correct hands with five fingers, no extreme close-up portraits, no modern objects, no phones, no plastic chairs, no snow, no text, no logos",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "The grandmother holds a small sweater above the glowing charcoal and turns it over, the boy rubs his hands and smiles at her, faint smoke, static camera."
+  },
+  {
+   "clip": 3,
+   "prompt": "The grandmother wraps her brown scarf around the boy's neck and tucks it in, the boy looks up at her, scarf moves in the wind, static camera."
+  },
+  {
+   "clip": 7,
+   "prompt": "The grandmother walks slowly along a dark village path carrying the sleeping boy on her back, an oil lantern swings gently, slow tracking shot."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "in a dim village kitchen, the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers holding a child's blue sweater over glowing charcoal in a clay stove, the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals in an undershirt squatting beside her warming his hands, both faces lit warm orange",
+   "move": "push",
+   "sfx": "lua_chay",
+   "voice": "Tối ấy bãi làng có chiếu bóng. Bà hơ cái áo len trên than, bảo mặc cho ấm rồi hẵng đi."
+  },
+  {
+   "prompt": "village dirt road at dusk, the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers holding a rolled sedge mat under one arm and holding hands with the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals, both smiling, neighbours walking ahead",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình kéo tay bà đi thật nhanh. Bà cười: từ từ, phim còn chờ quay máy nổ."
+  },
+  {
+   "prompt": "village field at night, the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers unrolling a sedge mat on the grass near the front, the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals helping her, white cloth screen on bamboo poles glowing behind them, crowd sitting around",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Bà trải chiếu tít hàng đầu, giữ chỗ cho hai bà cháu."
+  },
+  {
+   "prompt": "village field at night lit by a cloth screen, the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers wrapping her own brown scarf around the neck of the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals sitting on a sedge mat, he looks up at her",
+   "move": "push",
+   "sfx": "",
+   "voice": "Gió bấc thổi hun hút. Bà tháo khăn của mình, quấn vào cổ mình: bà không rét đâu."
+  },
+  {
+   "prompt": "the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers sitting on a sedge mat at night with her body turned to shelter the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals from the wind, his amazed face lit by the flickering white light of an outdoor film screen, she looks at him and not at the screen",
+   "move": "push",
+   "sfx": "",
+   "voice": "Cả bãi dán mắt lên màn. Chỉ có bà ngồi quay lưng ra gió, che cho mình."
+  },
+  {
+   "prompt": "the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers unwrapping a small banana leaf parcel of boiled peanuts on her lap and giving them to the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals, sitting on a sedge mat at night, warm dim light",
+   "move": "push",
+   "sfx": "",
+   "voice": "Trong túi áo bà có gói lạc luộc. Mình hỏi sao bà không ăn, bà bảo bà no rồi."
+  },
+  {
+   "prompt": "the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers sitting on a sedge mat at night, the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals asleep with his head on her lap, her hand resting on his hair, people behind them standing up and leaving",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Phim chưa hết, mình đã ngủ gục trên đùi bà lúc nào chẳng hay."
+  },
+  {
+   "prompt": "three-quarter front view on a dark village path, the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers carrying the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals asleep on her back, a small oil lantern in her hand, bamboo hedges, faint mist",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà cõng mình về, đường làng tối om, chỉ có tiếng dép bà lẹp kẹp."
+  },
+  {
+   "prompt": "the same empty village field in the early morning mist today, bare grass, a rolled old sedge mat leaning on a brick wall",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Lớn lên mình mới hiểu. Phim hôm ấy bà chẳng xem được đoạn nào.",
+   "seconds": 6,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "Mùa đông 1992, bà dắt mình đi xem chiếu bóng ngoài bãi làng, rồi ngồi quay lưng ra gió suốt cả buổi.\nNgày bé, ai dắt bạn đi xem chiếu bóng? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tuoitho8x9x #langque",
+  "tags": [
+   "chiếu bóng",
+   "bà và cháu",
+   "bà nội",
+   "tuổi thơ 7x 8x 9x",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "ký ức quê nhà"
+  ],
+  "tiktok": "Bà không xem phim, bà chỉ ngồi che gió cho mình #kyuctuoitho #tuoitho8x9x #langque",
+  "playlist": "Tuổi thơ 8x 9x",
+  "publish": "2027-01-03T12:00:00+07:00"
+ }
+}
