@@ -1,0 +1,93 @@
+{
+ "title": "Mẹ gọi: Tết này con có về không? | Ngóng Tết",
+ "banner": "Còn 35 ngày nữa là Tết.\nMẹ gọi, con nói dối là bận.",
+ "banner_size": 80,
+ "thumbnail_clip": 0,
+ "thumbnail_text": "TẾT NÀY\nCON CÓ VỀ?",
+ "end_question": "Năm nay bạn có về quê ăn Tết không?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in January 2027 and memories of 1995, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, people seen from behind or far away, a young man about 28 in a dark grey padded jacket with a black backpack in a small rented room in Hanoi with a narrow window and a single bed, and the same family home in the countryside: a three-room tiled-roof house with yellow lime walls, brick courtyard, areca palm, bamboo gate; a mother in a brown blouse and dark woolen headscarf",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "A phone lies vibrating on a small table in a dim rented room, the screen glowing, a hand hesitates above it, static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "A mother seen from behind stands at a bamboo gate in the countryside holding an old phone to her ear, areca palm leaves sway, slow push-in. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "a phone vibrating on a small wooden table in a dim narrow rented room at night, screen glowing, a young man's hand hesitating above it, no face, no readable text",
+   "move": "push",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "a young man seen from behind sitting on the edge of a single bed in a small rented room holding a phone to his ear, city lights through a narrow window",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ gọi. Câu đầu tiên vẫn như mọi năm: Tết này con có về không?"
+  },
+  {
+   "prompt": "close-up of a laptop screen with a train ticket booking page and a high price, out of focus, a hand on the edge of the desk, no readable text",
+   "move": "push",
+   "sfx": "",
+   "voice": "Con nhìn giá vé, rồi nói: chắc năm nay con bận, mẹ ạ."
+  },
+  {
+   "prompt": "a mother seen from behind standing at a bamboo gate of the countryside home at dusk holding an old phone to her ear, areca palm, brick courtyard",
+   "move": "pull",
+   "sfx": "la_cay",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "a mother seen from behind slowly putting an old phone into her blouse pocket and walking back across the brick courtyard toward the house, dusk",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Đầu dây bên kia im một lúc, rồi mẹ bảo: ừ, bận thì thôi, con giữ sức khỏe."
+  },
+  {
+   "prompt": "memory of 1995: a small boy seen from behind running through the same bamboo gate toward his mother who is seen from behind holding out her arms, peach blossoms, bright Tet morning",
+   "move": "push",
+   "sfx": "phao_tet",
+   "voice": "Ngày bé, mình chỉ mong Tết để được mẹ dắt đi chợ, chẳng bao giờ nghĩ có năm mình lại nói dối mẹ như thế."
+  },
+  {
+   "prompt": "the young man seen from behind standing at the narrow window of the rented room looking at the city at night, phone in hand, a black backpack on the floor",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Cúp máy rồi, con mở lại trang đặt vé."
+  },
+  {
+   "prompt": "close-up of a finger pressing a button on a phone screen, a train ticket confirmation glowing, no readable text, no face",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện cả xóm chung nhau một con lợn Tết. Theo dõi kênh để cùng ngóng Tết nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "Còn 35 ngày nữa là Tết. Mẹ gọi hỏi Tết này con có về không, con nhìn giá vé rồi nói dối là bận.\nNăm nay bạn có về quê ăn Tết không? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #ngongtet #xaque #tetxua",
+  "tags": [
+   "Tết này con có về không",
+   "xa quê",
+   "về quê ăn Tết",
+   "Tết 2027",
+   "vé tàu Tết",
+   "mẹ",
+   "ngóng Tết",
+   "Tết xưa",
+   "ký ức quê nhà",
+   "người xa quê"
+  ],
+  "tiktok": "Mẹ gọi: Tết này con có về không? #ngongtet #xaque #tetxua #kyucquenha",
+  "playlist": "Tết xưa",
+  "publish": "2027-01-02T12:00:00+07:00"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "title": "Vùi trộm khoai trong đống rơm, bà biết hết | Ký ức tuổi thơ",
+ "banner": "1992. Đừng để bà biết\nmình giấu khoai trong đống rơm.",
+ "banner_size": 80,
+ "thumbnail_clip": 3,
+ "thumbnail_text": "KHOAI VÙI\nĐỐNG RƠM",
+ "end_question": "Ngày bé bạn hay giấu bà chuyện gì nhất?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the winter of 1992, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, people seen from behind or far away, a brick courtyard of a tiled-roof house, a huge golden rice straw stack beside a pond, a small boy about eight in a faded light blue knitted sweater, an old grandmother in a black velvet headwrap and dark brown jacket, cold grey afternoon light",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "A small boy seen from behind digs a hole into a big golden straw stack and pushes a sweet potato inside, straw flies, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 2,
+   "prompt": "A thin line of smoke rises from the side of a straw stack in the cold wind, slow push-in. No faces, no text."
+  },
+  {
+   "clip": 5,
+   "prompt": "An old grandmother seen from behind pulls a blackened sweet potato out of the ashes with a stick and blows on it, steam rises, static camera. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "a small boy seen from behind in a faded light blue sweater digging into a huge golden rice straw stack and pushing two sweet potatoes inside, looking around",
+   "move": "push",
+   "sfx": "la_cay",
+   "voice": "Chiều ấy, mình lén lấy hai củ khoai trong rổ, nhét sâu vào đống rơm sau nhà.",
+   "seconds": 4
+  },
+  {
+   "prompt": "the boy seen from behind kneeling at the foot of the straw stack blowing on a small pile of glowing embers he brought from the kitchen in a broken pot shard",
+   "move": "push",
+   "sfx": "lua_chay",
+   "voice": "Rồi bưng trộm một ít than hồng từ bếp ra, thổi phù phù."
+  },
+  {
+   "prompt": "a thin line of grey smoke rising from the side of the straw stack in the cold wind, pond behind",
+   "move": "push",
+   "sfx": "lua_chay",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "an old grandmother seen from behind in a black velvet headwrap standing in the courtyard looking at the smoking straw stack, the boy hiding behind the stack seen from far",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Bà đứng giữa sân hỏi vọng ra: đứa nào đốt rơm đấy?"
+  },
+  {
+   "prompt": "the small boy seen from behind crouching behind the straw stack holding his breath, hands black with ash",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình nín thở, chẳng dám ho."
+  },
+  {
+   "prompt": "the grandmother seen from behind squatting at the straw stack pulling out a blackened roasted sweet potato with a stick, steam rising",
+   "move": "pull",
+   "sfx": "lua_chay",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "close-up of an old wrinkled hand breaking a hot roasted sweet potato in half, golden flesh steaming, handing half to a small hand, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Bà lấy que khều ra, bẻ đôi củ khoai, đưa mình một nửa: lần sau vùi thì vùi xa nhà ra, cháy rơm thì lấy gì đun."
+  },
+  {
+   "prompt": "the grandmother and the boy seen from behind sitting side by side on a low stool by the pond eating roasted sweet potato, cold grey evening",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Hai bà cháu ngồi bên ao, ăn hết củ khoai lúc trời sẩm tối."
+  },
+  {
+   "prompt": "an old straw stack by a quiet pond today, a few dry stalks blowing, soft winter light",
+   "move": "pull",
+   "sfx": "la_cay",
+   "voice": "Tập sau, mình kể cuộc gọi của mẹ: Tết này con có về không. Theo dõi kênh để nghe tiếp nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "POV: Mùa đông 1992, lén vùi khoai trong đống rơm sau nhà, khói bốc lên, bà đứng giữa sân hỏi vọng ra.\nNgày bé bạn hay giấu bà chuyện gì nhất? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tuoitho8x9x #langque",
+  "tags": [
+   "nướng khoai",
+   "đống rơm",
+   "bà nội",
+   "tuổi thơ 8x 9x",
+   "mùa đông",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà",
+   "POV Việt Nam xưa"
+  ],
+  "tiktok": "Vùi trộm khoai trong đống rơm, bà biết hết #kyuctuoitho #tuoitho8x9x #langque",
+  "playlist": "Tuổi thơ 8x 9x",
+  "publish": "2027-01-01T12:00:00+07:00"
+ }
+}
