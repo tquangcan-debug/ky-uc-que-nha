@@ -5,7 +5,7 @@
  "thumbnail_clip": 3,
  "thumbnail_text": "ÁO LEN\nMẸ ĐAN",
  "end_question": "Bạn còn giữ chiếc áo len nào mẹ đan không?",
- "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the winter of 1990, authentic period details, no modern objects, no snow, no frost, no text, no logos, no close-up faces, people seen from behind or far away, a small tiled-roof brick house, a mother in a brown blouse and dark woolen headscarf, a boy of about eight with short black hair, an old green army sweater of the father, wooden bamboo knitting needles, balls of dark green wool, warm oil lamp light at night",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the winter of 1990, authentic period details, no modern objects, no cameras, no phones, no snow, no frost, no text, no logos, no close-up faces, people seen from behind or far away, a small tiled-roof brick house, a mother in a brown blouse and dark woolen headscarf, a boy of about eight with short black hair, an old green army sweater of the father, wooden bamboo knitting needles, balls of dark green wool, warm oil lamp light at night",
  "clip_seconds": 5,
  "no_captions": true,
  "kling": [
@@ -44,9 +44,9 @@
    "seconds": 3
   },
   {
-   "prompt": "a mother seen from behind sitting by the oil lamp late at night knitting, the boy asleep on the bed behind her",
+   "prompt": "a dim room at night, a mother seen from behind sitting on a low wooden stool by an oil lamp, knitting dark green wool with bamboo needles, a small boy asleep under a blanket on the wooden bed in the background, nobody holding anything else",
    "move": "pull",
-   "sfx": "",
+   "sfx": "tv_la_cay",
    "voice": "Tối nào mẹ cũng ngồi đan bên ngọn đèn dầu, mình ngủ lúc nào không hay."
   },
   {
@@ -69,7 +69,7 @@
    "voice": "Sáng hôm ấy mình mặc áo mới chạy khắp xóm, cổ áo hơi lệch mà vẫn khoe với cả lớp."
   },
   {
-   "prompt": "a man seen from behind folding a small faded green knitted sweater into an old suitcase today, soft light",
+   "prompt": "a man's hands folding a small faded green hand-knitted child's sweater into an old cardboard box today, soft window light, no face",
    "move": "pull",
    "sfx": "",
    "voice": "Giờ áo len mua đâu cũng có, mà chẳng chiếc nào có mùi áo của bố và hơi tay của mẹ."
@@ -99,7 +99,8 @@
   ],
   "tiktok": "Đông 1990, mẹ tháo áo len của bố đan cho con #kyuctuoitho #langque #tuoitho8x9x #pov",
   "playlist": "Tuổi thơ 8x 9x",
-  "publish": "2026-12-30T12:00:00+07:00",
-  "sfx_credits": "Âm thanh (Wikimedia Commons): Rustling leaves (Gravity Sound).wav - Gravity Sound - CC BY 4.0"
+  "publish": "2026-12-30T19:00:00+07:00",
+  "sfx_credits": "Âm thanh (Wikimedia Commons): Rustling leaves (Gravity Sound).wav - Gravity Sound - CC BY 4.0",
+  "voice_credit": "Giọng đọc: ElevenLabs (elevenlabs.io)"
  }
 }
