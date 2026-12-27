@@ -1,0 +1,105 @@
+{
+ "title": "Lén mặc thử áo Tết, làm rơi mất cái cúc | Tuổi thơ 8x 9x",
+ "banner": "Tết 1994. Áo mới mẹ cất trong hòm,\nhai anh em lén mặc thử.",
+ "banner_size": 80,
+ "banner_until": 4.5,
+ "thumbnail_clip": 2,
+ "thumbnail_text": "LÉN MẶC\nÁO TẾT",
+ "end_question": "Ngày bé bạn có lén mặc thử quần áo Tết không?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, a village in the Red River Delta of northern Vietnam in January 1994, a few days before Tet, a three-room tiled-roof house with yellow lime walls, brick courtyard, areca palm, bamboo gate, two brothers: the elder about ten in a worn brown knitted sweater and dark blue trousers, the younger about seven in a faded light blue knitted sweater, short black hair; their mother about 35 in a brown blouse and dark woolen headscarf, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, people seen from behind or far away",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "The elder boy seen from behind lifts the lid of an old wooden chest and pulls out a new white shirt wrapped in paper, dust floats in the window light, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "A small white button bounces and rolls across a brick floor into a crack, static low camera. No faces, no text."
+  },
+  {
+   "clip": 6,
+   "prompt": "Two boys seen from behind crawl on the floor under a wooden bed searching with an oil lamp, slow push-in. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "the elder brother seen from behind opening an old wooden chest in a dim room and lifting out a new white shirt folded in brown paper, the younger brother seen from behind beside him",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ mua áo mới từ phiên chợ trước, cất kỹ dưới đáy hòm, dặn mùng một mới được mặc.",
+   "seconds": 4
+  },
+  {
+   "prompt": "the younger brother seen from behind putting on a new white shirt that is too big for him, sleeves covering his hands, in front of an old mirror on the wall, reflection blurred",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hai anh em đợi mẹ ra đồng, lén lấy ra mặc thử."
+  },
+  {
+   "prompt": "the two brothers seen from behind strutting around the dim room in new white shirts, sunlight through the wooden window",
+   "move": "pan",
+   "sfx": "tre_choi",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "close-up of a small white shirt button falling from a sleeve and bouncing on a brick floor, no faces",
+   "move": "push",
+   "sfx": "",
+   "voice": "Đến lúc cởi ra, cái cúc áo rơi đánh tách, lăn đâu mất."
+  },
+  {
+   "prompt": "the two brothers seen from behind crawling on the floor under a wooden bed with an oil lamp searching, dusty",
+   "move": "push",
+   "sfx": "",
+   "voice": "Hai đứa bò khắp gầm giường, soi đèn dầu tìm mãi chẳng thấy."
+  },
+  {
+   "prompt": "the elder brother seen from behind trying to sew a button on with a big needle and black thread, clumsy, the younger holding the lamp",
+   "move": "push",
+   "sfx": "",
+   "voice": "Anh mình lấy kim chỉ của mẹ, khâu tạm một cái cúc đen vào."
+  },
+  {
+   "prompt": "the mother seen from behind in the doorway at dusk holding up the white shirt to the light, one black button on it, the two boys seen from behind standing still",
+   "move": "pull",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "the mother seen from behind sitting by the lamp sewing a white button onto the shirt, the two boys seen from behind asleep on the bed behind her",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Mẹ chẳng nói gì. Tối ấy mẹ ngồi khâu lại cái cúc trắng, rồi cất áo vào hòm như cũ."
+  },
+  {
+   "prompt": "an old white shirt with mismatched buttons folded in an old wooden chest today, soft window light",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể chuyện viết thư cho bố hộ mẹ. Theo dõi kênh để cùng ngóng Tết nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "Tết 1994, áo mới mẹ cất dưới đáy hòm. Hai anh em lén mặc thử, làm rơi mất cái cúc áo.\nNgày bé bạn có lén mặc thử quần áo Tết không? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #ngongtet #tetxua #tuoitho8x9x",
+  "tags": [
+   "áo Tết",
+   "quần áo mới",
+   "Tết xưa",
+   "anh em",
+   "tuổi thơ 8x 9x",
+   "ngóng Tết",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà"
+  ],
+  "tiktok": "Lén mặc thử áo Tết, rơi mất cái cúc #tetxua #tuoitho8x9x #ngongtet",
+  "playlist": "Tết xưa",
+  "publish": "2027-01-03T19:00:00+07:00"
+ }
+}
