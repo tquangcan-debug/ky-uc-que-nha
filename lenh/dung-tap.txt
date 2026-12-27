@@ -1,3 +1,4 @@
-# 27/12 9h
+# 27/12 10h: dung lai theo luat moi (khong canh dong co nguoi)
+tap-33
 tap-35
 tap-36
