@@ -1,80 +1,80 @@
 {
- "title": "Xoay ăng ten đón giao thừa, vừa nét thì mất điện | Tuổi thơ 8x 9x",
- "banner": "Đêm 31/12/1994.\nHai anh em trèo lên mái nhà.",
- "banner_size": 80,
- "thumbnail_clip": 2,
- "thumbnail_text": "VỪA NÉT\nTHÌ MẤT ĐIỆN",
- "end_question": "Nhà bạn ngày xưa ai là người lên mái chỉnh ăng ten?",
- "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the night of 31 December 1994, a tiled-roof brick house with lime-washed yellow walls, two brothers: the elder about ten in a worn brown knitted sweater and dark blue trousers, the younger about seven in a faded light blue knitted sweater, short black hair, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, children seen from behind or far away, a tall bamboo pole with a metal fishbone TV antenna on the roof, a small black and white television on a wooden cabinet inside, cold dark blue night",
- "clip_seconds": 4,
- "no_captions": true,
- "kling": [
-  {
-   "clip": 0,
-   "prompt": "The elder boy seen from behind on a tiled roof twists a bamboo pole with a fishbone antenna, the antenna turns, wind blows, almost static camera. No faces, no text."
-  },
-  {
-   "clip": 3,
-   "prompt": "A small black and white TV screen full of static snow suddenly clears, then the room goes completely dark, static camera. No faces, no text."
-  }
- ],
- "clips": [
-  {
-   "prompt": "the elder brother seen from behind standing on a tiled roof at night twisting a tall bamboo pole with a metal fishbone TV antenna, wind",
-   "move": "push",
-   "sfx": "la_cay",
-   "voice": "Đêm cuối năm, anh mình trèo lên mái xoay cây ăng ten.",
-   "seconds": 3.5
-  },
-  {
-   "prompt": "the younger brother seen from behind standing in a doorway shouting up toward the roof, a small black and white TV glowing with static inside",
-   "move": "pan",
-   "sfx": "",
-   "voice": "Em đứng dưới sân gào lên: chưa được, chưa được, xoay tí nữa!"
-  },
-  {
-   "prompt": "indoors, inside a small dim living room of a village house at night, a small black and white television on a wooden cabinet against a lime-washed wall showing heavy grey static on the screen, an unlit oil lamp beside it, the window behind is pitch black night, nobody in the frame",
-   "move": "push",
-   "sfx": "",
-   "voice": "",
-   "seconds": 3
-  },
-  {
-   "prompt": "indoors at night, inside the same small dim living room, the small black and white television on the wooden cabinet showing a clear grainy picture of a singer on a stage, exactly two boys seen from behind sitting on a wooden bench in front of it with their arms raised cheering, the window behind is pitch black night, nobody else in the frame",
-   "move": "push",
-   "sfx": "",
-   "voice": "Vừa nét căng thì..."
-  },
-  {
-   "prompt": "indoors, the same small living room in total darkness after a power cut, pitch black, only the faint grey outline of a switched-off television and two small boys silhouetted from behind, the window behind is also dark, no lights anywhere, nobody else",
-   "move": "pull",
-   "sfx": "",
-   "voice": "",
-   "seconds": 3
-  },
-  {
-   "prompt": "outdoors at night during a power cut, exactly two boys seen from behind sitting side by side on the stone doorstep of a dark tiled-roof house looking up at a starry sky, every house in the village dark with no lights, a single small oil lamp glowing on the doorstep beside them, nobody else in the frame",
-   "move": "pull",
-   "sfx": "",
-   "voice": "Cả xóm mất điện. Hai anh em ngồi đếm sao đón năm mới."
-  }
- ],
- "meta": {
-  "youtube_description": "POV: Đêm 31/12/1994, anh trèo mái xoay ăng ten, em đứng dưới gào, vừa nét thì cả xóm mất điện.\nNhà bạn ngày xưa ai là người lên mái chỉnh ăng ten? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tuoitho8x9x #langque",
-  "tags": [
-   "ăng ten",
-   "ti vi đen trắng",
-   "giao thừa dương lịch",
-   "mất điện",
-   "tuổi thơ 8x 9x",
-   "ký ức tuổi thơ",
-   "làng quê Việt Nam xưa",
-   "Việt Nam xưa",
-   "ký ức quê nhà",
-   "năm mới"
+  "title": "Xoay ăng ten đón giao thừa, vừa nét thì mất điện | Tuổi thơ 8x 9x",
+  "banner": "Đêm 31/12/1994.\nHai anh em trèo lên mái nhà.",
+  "banner_size": 80,
+  "thumbnail_clip": 2,
+  "thumbnail_text": "VỪA NÉT\nTHÌ MẤT ĐIỆN",
+  "end_question": "Nhà bạn ngày xưa ai là người lên mái chỉnh ăng ten?",
+  "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the night of 31 December 1994, a tiled-roof brick house with lime-washed yellow walls, two brothers: the elder about ten in a worn brown knitted sweater and dark blue trousers, the younger about seven in a faded light blue knitted sweater, short black hair, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, children seen from behind or far away, a tall bamboo pole with a metal fishbone TV antenna on the roof, a small black and white television on a wooden cabinet inside, cold dark blue night",
+  "clip_seconds": 4,
+  "no_captions": true,
+  "kling": [
+    {
+      "clip": 0,
+      "prompt": "The elder boy seen from behind on a tiled roof twists a bamboo pole with a fishbone antenna, the antenna turns, wind blows, almost static camera. No faces, no text."
+    },
+    {
+      "clip": 3,
+      "prompt": "A small black and white TV screen full of static snow suddenly clears, then the room goes completely dark, static camera. No faces, no text."
+    }
   ],
-  "tiktok": "Xoay ăng ten đón năm mới, vừa nét thì mất điện #kyuctuoitho #tuoitho8x9x #langque",
-  "playlist": "Tuổi thơ 8x 9x",
-  "publish": "2026-12-31T12:00:00+07:00"
- }
+  "clips": [
+    {
+      "prompt": "the elder brother seen from behind standing on a tiled roof at night twisting a tall bamboo pole with a metal fishbone TV antenna, wind",
+      "move": "push",
+      "sfx": "la_cay",
+      "voice": "Đêm cuối năm, anh mình trèo lên mái xoay cây ăng ten.",
+      "seconds": 3.5
+    },
+    {
+      "prompt": "the younger brother seen from behind standing in a doorway shouting up toward the roof, a small black and white TV glowing with static inside",
+      "move": "pan",
+      "sfx": "",
+      "voice": "Em đứng dưới sân gào lên: chưa được, chưa được, xoay tí nữa!"
+    },
+    {
+      "prompt": "indoors, close view inside a small dim living room of a village house at night under a low ceiling with dark wooden rafters at the top of the frame, a boxy old 14-inch black and white CRT television with a thick wood-grain plastic case and a small rounded 4:3 screen on a wooden cabinet against a lime-washed wall, the screen showing heavy grey static, an unlit oil lamp beside it, no sky visible, no roof visible, no antenna visible, nobody in the frame",
+      "move": "push",
+      "sfx": "",
+      "voice": "",
+      "seconds": 3
+    },
+    {
+      "prompt": "indoors at night, inside the same small dim living room under a low ceiling with dark wooden rafters, the same boxy old 14-inch black and white CRT television with a thick wood-grain plastic case and a small rounded 4:3 screen on the wooden cabinet showing a grainy black and white picture of a singer, exactly two boys seen from behind sitting on a wooden bench in front of it with their arms raised cheering, two arms each, no flat screen, no widescreen, no sky visible, nobody else in the frame",
+      "move": "push",
+      "sfx": "",
+      "voice": "Vừa nét căng thì..."
+    },
+    {
+      "prompt": "indoors, the same small living room in total darkness after a power cut, pitch black, only the faint grey outline of a switched-off television and two small boys silhouetted from behind, the window behind is also dark, no lights anywhere, nobody else",
+      "move": "pull",
+      "sfx": "",
+      "voice": "",
+      "seconds": 3
+    },
+    {
+      "prompt": "outdoors at night during a power cut, exactly two boys seen from behind sitting side by side on the stone doorstep of a dark tiled-roof house looking up at a starry sky, every house in the village dark with no lights, a single small oil lamp glowing on the doorstep beside them, nobody else in the frame",
+      "move": "pull",
+      "sfx": "",
+      "voice": "Cả xóm mất điện. Hai anh em ngồi đếm sao đón năm mới."
+    }
+  ],
+  "meta": {
+    "youtube_description": "POV: Đêm 31/12/1994, anh trèo mái xoay ăng ten, em đứng dưới gào, vừa nét thì cả xóm mất điện.\nNhà bạn ngày xưa ai là người lên mái chỉnh ăng ten? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tuoitho8x9x #langque",
+    "tags": [
+      "ăng ten",
+      "ti vi đen trắng",
+      "giao thừa dương lịch",
+      "mất điện",
+      "tuổi thơ 8x 9x",
+      "ký ức tuổi thơ",
+      "làng quê Việt Nam xưa",
+      "Việt Nam xưa",
+      "ký ức quê nhà",
+      "năm mới"
+    ],
+    "tiktok": "Xoay ăng ten đón năm mới, vừa nét thì mất điện #kyuctuoitho #tuoitho8x9x #langque",
+    "playlist": "Tuổi thơ 8x 9x",
+    "publish": "2026-12-31T12:00:00+07:00"
+  }
 }
