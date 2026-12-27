@@ -1,0 +1,95 @@
+{
+ "title": "Viết thư cho bố hộ mẹ, đọc to cả câu mẹ dặn đừng viết | Ngóng Tết",
+ "banner": "Mẹ đọc, con viết thư cho bố.\nCó một câu mẹ dặn đừng viết.",
+ "banner_size": 80,
+ "banner_until": 4.5,
+ "thumbnail_clip": 1,
+ "thumbnail_text": "VIẾT THƯ\nCHO BỐ",
+ "end_question": "Ngày xưa nhà bạn có ai đi làm xa, viết thư về không?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, a village in the Red River Delta of northern Vietnam in January 1993, the father works far away in the south, a three-room tiled-roof house with yellow lime walls, brick courtyard, areca palm, bamboo gate, two brothers: the elder about ten in a worn brown knitted sweater and dark blue trousers, the younger about seven in a faded light blue knitted sweater, short black hair; their mother about 35 in a brown blouse and dark woolen headscarf, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, people seen from behind or far away",
+ "clip_seconds": 4,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 0,
+   "prompt": "A small hand writes with a dip pen on a sheet of lined school paper by an oil lamp, ink lines appear, almost static camera. No faces, no text."
+  },
+  {
+   "clip": 3,
+   "prompt": "The mother seen from behind turns away to the window, wiping her eyes with her headscarf, the boy keeps writing, static camera. No faces, no text."
+  }
+ ],
+ "clips": [
+  {
+   "prompt": "close-up of a child's hand writing with a fountain pen on a lined school notebook page by an oil lamp, a wooden table, no face, no readable text",
+   "move": "push",
+   "sfx": "but_viet",
+   "voice": "Bố đi làm trong Nam, Tết này chưa chắc về. Mẹ đọc, mình viết thư.",
+   "seconds": 3.5
+  },
+  {
+   "prompt": "the mother seen from behind sitting on a bed by the oil lamp dictating, the elder brother seen from behind writing at a small wooden table",
+   "move": "pull",
+   "sfx": "tv_but_viet",
+   "voice": "Mẹ bảo: viết là nhà mình vẫn khỏe, lợn đã to, bố cứ yên tâm."
+  },
+  {
+   "prompt": "the mother seen from behind looking out the dark window, a small calendar on the wall",
+   "move": "push",
+   "sfx": "",
+   "voice": "",
+   "seconds": 3
+  },
+  {
+   "prompt": "the mother seen from behind wiping her eyes with the end of her headscarf, turned away, the boy seen from behind at the table",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Rồi mẹ nói nhỏ: Tết không có bố, mẹ buồn lắm. Câu này con đừng viết."
+  },
+  {
+   "prompt": "the elder brother seen from behind reading the finished letter aloud, holding the page up to the lamp, the mother seen from behind beside him",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mình đọc lại cho mẹ nghe, đọc to cả câu ấy, vì lỡ viết vào rồi."
+  },
+  {
+   "prompt": "close-up of the mother's hands folding the letter into an envelope and sealing it, a small postage stamp, no faces",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Mẹ đỏ mặt, nhưng vẫn gấp thư bỏ vào phong bì, không bắt viết lại."
+  },
+  {
+   "prompt": "a father seen from behind in an old green army jacket walking through the bamboo gate at dusk with a bag, the mother and boys seen from behind running toward him, peach blossoms",
+   "move": "pull",
+   "sfx": "phao_tet",
+   "voice": "Hai mươi tám Tết, bố về. Bố bảo đọc thư xong là mua vé ngay."
+  },
+  {
+   "prompt": "an old yellowed letter in a tin box today, soft window light, no readable text",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tập sau, mình kể mâm cơm chiều ba mươi. Theo dõi kênh để cùng ngóng Tết nhé.",
+   "seconds": 5,
+   "cta": true
+  }
+ ],
+ "meta": {
+  "youtube_description": "Năm 1993, bố đi làm xa. Mẹ đọc cho con viết thư, có một câu mẹ dặn đừng viết, mà con lỡ viết vào rồi.\nNgày xưa nhà bạn có ai đi làm xa, viết thư về không? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #ngongtet #tetxua #tuoitho8x9x",
+  "tags": [
+   "viết thư cho bố",
+   "bố đi làm xa",
+   "Tết xưa",
+   "ngóng Tết",
+   "tình mẹ",
+   "tuổi thơ 8x 9x",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "Việt Nam xưa",
+   "ký ức quê nhà"
+  ],
+  "tiktok": "Viết thư cho bố hộ mẹ, đọc to cả câu mẹ dặn đừng viết #ngongtet #tetxua #tuoitho8x9x",
+  "playlist": "Tết xưa",
+  "publish": "2027-01-04T12:00:00+07:00",
+  "voice_credit": "Giọng đọc: ElevenLabs (elevenlabs.io)"
+ }
+}
