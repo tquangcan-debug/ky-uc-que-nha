@@ -1,7 +1,7 @@
 {
  "title": "Bà không xem phim, bà chỉ ngồi che gió cho mình | Ký ức tuổi thơ",
- "banner": "Ai 7x 8x 9x từng được bà\ndắt đi xem chiếu bóng\nngoài bãi như này chưa?",
- "banner_size": 96,
+ "banner": "7x 8x 9x có ai từng được bà\ndắt đi xem chiếu bóng như này?",
+ "banner_size": 80,
  "thumbnail_clip": 3,
  "thumbnail_text": "BÀ DẮT ĐI\nCHIẾU BÓNG",
  "end_question": "Ngày bé, ai dắt bạn đi xem chiếu bóng?",
@@ -24,7 +24,7 @@
  ],
  "clips": [
   {
-   "prompt": "in a dim village kitchen, the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers holding a child's blue sweater over glowing charcoal in a clay stove, the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals in an undershirt squatting beside her warming his hands, both faces lit warm orange",
+   "prompt": "in a dim village kitchen, the same grandmother about seventy, thin kind wrinkled face, grey hair in a low bun, dark brown buttoned blouse, black trousers holding a faded light blue child's sweater over glowing charcoal in a clay stove, the same boy about seven, short black hair, faded light blue knitted sweater, brown shorts, plastic sandals wearing only a white cotton undershirt squatting beside her warming his hands, both faces lit warm orange, heads in the lower half of the frame, large empty dark wall above them",
    "move": "push",
    "sfx": "lua_chay",
    "voice": "Tối ấy bãi làng có chiếu bóng. Bà hơ cái áo len trên than, bảo mặc cho ấm rồi hẵng đi."
@@ -72,7 +72,7 @@
    "voice": "Bà cõng mình về, đường làng tối om, chỉ có tiếng dép bà lẹp kẹp."
   },
   {
-   "prompt": "the same empty village field in the early morning mist today, bare grass, a rolled old sedge mat leaning on a brick wall",
+   "prompt": "empty village football field in northern Vietnam, early morning mist, bamboo grove and areca palms, two bare bamboo poles still standing, one flat sedge mat left on the grass, no hay bales, no frost, no mountains, no people",
    "move": "pull",
    "sfx": "",
    "voice": "Lớn lên mình mới hiểu. Phim hôm ấy bà chẳng xem được đoạn nào.",

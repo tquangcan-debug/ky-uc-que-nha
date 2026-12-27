@@ -195,6 +195,8 @@ def main():
     mock = "--mock" in sys.argv
     R.font_ok()
     sc = json.load(open(os.path.join(job, "script.json"), encoding="utf-8"))
+    if not os.path.exists(R.FONT_FILE):
+        raise SystemExit("THIEU_PHONG: " + R.FONT_FILE)
     global SHOW_FACES
     SHOW_FACES = bool(sc.get("show_faces"))
     if SHOW_FACES:  # thu nghiem: cho thay mat o trung canh
