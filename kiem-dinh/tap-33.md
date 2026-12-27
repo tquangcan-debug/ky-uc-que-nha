@@ -1,24 +1,25 @@
 # Tập 33: Bà không xem phim, bà chỉ ngồi che gió cho mình | Ký ức tuổi thơ
 
-Lịch cũ: 03/01 12h. Chấm ngày 27/12/2026.
+Chấm lần 2, bản dựng lại ngày 27/12/2026.
 
-KẾT LUẬN: KHÔNG ĐẠT
-ĐIỂM: 65/100
-MÃ VIDEO: b11c6bc1ff20f656e8543736a06ccd8acc4b14475b3729ab4769664a1306e60b
+KẾT LUẬN: ĐẠT
+ĐIỂM: 87/100
+MÃ VIDEO: d6f6d76be137c4f9b17db2f722bc04063ac14cac17b4bb030771bcfbd39ed50b
 
 | Mục | Điểm |
 |---|---|
-| 3 giây đầu | 10/25 |
-| Chân thực | 22/35 |
-| Hình khớp lời | 19/25 |
+| 3 giây đầu | 22/25 |
+| Chân thực | 30/35 |
+| Hình khớp lời | 21/25 |
 | Cảm xúc, nhịp kể | 14/15 |
 
-Âm thanh: -14,6 LUFS, đúng mức. Giọng đọc chưa nghe được nên không chấm.
+Âm thanh: -14,3 LUFS, đúng mức. Giọng đọc chưa nghe được nên không chấm.
 
 ## Lỗi (tính theo giây)
-- 0-4: chữ móc che kín mặt bà, sai phông
-- 18-20: cánh tay thừa từ mép phải
-- 47-53: cuộn rơm tròn, sương giá và núi kiểu châu Âu
+- Lỗi nhẹ: áo hơ trên than màu trắng, các cảnh sau cháu mặc áo xanh
+- Lỗi nhẹ: 30-36 ăn lạc trong nhà, lời kể đang ở bãi chiếu bóng
+- Lỗi nhẹ: 43-46 lời kể là đường tối om, hình là sương sáng
+- Cả tập là ảnh có máy trôi nhẹ, không có cảnh động
 
 ## Cách sửa
-Tạo lại cảnh 0, 3, 8. Mặt bà và cháu tự nhiên, nên giữ kiểu này. Số cảnh tính từ 0.
+Không bắt buộc. Lần sau nên có một cảnh lửa hoặc màn ảnh chuyển động.
