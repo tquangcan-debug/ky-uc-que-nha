@@ -16,11 +16,18 @@ NEG = ("faces, close-up face, distorted face, deformed hands, text, subtitles, l
 def main():
     job = sys.argv[1]
     sc = json.load(open(os.path.join(job, "script.json"), encoding="utf-8"))
-    items = sorted(sc.get("kling", []), key=lambda k: k["clip"])
+    # 27/12: video AI hay lam meo nguoi khi nguoi cu dong (thua tay, gay chan) -> chi cho canh dong
+    # khi canh KHONG co nguoi o gan; canh co nguoi dung anh tinh + may troi (an toan).
+    import re
+    NGUOI = re.compile(r"\b(boy|boys|girl|girls|man|men|woman|women|child|children|kid|kids|mother|father|grandmother|grandfather|brother|brothers|sister|people|villagers|students|crowd|person|family|neighbours)\b", re.I)
+    def an_toan(p):
+        return not NGUOI.search(p) or re.search(r"\b(far away|tiny|distant|silhouette)\b", p, re.I)
+    items = sorted([k for k in sc.get("kling", []) if sc.get("motion_people") or an_toan(sc["clips"][int(k["clip"])]["prompt"])],
+                   key=lambda k: k["clip"])
     have = {int(k["clip"]) for k in items}
     # con han muc thi lam them cac canh khac (chuyen dong nhe, tu nhien), uu tien canh dau video
     for i, c in enumerate(sc["clips"]):
-        if i not in have and not c.get("cta") and "today" not in c["prompt"]:
+        if i not in have and not c.get("cta") and "today" not in c["prompt"] and an_toan(c["prompt"]):
             items.append({"clip": i, "prompt": "Subtle natural motion in the scene: " + c["prompt"] +
                           ". Gentle slow camera movement, light breeze, realistic. No faces, no text."})
     os.makedirs(os.path.join(job, "motion"), exist_ok=True)
