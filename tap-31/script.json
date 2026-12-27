@@ -5,7 +5,7 @@
  "thumbnail_clip": 3,
  "thumbnail_text": "KHOAI VÙI\nĐỐNG RƠM",
  "end_question": "Ngày bé bạn hay giấu bà chuyện gì nhất?",
- "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the winter of 1992, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, people seen from behind or far away, a brick courtyard of a tiled-roof house, a huge golden rice straw stack beside a pond, a small boy about eight in a faded light blue knitted sweater, an old grandmother in a black velvet headwrap and dark brown jacket, cold grey afternoon light",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the winter of 1992, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no close-up faces, people seen from behind or far away, a brick courtyard of a tiled-roof house, a huge golden rice straw stack standing on dry packed earth at the edge of the courtyard, a pond further away in the background, a small boy about eight in a faded light blue knitted sweater, cold grey afternoon light",
  "clip_seconds": 5,
  "no_captions": true,
  "kling": [
@@ -31,32 +31,32 @@
    "seconds": 4
   },
   {
-   "prompt": "the boy seen from behind kneeling at the foot of the straw stack blowing on a small pile of glowing embers he brought from the kitchen in a broken pot shard",
+   "prompt": "only one small boy seen from behind kneeling on dry earth at the foot of a straw stack, blowing on a few glowing embers in a broken clay pot shard, his two hands resting on his knees, nobody else in the frame",
    "move": "push",
    "sfx": "lua_chay",
    "voice": "Rồi bưng trộm một ít than hồng từ bếp ra, thổi phù phù."
   },
   {
-   "prompt": "a thin line of grey smoke rising from the side of the straw stack in the cold wind, pond behind",
+   "prompt": "a thin line of grey smoke rising from the side of a golden straw stack standing on dry earth in a brick courtyard, cold wind, nobody in the frame",
    "move": "push",
    "sfx": "lua_chay",
    "voice": "",
    "seconds": 3
   },
   {
-   "prompt": "an old grandmother seen from behind in a black velvet headwrap standing in the courtyard looking at the smoking straw stack, the boy hiding behind the stack seen from far",
+   "prompt": "an old grandmother in a black velvet headwrap and dark brown jacket seen from behind in a black velvet headwrap standing in the courtyard looking at the smoking straw stack, the boy hiding behind the stack seen from far",
    "move": "pull",
    "sfx": "",
    "voice": "Bà đứng giữa sân hỏi vọng ra: đứa nào đốt rơm đấy?"
   },
   {
-   "prompt": "the small boy seen from behind crouching behind the straw stack holding his breath, hands black with ash",
+   "prompt": "only one small boy seen from far behind crouching behind a straw stack on dry earth, hiding, hands on his knees, nobody else in the frame",
    "move": "push",
    "sfx": "",
    "voice": "Mình nín thở, chẳng dám ho."
   },
   {
-   "prompt": "the grandmother seen from behind squatting at the straw stack pulling out a blackened roasted sweet potato with a stick, steam rising",
+   "prompt": "an old grandmother in a black velvet headwrap and dark brown jacket seen from behind squatting at the foot of a straw stack on dry earth, holding one long bamboo stick in front of her pulling a blackened sweet potato out of the ashes, steam rising, nobody else in the frame",
    "move": "pull",
    "sfx": "lua_chay",
    "voice": "",
@@ -69,7 +69,7 @@
    "voice": "Bà lấy que khều ra, bẻ đôi củ khoai, đưa mình một nửa: lần sau vùi thì vùi xa nhà ra, cháy rơm thì lấy gì đun."
   },
   {
-   "prompt": "the grandmother and the boy seen from behind sitting side by side on a low stool by the pond eating roasted sweet potato, cold grey evening",
+   "prompt": "an old grandmother in a black velvet headwrap and a small boy in a faded light blue sweater seen from behind sitting side by side on a low stool by the pond eating roasted sweet potato, cold grey evening",
    "move": "pull",
    "sfx": "tv_song_que",
    "voice": "Hai bà cháu ngồi bên ao, ăn hết củ khoai lúc trời sẩm tối."
