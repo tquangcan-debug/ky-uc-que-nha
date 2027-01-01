@@ -1,6 +1,9 @@
 refresh_token_expires_in None
-token_ok 2027-01-01 13:07:52.627702
-kenh Ký Ức Quê Nhà {"viewCount": "5564", "subscriberCount": "32", "hiddenSubscriberCount": false, "videoCount": "19"}
+token_ok 2027-01-02 00:45:11.102364
+kenh Ký Ức Quê Nhà {"viewCount": "5566", "subscriberCount": "32", "hiddenSubscriberCount": false, "videoCount": "19"}
+{"id": "oQpmfe9sIJg", "title": "Mẹ tháo áo len của bố, đan cho con · Mùa đông 1990", "published": "2027-01-01T12:41:41Z", "privacy": "private", "publishAt": "2027-01-03T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT50S", "tags": 10}
+{"id": "fF2zvuc-pHE", "title": "Vùi trộm khoai trong đống rơm, bà biết hết | Ký ức tuổi thơ", "published": "2027-01-01T12:28:17Z", "privacy": "private", "publishAt": "2027-01-02T12:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT51S", "tags": 10}
+{"id": "hIqg2rcOj3s", "title": "Xoay ăng ten đêm cuối năm, vừa nét thì mất điện | Tuổi thơ 8", "published": "2027-01-01T12:28:10Z", "privacy": "private", "publishAt": "2027-01-02T05:00:00Z", "view": "0", "like": "0", "cmt": "0", "dur": "PT27S", "tags": 10}
 {"id": "VqMjdnQuBHE", "title": "Bà không xem phim, bà chỉ ngồi che gió cho mình | Ký ức tuổi", "published": "2026-12-28T05:00:32Z", "privacy": "public", "publishAt": null, "view": "35", "like": "1", "cmt": "0", "dur": "PT59S", "tags": 7}
 {"id": "Ow6EIt2SAkk", "title": "Bà không xem phim, bà chỉ ngồi che gió cho mình | Ký ức tuổi", "published": "2026-12-27T01:21:36Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT57S", "tags": 7}
 {"id": "NvH6VmMzSGs", "title": "Cả xóm chung nhau một con lợn Tết | Ngóng Tết", "published": "2026-12-27T01:21:31Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT51S", "tags": 10}
@@ -8,7 +11,7 @@ kenh Ký Ức Quê Nhà {"viewCount": "5564", "subscriberCount": "32", "hiddenSu
 {"id": "iK8PKhoWf-A", "title": "Con lợn đất nuôi cả năm chờ Tết · 1992", "published": "2026-12-27T01:21:18Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT51S", "tags": 10}
 {"id": "4vBQRYLJuPE", "title": "Vùi trộm khoai trong đống rơm, bà biết hết | Ký ức tuổi thơ", "published": "2026-12-26T12:06:51Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT50S", "tags": 10}
 {"id": "XDITAheKHnU", "title": "Tuổi thơ 8x 9x · Đá cầu, nhảy dây giờ ra chơi", "published": "2026-12-26T12:00:15Z", "privacy": "private", "publishAt": null, "view": "16", "like": "1", "cmt": "0", "dur": "PT1M27S", "tags": 10}
-{"id": "fB8P1Olw7dw", "title": "Thời bao cấp · Chiếc xe đạp Phượng Hoàng cả xóm ra xem", "published": "2026-12-26T05:00:25Z", "privacy": "public", "publishAt": null, "view": "53", "like": "1", "cmt": "0", "dur": "PT1M27S", "tags": 10}
+{"id": "fB8P1Olw7dw", "title": "Thời bao cấp · Chiếc xe đạp Phượng Hoàng cả xóm ra xem", "published": "2026-12-26T05:00:25Z", "privacy": "public", "publishAt": null, "view": "54", "like": "1", "cmt": "0", "dur": "PT1M27S", "tags": 10}
 {"id": "XTJyObAczow", "title": "Bà dặn trông nồi cám, hai anh em mải nướng khoai | Tuổi thơ ", "published": "2026-12-26T01:19:31Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT29S", "tags": 10}
 {"id": "xUGOeY6YIDg", "title": "Bố bóc tờ lịch cuối cùng của năm · 31/12/1993", "published": "2026-12-26T01:19:23Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT47S", "tags": 10}
 {"id": "9TS_B5IWvhc", "title": "Xoay ăng ten đón giao thừa, vừa nét thì mất điện | Tuổi thơ ", "published": "2026-12-26T01:19:17Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT26S", "tags": 10}
@@ -28,11 +31,8 @@ kenh Ký Ức Quê Nhà {"viewCount": "5564", "subscriberCount": "32", "hiddenSu
 {"id": "xor_Cfam5ok", "title": "Gánh xôi nóng hổi lúc năm giờ sáng phố cổ | Hà Nội xưa", "published": "2026-12-24T03:25:48Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT1M31S", "tags": 10}
 {"id": "Zf-K8NfppIE", "title": "Tuổi thơ 8x 9x · Tiếng rao kem que trưa hè", "published": "2026-12-23T12:00:30Z", "privacy": "public", "publishAt": null, "view": "150", "like": "1", "cmt": "0", "dur": "PT1M24S", "tags": 10}
 {"id": "hXcXstiyWtg", "title": "Thời bao cấp · Cả xóm xem chung một chiếc ti vi", "published": "2026-12-23T05:00:31Z", "privacy": "public", "publishAt": null, "view": "25", "like": "0", "cmt": "0", "dur": "PT1M29S", "tags": 10}
-{"id": "C7iuwfUA_hA", "title": "Thời bao cấp · Chiếc xe đạp Phượng Hoàng cả xóm ra xem", "published": "2026-12-23T02:03:29Z", "privacy": "private", "publishAt": null, "view": "0", "like": "0", "cmt": "0", "dur": "PT1M27S", "tags": 10}
-{"id": "eDDohwfKmdQ", "title": "Nghề xưa Việt Nam · Bác sửa xe đạp đầu ngõ", "published": "2026-11-30T05:00:41Z", "privacy": "public", "publishAt": null, "view": "487", "like": "6", "cmt": "0", "dur": "PT1M4S", "tags": 10}
-{"id": "tUKXyIs18Yw", "title": "Hà Nội xưa · Gánh cốm Vòng mùa thu", "published": "2026-11-29T12:00:36Z", "privacy": "public", "publishAt": null, "view": "229", "like": "2", "cmt": "0", "dur": "PT1M9S", "tags": 10}
 binh_luan VqMjdnQuBHE mo 0 madeForKids False
 binh_luan fB8P1Olw7dw mo 0 madeForKids False
 binh_luan 8Fzhr-XlUuc mo 0 madeForKids False
 binh_luan 397fQQIM81w mo 0 madeForKids False
-Fri Jan  1 12:07:54 UTC 2027
+Fri Jan  1 23:45:13 UTC 2027
