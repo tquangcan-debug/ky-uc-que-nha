@@ -5,7 +5,7 @@
  "thumbnail_clip": 2,
  "thumbnail_text": "CON LỢN ĐẤT",
  "end_question": "Ngày bé bạn có nuôi lợn đất không, đập ra được bao nhiêu?",
- "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in 1992, authentic period details, no modern objects, no snow, no frost, no text, no logos, no close-up faces, people seen from behind or far away, a tiled-roof brick house with lime-washed yellow walls, a wooden family altar, a girl of about seven with short black hair in a faded red knitted sweater, a matte unglazed terracotta clay piggy bank, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic, small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, crumpled, no US dollars, no shiny plastic, soft winter daylight",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in 1992, authentic period details, no modern objects, no snow, no frost, no text, no logos, no Chinese characters, no close-up faces, people seen from behind or far away, a tiled-roof brick house with lime-washed yellow walls, soft winter daylight",
  "clip_seconds": 5,
  "no_captions": true,
  "kling": [
@@ -24,45 +24,45 @@
  ],
  "clips": [
   {
-   "prompt": "close-up of a girl's small hands shaking a matte unglazed terracotta clay piggy bank, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic, no face",
+   "prompt": "close-up of the two small plain-skinned hands of one girl of about seven in a faded red knitted sweater sleeve, holding and shaking a matte unglazed terracotta clay piggy bank with two small ears, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic, the painted flowers only on the clay, nothing printed on her fingers, no face, nobody else in the frame",
    "move": "push",
    "sfx": "",
    "voice": "Con lợn đất mua ở phiên chợ đầu năm, cả năm mình nuôi nó bằng từng đồng tiền lẻ.",
    "seconds": 4
   },
   {
-   "prompt": "close-up of small fingers folding a small worn faded Vietnamese paper banknote and pushing it into the slot of a matte unglazed terracotta clay piggy bank, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic on a wooden table, no face",
+   "prompt": "close-up of small fingers folding one of the small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, crumpled, their printing blurred and unreadable, no Chinese characters, no US dollars and pushing it into the black coin slot of a matte unglazed terracotta clay piggy bank with two small ears, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic, standing on a wooden table, no face, only two hands visible",
    "move": "push",
    "sfx": "",
    "voice": "Tiền bà cho ăn quà, mình nhịn, gấp nhỏ lại nhét vào bụng lợn."
   },
   {
-   "prompt": "a matte unglazed terracotta clay piggy bank, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic sitting on a wooden shelf beside the family altar, soft winter light through a window",
+   "prompt": "a matte unglazed terracotta clay piggy bank with two small ears, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic, sitting on a wooden shelf beside a wooden family altar, soft winter light through a window, nobody in the frame",
    "move": "pull",
    "sfx": "",
    "voice": "Tối nào cũng lắc thử, nghe xem nó đã nặng thêm chưa."
   },
   {
-   "prompt": "a girl seen from behind in a faded red sweater holding a matte unglazed terracotta clay piggy bank, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic above a straw mat, her mother seen from behind beside her, late December",
+   "prompt": "a girl of about seven with short black hair in a faded red knitted sweater seen from behind holding up a matte unglazed terracotta clay piggy bank with two small ears, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic above a straw mat, her mother with black hair in a low bun and a dark woolen scarf around her neck seen from behind beside her, nobody else in the frame",
    "move": "push",
    "sfx": "",
    "voice": "Đến cuối năm, mẹ gật đầu, mình mới dám giơ nó lên."
   },
   {
-   "prompt": "a broken matte unglazed terracotta clay piggy bank, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic on a straw mat, shards scattered, folded small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, crumpled and a few aluminium coins spilled out",
+   "prompt": "top view of a straw mat on the floor, a piggy bank already smashed into many broken terracotta shards with faded red and green painted flowers, the pig is broken and no longer whole, a pile of small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, crumpled, their printing blurred and unreadable, no Chinese characters, no US dollars and a few aluminium coins spilled out among the shards, nobody in the frame",
    "move": "pull",
    "sfx": "",
    "voice": "",
    "seconds": 3
   },
   {
-   "prompt": "close-up of small hands smoothing out small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, crumpled one by one on a straw mat, counting, no face",
+   "prompt": "close-up of the two small hands of one girl smoothing out small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, crumpled, their printing blurred and unreadable, no Chinese characters, no US dollars one by one on a straw mat next to broken terracotta shards, counting, no face, only two hands visible",
    "move": "push",
    "sfx": "",
    "voice": "Hai bàn tay vuốt phẳng từng tờ tiền nhàu, đếm đi đếm lại mãi vẫn chưa tin là nhiều thế."
   },
   {
-   "prompt": "a girl seen from behind walking hand in hand with her mother into a crowded village Tet market, peach blossom branches, red paper decorations, seen from far",
+   "prompt": "a girl of about seven in a faded red knitted sweater seen from behind walking hand in hand with her mother into a crowded northern Vietnamese village Tet market in 1992, pink peach blossom branches and small kumquat trees for sale, conical hats, bamboo baskets, no lanterns, no Chinese decorations, seen from far",
    "move": "pan",
    "sfx": "phao_tet",
    "voice": "",
@@ -75,7 +75,7 @@
    "voice": "Năm ấy mình tự mua được đôi dép mới đi Tết, mẹ còn bù thêm một ít."
   },
   {
-   "prompt": "a small old matte unglazed terracotta clay piggy bank, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic shard kept on a shelf today, soft window light, a phone with a banking app nearby out of focus",
+   "prompt": "one broken terracotta shard with a faded painted red flower kept on a wooden shelf today, soft window light, nobody in the frame",
    "move": "pull",
    "sfx": "",
    "voice": "Giờ tiền nằm cả trong điện thoại, chẳng còn tiếng lợn đất vỡ đón Tết nữa. Tập sau, mình kể chuyện tờ lịch cuối cùng của năm. Theo dõi kênh nhé.",
@@ -99,7 +99,6 @@
   ],
   "tiktok": "1992, đập con lợn đất nuôi cả năm để đi chợ Tết #kyuctuoitho #tetxua #tuoitho8x9x #pov",
   "playlist": "Tuổi thơ 8x 9x",
-  "publish": "2026-12-30T12:00:00+07:00",
-  "voice_credit": "Giọng đọc: ElevenLabs (elevenlabs.io)"
+  "publish": "2027-01-04T19:00:00+07:00"
  }
 }
