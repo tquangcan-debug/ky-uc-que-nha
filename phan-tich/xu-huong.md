@@ -1,82 +1,90 @@
 # Xu hướng hoài niệm, làng quê, xa quê
-Cập nhật: 1/1/2027, 19h15 (giờ Việt Nam). Số liệu đo lúc 19h02 ngày 1/1, cách lần trước 5,5 ngày (các lần chạy 28/12 đến sáng 1/1 bị ngắt, không có số liệu). 437 video tìm được, 66 kênh. Báo cáo tuần đầy đủ: bao-cao-tuan.md.
+Cập nhật: 2/1/2027, 6h10 (giờ Việt Nam). Số liệu đo lúc 5h50 ngày 2/1, cách lần trước 10,8 giờ. 480 video tìm được, 64 kênh. Khoảng cách ngắn nên chỉ đọc hướng, chưa đọc mức tăng ngày. Báo cáo tuần: bao-cao-tuan.md.
 
 ## Ba điều mới nhất
-1. **Kiểu "bạn là đứa trẻ" đang lên, và đó là kiểu gốc của mình.** Kênh Tám Bít chỉ 278 người đăng ký, trước đây làm khoa học, vừa đăng hai video Tết: "Bạn bảy tuổi và đã hứa thức canh bánh chưng đến sáng" (207 nghìn view sau 1,4 ngày) và "Đừng mặc thử đồ Tết lần thứ hai" (195 nghìn sau 3,4 ngày). Khác mình ở chỗ: đứa trẻ có một nhiệm vụ và có thể thất bại. Mình mới chỉ "thức dậy" rồi ngắm cảnh. Mới hai video, chưa phải quy luật.
-2. **Hài kéo view, bà cháu kéo người đăng ký.** Góc Bếp Của Ngoại được khoảng 2,7 người đăng ký mỗi 1.000 view tăng thêm; Hồi Bé Ở Quê và Na Đậu Đậu chỉ khoảng 0,5. Mình cần cả hai kiểu, không bỏ kiểu trầm ấm.
-3. **Áo Tết và dọn nhà Tết thắng, cảnh Tết đẹp thua.** 263 video có chữ "Tết" đủ 5 ngày tuổi: trung vị 888 view, 17 video vượt 10 nghìn. Kênh Tết Xưa đăng 50 video cảnh đẹp 21-23 giây, cao nhất chỉ 3.681.
+1. **Bà và cháu vừa trúng lại.** Góc Bếp Của Ngoại có video bà cõng cháu, lấy tàu lá chuối làm ô: 64 nghìn view sau 0,7 ngày, gấp 7 lần trung vị kênh (8.969), 1,7% người xem bấm thích. Cả kênh thêm 220 người đăng ký trong 10,8 giờ với 37 nghìn view. Chưa kênh Việt nhỏ nào khác trong danh sách đổi view ra đăng ký tốt như vậy.
+2. **Năm nay không có 30 Tết.** Tháng Chạp chỉ có 29 ngày, giao thừa là tối 29, tức 5/2 [1]. Người xa quê mất một ngày để về. Các video tìm được về chuyện này mới là video giải thích lịch và mẹo dọn nhà, chưa thấy video kể chuyện nào.
+3. **Đứa trẻ ở quê chờ bố mẹ đi làm xa có nhiều người bình luận.** BIEN TV: 544 nghìn view sau 3 ngày và 97 bình luận, trong khi các video hài cùng cỡ của kênh chỉ có 4-36. Đề tài này hợp đúng người xem mình nhắm tới.
 
-## Kênh tăng nhanh nhất
-Tăng mỗi ngày là trung bình 5,5 ngày, so với mức của riêng ngày 26/12 nên chỉ để tham khảo.
-
-| Kênh Việt | Đăng ký | View tăng mỗi ngày | Trung vị 30 ngày | So với 26/12 |
+## Kênh tăng nhanh nhất (10,8 giờ qua)
+| Kênh Việt | Đăng ký | View tăng | Trung vị 30 ngày | Ghi chú |
 |---|---|---|---|---|
-| Hướng nội review | 268.000 (+2.000) | 1,48 triệu | 205.733 | Tăng (1,19 triệu) |
-| Ngọc Đức Official | 393.000 (+1.000) | 468 nghìn | 270.177 | Giảm (722 nghìn) |
-| **Hồi Bé Ở Quê** | 1.010 (gấp đôi, từ 501) | 166 nghìn | 12.980 | Lần đầu đo được |
-| Nhà của Na và Đậu Đậu | 6.220 (+470) | 156 nghìn | 29.313 | Tăng gấp đôi (74 nghìn) |
-| Phạm Vinh Official | 249.000 | 125 nghìn | 430.500 | Giảm (576 nghìn), không ra video mới 7 ngày |
-| Góc Bếp Của Ngoại | 3.480 (+770) | 51 nghìn | 7.513 | Chậm lại (169 nghìn) |
-| Hồi Ấy 8x9x | 4.230 (+190) | 33 nghìn | 13.163 | Nhích lên (25 nghìn) |
-| Miền Ký Ức 9x | 629 (+125) | 33 nghìn | 1.689 | Giảm mạnh (324 nghìn) |
-| **Ký Ức Quê Nhà** | **32 (+0)** | **37** | chưa tính | Giảm (97) |
+| BIEN TV | 2,36 triệu | 1,96 triệu | 85.189 | Hài học đường, 8 video mới trong 24 giờ |
+| Hướng nội review | 268.000 | 964 nghìn | 217.178 | Hai phần ba đến từ một video tất niên |
+| Ngọc Đức Official | 393.000 | 215 nghìn | 271.736 | |
+| Tám Bít | 286 (+8) | 103 nghìn | mới có 2 video Tết | Nhiều view, rất ít đăng ký |
+| Phạm Vinh Official | 249.000 | 78 nghìn | 433.759 | Không ra video mới |
+| Hồi Bé Ở Quê | 1.010 | 69 nghìn | 12.994 | Chủ yếu từ video cũ |
+| Nhà của Na và Đậu Đậu | 6.250 (+30) | 66 nghìn | 31.282 | 25/26 video đủ 5 ngày vượt 10 nghìn |
+| Ngày Xưa Đẹp Lắm | 5.090 (+20) | 40 nghìn | 1.673 | Nhờ một video bắn bi |
+| **Góc Bếp Của Ngoại** | 3.700 (+220) | 37 nghìn | 8.969 | Đổi view ra đăng ký tốt nhất |
+| Hồi Ấy 8x9x | 4.250 (+20) | 20 nghìn | 10.441 | |
+| **Hồi Đó Nhà Mình** | 67 (+3) | 16 nghìn | 3.510 | Mới theo dõi từ hôm nay |
+| **Ký Ức Quê Nhà** | **32 (+0)** | **2** | chưa tính | |
 
-Lũ Trẻ Làng Xưa gần như dừng: 6 video trong 8 ngày được tổng cộng 354 view.
+Hồi Đó Nhà Mình là kênh nhỏ đáng học: 23 video, ba anh em cố định, hoạt hình và giọng đọc máy. Cả 13 video đủ 5 ngày đều qua 1.000 view, trung vị 5.253. Nhưng 201 nghìn view mới được 67 đăng ký.
 
 ## Video vượt hẳn mức thường của kênh
 | Video | View / trung vị kênh | Dài | Vì sao nổi (nhận định) |
 |---|---|---|---|
-| Tám Bít: hứa thức canh bánh chưng | 207.437 / kênh mới đổi đề tài | 62s | Nhiệm vụ rõ, có hậu quả: cạn nước là hỏng bánh |
-| Hồi Bé Ở Quê: đi bắt trộm dưa | 264.211 / 12.980 | 67s | Người cầm đèn dẫn đường chính là thằng trộm |
-| Hồi Bé Ở Quê: chuồn chuồn cắn rốn | 438.893 / 12.980 | 59s | Gấp đôi sau 5,5 ngày, vẫn đang lên |
-| Ngày Xưa Đẹp Lắm: trận bắn bi sinh tử | 124.212 / 1.651 | 51s | Từ 1.541 lên 124 nghìn: bật muộn, sau ngày đầu |
-| Na và Đậu Đậu: được đóng vai cái cây | 306.846 / 29.313 | 158s | Vai nhỏ nhất lớp, vừa buồn cười vừa thương |
-| Duchuy Letran: dọn nhà đón Tết | 429.049 / 24.469 | 80s | Việc ai cũng đang làm đúng tuần này |
-| BIEN TV: mất ngủ đợi mặc áo Tết | 714.352 / 77.575 | 63s | Nỗi háo hức chung; gần gấp đôi lần đo trước |
+| Góc Bếp: xe sang là lưng bà cõng | 64.276 / 8.969 | 63s | So sánh đồ xịn với thứ bà có; đúng lúc miền Bắc mưa rét; cháu hứa với bà |
+| Hướng nội review: bữa cơm tất niên với bà cô bên chồng | 869.886 / 217.178 | 47s | Nỗi sợ thật của mâm cơm cuối năm, 0,6 ngày tuổi |
+| BIEN TV: tuổi thơ vắng bóng bố mẹ | 543.804 / 85.189 | 121s | Đoàn tụ rồi lại chia xa |
+| Hồi Đó Nhà Mình: mất điện, cả nhà đạp xe cho Na học bài | 24.153 / 3.510 | 42s | Một việc gấp, cả nhà cùng lo, hình ảnh lạ |
+| Ngày Xưa Đẹp Lắm: trận bắn bi sinh tử | 150.981 / 1.673 | 51s | Vẫn tăng ở ngày thứ 6 |
+| Tám Bít: đừng mặc thử đồ Tết lần thứ hai | 223.207 / chưa đủ mẫu | 56s | Lời cấm gây tò mò |
+
+Tám Bít: video canh bánh chưng chậm lại rõ (207 lên 217 nghìn), video đồ Tết vẫn lên (195 lên 223 nghìn). Cả kênh chỉ thêm 8 đăng ký.
 
 ## Kênh mình
-- **Bà che gió cho mình** (tập đầu tiên qua ban kiểm tra, đăng trưa 28/12): 35 view sau 4,3 ngày. Chưa đủ 5 ngày để kết luận, nhưng khởi đầu không hơn các tập cũ. Hình đạt chuẩn là cần, chưa đủ để được đẩy.
-- Chín tập đăng 23-26/12 đều đã đủ 5 ngày: cao nhất Kem que 150, trung vị 53. Các tập tháng 11 còn hiện trong lần đo có trung vị khoảng 320. Có thể khuôn tả cảnh đã yếu, cũng có thể YouTube đang đẩy kênh ít hơn; số liệu hiện có không tách được hai lý do.
-- **Từ 28/12 đến nay không có tập mới nào công khai.** Ba tập vùi khoai, ăng ten, áo len vừa được cho dựng lại tối nay.
-- Vẫn 32 người đăng ký và 0 bình luận.
+- **Bà che gió cho mình:** vẫn 35 view sau 4,7 ngày, không tăng trong 10,8 giờ qua. Trưa nay đủ 5 ngày. Khả năng cao kết quả là yếu.
+- Tám tập đăng 23-26/12 đang công khai: trung vị 56 view. Mười tập tháng 11: trung vị 327.
+- **Lịch đã có lại:** xoay ăng ten 12h và vùi khoai 19h hôm nay, áo len 19h ngày 3/1. Tập ăng ten dài 27 giây, khoai và áo len khoảng 50 giây. Chấm lần lượt ngày 7/1 và 8/1.
 
 ## 5 điều kênh đang lên làm tốt mà mình thiếu
-1. **Giao cho đứa trẻ một việc có thể hỏng** ngay trong tiêu đề.
-2. **Cú lật ở cuối:** người dẫn đường là thằng trộm, mẹ không nhận ra con.
-3. **Nhà có lệ riêng, nhân vật có tên:** Na 11 tuổi, Đậu Đậu 6 tuổi, xóm Cây Gạo.
-4. **Mô tả video kể tiếp câu chuyện rồi hỏi một câu cụ thể:** "Nhà bạn ngày bé chữa nấc kiểu gì?".
-5. **Gọi đúng người xem:** Góc Bếp mở tiêu đề bằng "7x 8x 9x" và tỉ lệ thích ở tập mạnh nhất là 1,4%, trong khi các video hài lớn chỉ 0,3-0,6%.
+1. **Một cặp nhân vật giữ suốt kênh:** bà và cháu, ba anh em, Na và Đậu Đậu. Người xem có lý do quay lại.
+2. **Người lớn nói dối vì thương:** bà bảo không hảo ngọt, bà chỉ thích lòng trắng trứng. Góc Bếp dùng lối này ở nhiều tập.
+3. **Gọi đúng thế hệ ngay đầu tiêu đề:** "7x 8x 9x".
+4. **Chuyện nhỏ nhưng gấp:** mai phải nộp bài mà đèn cạn dầu.
+5. **Bám đúng việc người ta đang lo tuần này:** tất niên, dọn nhà, bố mẹ đi xa.
 
 ## 7 chủ đề cho tuần tới
-1. **Trông xe đạp giữa chợ Tết:** mải xem nặn tò he, quay lại xe biến mất; hóa ra mẹ dắt đi để dọa.
-2. **Bà trùm mảnh ni lông cho cháu đi học:** miền Bắc rét đậm từ 1/1, tăng cường đêm 2/1 [1]. Nên đăng trước khi trời ấm lại vào nửa cuối tháng.
-3. **Bố đi làm xa về, con không nhận ra.** Clip thật tuần này: người con giả khách mua gà, mẹ 65 tuổi không nhận ra, gần 3 triệu view TikTok [2]. Mình kể chiều ngược lại, năm 1992.
-4. **Bưng bát nước mắm đầy từ nhà hàng xóm về,** qua sân trơn, chó đuổi theo.
-5. **Mang cành đào về một mình:** hứa không rụng một nụ nào.
-6. **Rửa trăm tàu lá dong, không được rách lá nào.**
-7. **Người không mua được vé:** vé tàu chiều Nam ra Bắc từ 20 đến 27 tháng Chạp cơ bản đã hết [3]. Dãy trọ vắng dần từng đôi dép.
+1. **Mẹ gọi: "Năm nay không có ba mươi, con về sớm một ngày nhé."** Đăng 8/1, đúng mùng 1 tháng Chạp.
+2. **Ở với bà, mỗi tối vạch một vạch than lên cột chờ bố mẹ về.** Đến ngày về, bố mẹ thấy cái cột trước khi thấy con.
+3. **Người lạ vào nhà, tôi trốn sau lưng bà. Đó là bố tôi.** Giữ ngày 7/1.
+4. **Được giao tuốt lá cho cành đào, tuốt nhầm cả nụ.** Nhà vườn đang tuốt lá đúng lúc này [2].
+5. **Bà trùm mảnh ni lông cho tôi đi học, tôi giật ra giữa đường.** Khác Góc Bếp ở chỗ đứa cháu xấu hổ rồi ân hận.
+6. **Giấu sổ liên lạc qua bữa tất niên,** mà bác cả vừa hỏi: "Học kỳ này được mấy điểm?"
+7. **Trông chiếc xe đạp giữa chợ Tết.** Giữ ngày 4/1.
 
-Tránh lúc này: canh nồi bánh chưng rồi ngủ quên (Tám Bít vừa làm), nhà đắp chung một chăn (Na Đậu Đậu vừa làm).
+Tránh lúc này: canh bánh chưng, thử áo Tết, mất điện đạp xe lấy sáng, che mưa bằng tàu lá chuối. Các kênh trên vừa làm.
 
 ## 3 mẫu câu móc
-- Nhiệm vụ: "Bạn tám tuổi, và mẹ vừa giao cho bạn giữ chiếc xe đạp duy nhất của nhà."
-- Lệ nhà: "Nhà tôi có một lệ: ai tắm cuối cùng thì không được kêu lạnh."
-- Cú lật: "Hôm ấy có người lạ vào nhà. Tôi trốn sau lưng bà. Đó là bố tôi."
+- Thời sự: "Năm nay không có chiều ba mươi. Mẹ nhắc tôi chuyện ấy ba lần."
+- Nhiệm vụ: "Bạn tám tuổi, được giao cành đào đẹp nhất vườn. Tuốt nhầm nụ là nhà mất Tết."
+- Nói dối vì thương: "Bà bảo bà không lạnh. Mãi sau tôi mới biết cả nhà chỉ có một tấm ni lông."
 
 ## Nên đổi trong lộ trình
-- **Một tập mỗi ngày lúc 19h** thay cho hai tập, đến khi đủ tập đạt 80 điểm. Đợt soát 27/12 không tập nào đạt, và chỗ trống 4 ngày vừa rồi cho thấy tốc độ hai tập chưa giữ được. Khung 12h chỉ dùng khi có tập dư đã đạt.
-- **Kéo tập lên 55-65 giây, bỏ nhánh 25-30 giây.** Ở 25 kênh Việt nhỏ và vừa, video 1-8 ngày tuổi dài 59-120 giây có trung vị 5.437 view, dài tối đa 35 giây chỉ 1.089. Tập thắng dồn vào 4 kênh, nên đây là dấu hiệu.
-- **Canh bánh chưng** dời về sát Tết, đổi tình huống: cái bánh cóc gói riêng cho con đêm ấy biến mất.
-- Lịch từng ngày 2/1-15/1 nằm trong bao-cao-tuan.md.
+- **8/1:** thêm câu "không có ba mươi" vào tập mẹ gọi. Tập này đằng nào cũng phải chấm lại.
+- **9/1 (N3):** đổi "mang cành đào về" thành "tuốt lá đào nhầm nụ". Dời cành đào về sau 20 tháng Chạp (27/1).
+- **13/1:** đổi "dãy trọ vắng dần" thành "vạch than chờ bố mẹ". Dời dãy trọ về 25-29/1, trước khi xe đưa công nhân Đồng Nai khởi hành từ 30/1 [3].
+- **14/1:** đổi "áo Tết rơi cúc" thành "giấu sổ liên lạc", vì Tám Bít vừa chiếm đề tài áo Tết.
+- **Sửa lỗi ngày trong báo cáo trước:** 5/2 là 29 Tết, không phải 30. Tập "mâm cơm chiều 30" (12/1) vẫn đúng nếu lời kể nói rõ năm 1992, vì năm ấy tháng Chạp đủ 30 ngày.
+- **Chưa kết luận bỏ hẳn video ngắn:** ở 20 kênh Việt nhỏ, nhóm 59-120 giây vẫn có trung vị cao nhất (3.064 so với 1.209 của nhóm tối đa 35 giây), nhưng Hồi Đó Nhà Mình đang chạy đều ở 24-37 giây. Tập mới vẫn làm 55-65 giây.
+- Trời miền Bắc dự báo ấm dần từ 3/1 [4], nên tập ni lông ngày 5/1 dựa vào mưa và sự xấu hổ, không dựa vào rét.
 
 ## Thử nghiệm nên chạy
-**Tiêu đề và câu móc nhiệm vụ "Bạn bảy tuổi..." so với lời kể "tôi",** cùng 19h, cùng 55-65 giây, mỗi kiểu 4 tập xen kẽ từ 4/1. Chấm khi mỗi tập đủ 5 ngày, xong ngày 17/1. Phép thử này thay cho phép thử độ dài đã hẹn; thử một thứ mỗi lần thì mới đọc được kết quả.
+Giữ nguyên phép thử **"Bạn bảy tuổi..." so với lời kể "tôi"**, 4/1 đến 12/1, chấm 17/1. Ghi thêm số đăng ký của từng tập: Tám Bít cho thấy kiểu nhiệm vụ nhiều view nhưng ít đăng ký, còn bà cháu thì ngược lại. Không thêm phép thử khác trong lúc này.
+
+Cuối mô tả các tập có bà, hỏi: "Người từng cõng bạn, giờ bao nhiêu tuổi rồi?" Câu hỏi này gần với trào lưu đang chạy trên TikTok, đăng ảnh năm 2017 và nay bên cùng một người, có cả người thân [5].
 
 ## Giới hạn
-Chưa xem trực tiếp video; "vì sao nổi" suy từ tiêu đề, mô tả và số liệu. Hai video của Tám Bít có tỉ lệ thích thấp (0,3-0,4%), không loại trừ có quảng cáo. Tỉ lệ đăng ký mỗi 1.000 view là ước tính vì YouTube làm tròn số đăng ký. Không đo được TikTok, Facebook; số view ngoài YouTube lấy theo báo. Chưa có dữ liệu giữ chân người xem của kênh mình.
+Chưa xem trực tiếp video; "vì sao nổi" suy từ tiêu đề, mô tả và số liệu. Số đăng ký được YouTube làm tròn. Tìm kiếm không thấy số liệu TikTok cho đề tài làng quê tuần này, chỉ có tin báo về trào lưu chung. Chưa có dữ liệu giữ chân người xem của kênh mình.
 
 ## Nguồn
-Số liệu: bao-cao/kenh-khac.json (YouTube Data API). Video: youtu.be/tU_F96X3o4o, youtu.be/ZCwAxzpFGJg, youtu.be/3yGtvTmuU38, youtu.be/dxtwXMMxlmY, youtu.be/vIy1sfw7zAU, youtu.be/P6nvxlarZvs, youtu.be/hALV8NZ3jr0, youtu.be/Cp33oC7-g88
-[1] https://congdankhuyenhoc.vn/du-bao-xu-huong-cac-dot-ret-dam-trong-thang-01-2027-179270101075255882.htm
-[2] https://soha.vn/con-gai-bi-mat-tro-ve-sau-3-nam-di-nhat-me-65-tuoi-oa-khoc-khi-nhan-ra-198261231093555493.htm
-[3] https://www.vietnamplus.vn/nhieu-chang-het-ve-tau-duong-sat-bo-sung-them-27000-cho-dip-cao-diem-tet-post1156268.vnp
+Số liệu: bao-cao/kenh-khac.json (YouTube Data API). Video: youtu.be/xA7Rf3Oav8s, youtu.be/NzcoZb0hVpY, youtu.be/2C9S-KMxOd4, youtu.be/avuh_Sp9Kcc, youtu.be/vIy1sfw7zAU, youtu.be/ZCwAxzpFGJg, youtu.be/tU_F96X3o4o
+[1] https://tuoitre.vn/nam-dinh-mui-2027-khong-co-ngay-30-tet-mung-1-tet-co-nhat-thuc-10026122713505986.htm
+[2] https://hanoimoi.vn/nguoi-trong-dao-hoi-ha-tuot-la-canh-hoa-no-dung-dip-tet-dinh-mui-2581772747.htm
+[3] https://baotintuc.vn/chuyen-xe-mua-xuan-ket-noi-hanh-trinh-doan-vien-post1410233.html
+[4] https://congdankhuyenhoc.vn/du-bao-thoi-tiet-thang-1-khi-nao-mien-bac-am-len-179261230001902275.htm
+[5] https://afamily.vn/trao-luu-sap-sang-2027-toi-van-o-ben-nguoi-gap-nam-2017-gay-sot-mang-xa-hoi-236270101104054498.chn
