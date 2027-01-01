@@ -33,14 +33,14 @@
    "voice": "Em đứng dưới sân gào lên: chưa được, chưa được, xoay tí nữa!"
   },
   {
-   "prompt": "indoors, inside a small dim living room of a village house at night, a small black and white television on a wooden cabinet against a lime-washed wall showing heavy grey static on the screen, an unlit oil lamp beside it, the window behind is pitch black night, nobody in the frame",
+   "prompt": "indoors, close view inside a small dim living room of a village house at night under a low ceiling with dark wooden rafters at the top of the frame, a boxy old 14-inch black and white CRT television with a thick wood-grain plastic case and a small rounded 4:3 screen on a wooden cabinet against a lime-washed wall, the screen showing heavy grey static, an unlit oil lamp beside it, no sky visible, no roof visible, no antenna visible, nobody in the frame",
    "move": "push",
    "sfx": "",
    "voice": "",
    "seconds": 3
   },
   {
-   "prompt": "indoors at night, inside the same small dim living room, the small black and white television on the wooden cabinet showing a clear grainy picture of a singer on a stage, exactly two boys seen from behind sitting on a wooden bench in front of it with their arms raised cheering, the window behind is pitch black night, nobody else in the frame",
+   "prompt": "indoors at night, inside the same small dim living room under a low ceiling with dark wooden rafters, the same boxy old 14-inch black and white CRT television with a thick wood-grain plastic case and a small rounded 4:3 screen on the wooden cabinet showing a grainy black and white picture of a singer, exactly two boys seen from behind sitting on a wooden bench in front of it with their arms raised cheering, two arms each, no flat screen, no widescreen, no sky visible, nobody else in the frame",
    "move": "push",
    "sfx": "",
    "voice": "Vừa nét căng thì..."
