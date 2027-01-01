@@ -1,24 +1,25 @@
 # Tập 26: Mẹ tháo áo len của bố, đan cho con · Mùa đông 1990
 
-Lịch cũ: 30/12 19h. Chấm ngày 27/12/2026.
+Chấm lần 2, bản dựng lại ngày 01/01/2027.
 
 KẾT LUẬN: KHÔNG ĐẠT
-ĐIỂM: 62/100
-MÃ VIDEO: fff92ac226967d122216dfb66710122612f29afd3f165ffd813046771b8c2715
+ĐIỂM: 76/100
+MÃ VIDEO: 92dda3595c8e76b1f6ae6e3e66f2f9c955a6c5a653c7fa0d6ca8155622821eb0
 
 | Mục | Điểm |
 |---|---|
-| 3 giây đầu | 15/25 |
-| Chân thực | 17/35 |
-| Hình khớp lời | 17/25 |
-| Cảm xúc, nhịp kể | 13/15 |
+| 3 giây đầu | 18/25 |
+| Chân thực | 26/35 |
+| Hình khớp lời | 18/25 |
+| Cảm xúc, nhịp kể | 14/15 |
 
-Âm thanh: -14,6 LUFS, đúng mức. Giọng đọc chưa nghe được nên không chấm.
+Âm thanh: -14,3 LUFS, đúng mức. Giọng đọc chưa nghe được nên không chấm.
 
 ## Lỗi (tính theo giây)
-- 2-3: cánh tay vung che kín khung hình rồi sợi len bay đứt
-- 10-14: bàn tay phải không thuộc về người mẹ, ngồi đan ngoài trời giữa đêm
-- Cả tập: khăn đội đầu của mẹ trông như khăn Hồi giáo
+- 18-23: bốn bàn tay cùng giữ tấm len, không thấy cậu bé (lỗi nặng); lời kể là mẹ ướm áo lên lưng con
+- 0-6: tháo áo xanh mà sợi ra màu trắng
+- Lỗi nhẹ: 0-6 và 10-14 tay người già, các cảnh khác mẹ còn trẻ
+- Lỗi nhẹ: 32-39 áo để trong thùng các tông
 
 ## Cách sửa
-Tạo lại cảnh 0, 2, 6, 7, 8. Khăn vấn hoặc khăn len quàng cổ, để lộ tóc. Số cảnh tính từ 0.
+Bắt buộc tạo lại cảnh 4: mẹ nhìn từ phía sau, cầm áo len xanh ướm lên lưng con đang ngủ, chỉ hai bàn tay. Nên tạo lại cảnh 0: sợi cùng màu xanh với áo, tay người mẹ trẻ. Các cảnh khác giữ nguyên. Số cảnh tính từ 0.
