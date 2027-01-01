@@ -1,23 +1,24 @@
 # Tập 31: Vùi trộm khoai trong đống rơm, bà biết hết | Ký ức tuổi thơ
 
-Chấm lần 2, bản dựng lại ngày 27/12/2026.
+Chấm lần 3, bản dựng lại ngày 01/01/2027.
 
-KẾT LUẬN: KHÔNG ĐẠT
-ĐIỂM: 79/100
-MÃ VIDEO: 1df00d50a0371b7e9adbcfda0912691647711fa7d1a25dfecbee021cc59ad92f
+KẾT LUẬN: ĐẠT
+ĐIỂM: 83/100
+MÃ VIDEO: dca7d88ca62ca18d4aec2739218d27e509800e619da0a4b3267212a78e899be5
 
 | Mục | Điểm |
 |---|---|
 | 3 giây đầu | 20/25 |
-| Chân thực | 26/35 |
-| Hình khớp lời | 20/25 |
-| Cảm xúc, nhịp kể | 13/15 |
+| Chân thực | 28/35 |
+| Hình khớp lời | 21/25 |
+| Cảm xúc, nhịp kể | 14/15 |
 
-Âm thanh: -14,4 LUFS, đúng mức. Giọng đọc chưa nghe được nên không chấm.
+Âm thanh: -14,3 LUFS, đúng mức. Giọng đọc chưa nghe được nên không chấm.
 
 ## Lỗi (tính theo giây)
-- 5-9: tay cậu bé cụt ngón và chạm thẳng vào ngọn lửa (lỗi nặng)
+- Lỗi nhẹ: 28-30 miếng khoai trên tay cậu bé hơi to lên khi đưa lên miệng
 - Lỗi nhẹ: lời kể là hai củ khoai, cảnh mở đầu có ba củ
+- Giây 5-10 đã sửa: bàn tay bình thường, chống xuống đất, không chạm lửa
 
 ## Cách sửa
-Chỉ cần tạo lại cảnh 1: cậu bé cúi thổi than, hai tay chống gối, không gần lửa. Các cảnh khác đạt, giữ nguyên. Số cảnh tính từ 0.
+Không bắt buộc.
