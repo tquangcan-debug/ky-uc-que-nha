@@ -20,7 +20,10 @@ def main():
     # khi canh KHONG co nguoi o gan; canh co nguoi dung anh tinh + may troi (an toan).
     import re
     NGUOI = re.compile(r"\b(boy|boys|girl|girls|man|men|woman|women|child|children|kid|kids|mother|father|grandmother|grandfather|brother|brothers|sister|people|villagers|students|crowd|person|family|neighbours)\b", re.I)
+    VO = re.compile(r"\b(broken|breaks?|breaking|smashed|shards?|spill\w*|falls?|falling|cracked|shatter\w*)\b", re.I)
     def an_toan(p):
+        if VO.search(p):
+            return False
         return not NGUOI.search(p) or re.search(r"\b(far away|tiny|distant|silhouette)\b", p, re.I)
     items = sorted([k for k in sc.get("kling", []) if sc.get("motion_people") or an_toan(sc["clips"][int(k["clip"])]["prompt"])],
                    key=lambda k: k["clip"])
