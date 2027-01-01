@@ -1,5 +1,3 @@
-# 27/12 11h: sua theo phieu kiem dinh
-tap-29
-tap-33
 tap-31
+tap-29
 tap-26
