@@ -1,3 +1,3 @@
-motion clip 4: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 41s)
-motion clip 1: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 35s)
+motion clip 1: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 40s)
+motion clip 6: ok (zerogpu-aoti/wan2-2-fp8da-aoti-faster, 42s)
 {"motion_clips": 2}

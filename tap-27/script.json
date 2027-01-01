@@ -11,20 +11,12 @@
  "kling": [
   {
    "clip": 0,
-   "prompt": "A girl's hands seen from behind shake a matte terracotta clay piggy bank, coins rattle inside, almost static camera. No faces, no text."
-  },
-  {
-   "clip": 4,
-   "prompt": "A clay piggy bank breaks on a straw mat, shards and faded Vietnamese paper banknotes and coins spill out, static camera. No faces, no text."
-  },
-  {
-   "clip": 6,
-   "prompt": "A girl seen from behind runs along a village lane toward a Tet market holding her mother's hand, peach blossoms, slow pan. No faces, no text."
+   "prompt": "A girl's hands gently shake a terracotta clay piggy bank, almost static camera. No faces, no text."
   }
  ],
  "clips": [
   {
-   "prompt": "close-up of the two small plain-skinned hands of one girl of about seven in a faded red knitted sweater sleeve, holding and shaking a matte unglazed terracotta clay piggy bank with two small ears, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic, the painted flowers only on the clay, nothing printed on her fingers, no face, nobody else in the frame",
+   "prompt": "close-up of the two small plain-skinned hands of one girl of about seven with faded red knitted sweater sleeves, holding a single matte unglazed terracotta clay piggy bank seen from the side in profile, with exactly one round snout at the front, exactly two small ears on top of the head, one black coin slot on its back, four short legs, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, not glossy, not plastic, no face, nobody else in the frame",
    "move": "push",
    "sfx": "",
    "voice": "Con lợn đất mua ở phiên chợ đầu năm, cả năm mình nuôi nó bằng từng đồng tiền lẻ.",
@@ -37,7 +29,7 @@
    "voice": "Tiền bà cho ăn quà, mình nhịn, gấp nhỏ lại nhét vào bụng lợn."
   },
   {
-   "prompt": "a matte unglazed terracotta clay piggy bank with two small ears, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, a black coin slot, not glossy, not plastic, sitting on a wooden shelf beside a wooden family altar, soft winter light through a window, nobody in the frame",
+   "prompt": "a single matte unglazed terracotta clay piggy bank seen from the side in profile, with exactly one round snout at the front, exactly two small ears on top of the head, one black coin slot on its back, four short legs, hand-painted with simple faded red and green flowers on a dull brick-orange body, rough clay texture, not glossy, not plastic, sitting alone on a wooden shelf beside a wooden family altar indoors, soft winter light through a window, nobody in the frame",
    "move": "pull",
    "sfx": "",
    "voice": "Tối nào cũng lắc thử, nghe xem nó đã nặng thêm chưa."
@@ -49,27 +41,27 @@
    "voice": "Đến cuối năm, mẹ gật đầu, mình mới dám giơ nó lên."
   },
   {
-   "prompt": "top view of a straw mat on the floor, a piggy bank already smashed into many broken terracotta shards with faded red and green painted flowers, the pig is broken and no longer whole, a pile of small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, crumpled, their printing blurred and unreadable, no Chinese characters, no US dollars and a few aluminium coins spilled out among the shards, nobody in the frame",
+   "prompt": "top view of a straw mat on the floor, a piggy bank smashed into many flat broken terracotta shards with faded red and green painted flowers, no whole pig, no pig head, a small pile of small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, folded small and crumpled so that no portrait or printing is visible, no Chinese characters, no US dollars among the shards, no coins, nobody in the frame",
    "move": "pull",
    "sfx": "",
    "voice": "",
    "seconds": 3
   },
   {
-   "prompt": "close-up of the two small hands of one girl smoothing out small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, crumpled, their printing blurred and unreadable, no Chinese characters, no US dollars one by one on a straw mat next to broken terracotta shards, counting, no face, only two hands visible",
+   "prompt": "close-up of the two small hands of one girl with faded red knitted sweater sleeves smoothing out small worn faded Vietnamese paper banknotes of the early 1990s in muted brown, green and purple tones, folded small and crumpled so that no portrait or printing is visible, no Chinese characters, no US dollars one by one on a straw mat next to broken terracotta shards, her hands covering the notes, no face, only two hands visible",
    "move": "push",
    "sfx": "",
    "voice": "Hai bàn tay vuốt phẳng từng tờ tiền nhàu, đếm đi đếm lại mãi vẫn chưa tin là nhiều thế."
   },
   {
-   "prompt": "a girl of about seven in a faded red knitted sweater seen from behind walking hand in hand with her mother into a crowded northern Vietnamese village Tet market in 1992, pink peach blossom branches and small kumquat trees for sale, conical hats, bamboo baskets, no lanterns, no Chinese decorations, seen from far",
+   "prompt": "exactly two people seen from behind and far away: one girl of about seven with short black hair in a faded red knitted sweater and dark trousers walking hand in hand with her mother, a Vietnamese woman about 35 with black hair tied in a low bun and a dark woolen scarf around her neck in a brown jacket, entering a northern Vietnamese village Tet market in 1992, pink peach blossom branches and small kumquat trees for sale, no lanterns, no Chinese decorations, no other children",
    "move": "pan",
    "sfx": "phao_tet",
    "voice": "",
    "seconds": 3
   },
   {
-   "prompt": "a mother seen from behind buying a small pair of red cloth shoes at a market stall, the girl beside her seen from behind",
+   "prompt": "seen from behind, a Vietnamese woman about 35 with black hair tied in a low bun and a dark woolen scarf around her neck in a brown jacket buying a small pair of red cloth shoes at a village market stall, beside her one girl of about seven with short black hair in a faded red long-sleeved knitted sweater and dark trousers, winter, no dresses, no other children",
    "move": "push",
    "sfx": "",
    "voice": "Năm ấy mình tự mua được đôi dép mới đi Tết, mẹ còn bù thêm một ít."
@@ -99,6 +91,6 @@
   ],
   "tiktok": "1992, đập con lợn đất nuôi cả năm để đi chợ Tết #kyuctuoitho #tetxua #tuoitho8x9x #pov",
   "playlist": "Tuổi thơ 8x 9x",
-  "publish": "2027-01-04T19:00:00+07:00"
+  "publish": "2027-01-04T12:00:00+07:00"
  }
 }
