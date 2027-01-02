@@ -40,7 +40,7 @@
   "tiktok": "Bảy tuổi được mẹ giao trông xe đạp giữa chợ Tết #tetxua #kyuctuoitho #langque",
   "playlist": "Tết xưa",
   "publish": "2027-01-04T19:00:00+07:00",
-  "sfx_credits": "Âm thanh (Wikimedia Commons): Rustling leaves (Gravity Sound).wav - Gravity Sound - CC BY 4.0"
+  "sfx_credits": "Âm thanh (Wikimedia Commons): Kinderen zwemmen en spelen in het Zuiderbad - SoundCloud - GvNL-Steim Workshop.ogg - GvNL-Steim Workshop - CC BY 3.0; Rustling leaves (Gravity Sound).wav - Gravity Sound - CC BY 4.0"
  },
  "clips": [
   {
@@ -50,9 +50,9 @@
    "voice": "Tết năm 1993. Bạn bảy tuổi, mẹ dựng xe ở cổng chợ, dặn: đứng đây trông xe, không được đi đâu."
   },
   {
-   "prompt": "a Vietnamese village mother about 35 with black hair tied in a low bun and a dark woolen scarf around her neck, brown jacket seen from behind walking away into the crowded village Tet market carrying a bamboo basket, one small Vietnamese boy of about seven with short black hair in a faded light blue knitted sweater and dark trousers seen from behind standing next to an old black steel men's bicycle with a rear rack and a bamboo basket tied on it at the market gate watching her go, seen from far",
+   "prompt": "one small Vietnamese boy of about seven with short black hair in a faded light blue knitted sweater and dark trousers seen from behind standing alone next to an old black steel men's bicycle with a rear rack and a bamboo basket tied on it parked on its kickstand at the gate of a crowded village Tet market, his hand resting on the saddle, the crowd far away in the background, nobody near him",
    "move": "pull",
-   "sfx": "tv_la_cay",
+   "sfx": "tv_tre_choi",
    "voice": "Cả nhà chỉ có mỗi chiếc xe ấy. Mất xe là mẹ phải đi bộ mười cây số về nhà."
   },
   {
@@ -88,7 +88,7 @@
    "voice": ""
   },
   {
-   "prompt": "a Vietnamese village mother about 35 with black hair tied in a low bun and a dark woolen scarf around her neck, brown jacket seen from a distance walking an old black steel men's bicycle with a rear rack and a bamboo basket tied on it out from between the vegetable stalls toward the market gate, one small Vietnamese boy of about seven with short black hair in a faded light blue knitted sweater and dark trousers seen from behind running toward her, exactly two people, nobody else near them",
+   "prompt": "side view of a Vietnamese village mother about 35 with black hair tied in a low bun and a dark woolen scarf around her neck, brown jacket, walking on foot beside an old black steel men's bicycle and pushing it by the handlebar with both hands in front of her, the bicycle facing forward in the direction she walks, coming out from between vegetable stalls at a village market, nobody riding the bicycle, one small boy in a faded light blue sweater running toward her in the distance",
    "move": "push",
    "sfx": "chuong_xe_dap",
    "voice": "Rồi mẹ dắt xe từ hàng rau đi ra. Thấy con mải xem, mẹ đã lặng lẽ dắt xe đi theo từ nãy."
@@ -103,8 +103,7 @@
    "prompt": "an old black steel bicycle with a rear rack leaning against a lime-washed yellow wall in a quiet village courtyard today, soft winter light, a dry peach blossom twig on the rack, nobody in the frame",
    "move": "pull",
    "sfx": "la_cay",
-   "seconds": 5,
-   "voice": "Giờ đi chợ Tết chẳng ai phải trông xe nữa. Nhưng con tò he hôm ấy, bạn nhớ mãi. Theo dõi kênh nhé."
+   "voice": "Con tò he hôm ấy, bạn nhớ mãi. Theo dõi kênh nhé."
   }
  ]
 }
