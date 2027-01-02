@@ -401,7 +401,7 @@ def main():
         yt_a = tk_a
     for a in {yt_a, tk_a}:                 # chuan -14 LUFS cho Shorts/TikTok
         ln_ = a.replace(".m4a", "_ln.m4a")
-        R.run(["ffmpeg", "-y", "-i", a, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
+        R.run(["ffmpeg", "-y", "-i", a, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.85:level=0", "-ar", "48000",
                "-c:a", "aac", "-b:a", "192k", ln_])
         os.replace(ln_, a)
     outs = {}
