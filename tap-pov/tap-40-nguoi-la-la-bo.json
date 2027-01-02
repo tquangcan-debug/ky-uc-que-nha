@@ -1,0 +1,99 @@
+{
+  "title": "Người lạ vào nhà, tôi trốn sau lưng bà. Đó là bố tôi | Ký ức tuổi thơ",
+  "banner": "1991. Một người lạ vào nhà.\nTôi trốn sau lưng bà.",
+  "banner_size": 80,
+  "banner_until": 6,
+  "thumbnail_clip": 4,
+  "thumbnail_text": "NGƯỜI LẠ\nLÀ BỐ",
+  "end_question": "Ngày bé, bạn có lần nào không nhận ra người thân?",
+  "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, authentic period details, no modern objects, no phones, no cameras, no snow, no text, no logos, no Chinese characters, northern Vietnam village in the winter of 1991, tiled-roof brick house, brick courtyard, soft overcast light",
+  "clip_seconds": 5,
+  "no_captions": true,
+  "kling": [
+    {
+      "clip": 0,
+      "prompt": "A faded green canvas rucksack drops onto a brick courtyard, a little dust rises, static camera. No text."
+    },
+    {
+      "clip": 2,
+      "prompt": "A yellow village dog in a brick courtyard lifts its head and barks, tail wagging, static camera. No text."
+    },
+    {
+      "clip": 6,
+      "prompt": "A small wooden toy truck lies on a brick floor, lamp light flickers gently, very slow push in. No text."
+    }
+  ],
+  "meta": {
+    "youtube_description": "Cuối năm 1991, một người đàn ông lạ bước vào sân nhà. Tôi chạy trốn sau lưng bà. Mãi sau mới biết, đó là bố tôi...\nNgày bé, bạn có lần nào không nhận ra người thân? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tuoitho8x9x #langque",
+    "tags": [
+      "bố đi xa về",
+      "bà và cháu",
+      "tuổi thơ 8x 9x",
+      "ký ức tuổi thơ",
+      "làng quê Việt Nam xưa",
+      "cuối năm",
+      "ký ức quê nhà"
+    ],
+    "tiktok": "Người lạ vào nhà, tôi trốn sau lưng bà. Đó là bố tôi #kyuctuoitho #tuoitho8x9x",
+    "playlist": "Tuổi thơ 8x 9x",
+    "publish": "2027-01-07T19:00:00+07:00"
+  },
+  "clips": [
+    {
+      "prompt": "close-up of a faded olive green canvas army rucksack just dropped onto a worn brick courtyard, a little dust rising, late afternoon winter light, nobody in the frame",
+      "move": "push",
+      "sfx": "",
+      "voice": "Cuối năm 1991, một người đàn ông lạ đặt cái ba lô bạc màu xuống sân nhà tôi."
+    },
+    {
+      "prompt": "a thin Vietnamese man about 35 with short black hair and a stubbly beard in a faded olive green army jacket and trousers seen from behind and far away standing at the bamboo gate of a tiled-roof brick house, a Vietnamese grandmother about seventy with grey hair tied in a low bun, no headscarf, dark brown buttoned blouse, black trousers seen far away in the doorway, exactly two people",
+      "move": "pull",
+      "sfx": "",
+      "voice": "Râu ria lởm chởm, áo bạc phếch. Tôi chạy tót ra sau lưng bà."
+    },
+    {
+      "prompt": "a yellow village dog standing alert in a brick courtyard in front of a tiled-roof house, winter light, nobody in the frame",
+      "move": "push",
+      "sfx": "",
+      "seconds": 3,
+      "voice": ""
+    },
+    {
+      "prompt": "side view from a distance: a Vietnamese grandmother about seventy with grey hair tied in a low bun, no headscarf, dark brown buttoned blouse, black trousers standing in a brick courtyard, one small Vietnamese boy of about five with short black hair in a faded red knitted sweater and dark trousers hiding behind her and clutching the back of her blouse, a thin Vietnamese man about 35 with short black hair and a stubbly beard in a faded olive green army jacket and trousers crouching a few steps away holding out one hand, exactly three people, nobody else in the frame",
+      "move": "push",
+      "sfx": "",
+      "voice": "Người ấy ngồi xổm xuống, chìa tay ra. Tôi càng bám chặt vạt áo bà."
+    },
+    {
+      "prompt": "close-up of one open adult man's palm in an olive green sleeve holding a small paper packet of peanut candy and a tiny hand-carved wooden toy truck, brick courtyard blurred behind, only one hand visible, no face",
+      "move": "push",
+      "sfx": "",
+      "voice": "Trên tay là gói kẹo lạc và chiếc ô tô gỗ nhỏ xíu."
+    },
+    {
+      "prompt": "a Vietnamese grandmother about seventy with grey hair tied in a low bun, no headscarf, dark brown buttoned blouse, black trousers seen from behind resting one hand on the head of one small Vietnamese boy of about five with short black hair in a faded red knitted sweater and dark trousers standing beside her, both facing a man far away in the courtyard, exactly three people",
+      "move": "pull",
+      "sfx": "",
+      "voice": "Bà xoa đầu tôi: bố con đấy, chào bố đi."
+    },
+    {
+      "prompt": "a small hand-carved wooden toy truck lying on a worn brick floor in the warm light of an oil lamp at night, nobody in the frame",
+      "move": "push",
+      "sfx": "",
+      "seconds": 3,
+      "voice": ""
+    },
+    {
+      "prompt": "indoors at night by an oil lamp, seen from behind: a thin Vietnamese man about 35 with short black hair and a stubbly beard in a faded olive green army jacket and trousers, a Vietnamese grandmother about seventy with grey hair tied in a low bun, no headscarf, dark brown buttoned blouse, black trousers and one small Vietnamese boy of about five with short black hair in a faded red knitted sweater and dark trousers sitting on a straw mat around a small wooden tray of rice, the boy sitting a little apart at the far end, exactly three people, nobody else in the frame",
+      "move": "push",
+      "sfx": "",
+      "voice": "Tối ấy tôi ngồi tít đầu mâm. Mãi đến khi bố gắp cho miếng thịt, tôi mới dám gọi một tiếng: bố."
+    },
+    {
+      "prompt": "an old small hand-carved wooden toy truck on a wooden shelf today, soft window light, nobody in the frame",
+      "move": "pull",
+      "sfx": "",
+      "voice": "Giờ bố đã già. Chiếc ô tô gỗ ấy tôi vẫn giữ. Theo dõi kênh nhé."
+    }
+  ]
+}
