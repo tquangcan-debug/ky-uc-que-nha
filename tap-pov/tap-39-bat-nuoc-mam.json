@@ -1,0 +1,96 @@
+{
+  "title": "Tám tuổi bưng bát nước mắm đầy từ nhà hàng xóm về | Tuổi thơ 8x 9x",
+  "banner": "1990. Bạn tám tuổi, bưng bát nước mắm\nđầy tận miệng từ nhà hàng xóm về.",
+  "banner_size": 80,
+  "banner_until": 6,
+  "thumbnail_clip": 0,
+  "thumbnail_text": "BÁT NƯỚC MẮM\nĐẦY MIỆNG",
+  "end_question": "Ngày bé bạn hay bị sai sang nhà hàng xóm xin gì?",
+  "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, authentic period details, no modern objects, no motorbikes, no phones, no cameras, no snow, no text, no logos, no Chinese characters, no close-up faces, people seen from behind or far away, correct hands with five fingers, damp packed earth paths without tyre tracks, northern Vietnam village at dusk in late autumn 1990, warm low light",
+  "clip_seconds": 5,
+  "no_captions": true,
+  "kling": [
+    {
+      "clip": 3,
+      "prompt": "A few ducks waddle across a narrow dirt path beside a pond at dusk, slow pan. No text."
+    },
+    {
+      "clip": 6,
+      "prompt": "Steam rises from a bowl of boiled water spinach beside a small bowl of fish sauce on a wooden tray, oil lamp flickers, static camera. No text."
+    }
+  ],
+  "meta": {
+    "youtube_description": "Năm 1990, mẹ sai bạn sang nhà bác hàng xóm xin bát nước mắm. Bác rót đầy tận miệng bát...\nNgày bé bạn hay bị sai sang nhà hàng xóm xin gì? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tuoitho8x9x #langque",
+    "tags": [
+      "nước mắm",
+      "hàng xóm",
+      "bữa cơm ngày ấy",
+      "tuổi thơ 8x 9x",
+      "ký ức tuổi thơ",
+      "làng quê Việt Nam xưa",
+      "mẹ",
+      "ký ức quê nhà"
+    ],
+    "tiktok": "Tám tuổi bưng bát nước mắm đầy từ nhà hàng xóm về #kyuctuoitho #tuoitho8x9x",
+    "playlist": "Tuổi thơ 8x 9x",
+    "publish": "2027-01-06T19:00:00+07:00"
+  },
+  "clips": [
+    {
+      "prompt": "close-up of the two small hands of one child in faded brown knitted sleeves holding a chipped white enamel bowl filled to the brim with amber fish sauce, the surface trembling, dusk light on a dirt path, only two hands visible, no face",
+      "move": "push",
+      "sfx": "",
+      "voice": "Năm 1990. Bạn tám tuổi, mẹ sai sang nhà bác hàng xóm xin bát nước mắm chấm rau."
+    },
+    {
+      "prompt": "close-up of two wrinkled old hands ladling amber fish sauce from a large brown glazed clay jar into a chipped white enamel bowl held by two small hands in faded brown knitted sleeves, exactly four hands visible, no faces, dusk",
+      "move": "push",
+      "sfx": "",
+      "voice": "Bác rót đầy tận miệng bát, dặn: đi từ từ thôi con."
+    },
+    {
+      "prompt": "one small Vietnamese boy of about eight with short black hair in a faded brown knitted sweater and dark shorts, barefoot seen from behind walking very slowly along a narrow dirt path beside a village pond at dusk, holding a white bowl in front of him with both hands, nobody else in the frame",
+      "move": "pull",
+      "sfx": "",
+      "voice": "Bạn đi từng bước một, mắt không rời mặt bát."
+    },
+    {
+      "prompt": "a few white ducks waddling across a narrow dirt path beside a village pond at dusk, bamboo hedge, nobody in the frame",
+      "move": "push",
+      "sfx": "nuoc",
+      "seconds": 3,
+      "voice": ""
+    },
+    {
+      "prompt": "close-up of the small bare feet of one child stopping suddenly on a damp dirt path, a few drops of amber fish sauce splashing onto the ground in front of the toes, no face",
+      "move": "push",
+      "sfx": "",
+      "voice": "Một con vịt chạy ngang, bạn khựng lại, nước mắm sóng sánh ra ngoài."
+    },
+    {
+      "prompt": "one small Vietnamese boy of about eight with short black hair in a faded brown knitted sweater and dark shorts, barefoot seen from behind standing at the bamboo gate of a small tiled-roof house at dusk, holding a half-full white bowl with both hands, his mother far away in the lit doorway, exactly two people",
+      "move": "pull",
+      "sfx": "",
+      "voice": "Về đến cổng, bát chỉ còn hơn một nửa. Bạn sợ bị mắng."
+    },
+    {
+      "prompt": "a wooden tray on a straw mat at dusk with a bowl of boiled water spinach, steaming, a half-full chipped white enamel bowl of fish sauce, two rice bowls and chopsticks, oil lamp light, nobody in the frame",
+      "move": "push",
+      "sfx": "",
+      "seconds": 3,
+      "voice": ""
+    },
+    {
+      "prompt": "a Vietnamese village mother about 35 with black hair tied in a low bun and a dark woolen scarf around her neck, brown blouse and one small Vietnamese boy of about eight with short black hair in a faded brown knitted sweater and dark shorts, barefoot seen from behind sitting together on a straw mat around a small wooden tray of rice and boiled water spinach by an oil lamp, exactly two people, nobody else in the frame",
+      "move": "push",
+      "sfx": "",
+      "voice": "Mẹ nhìn bát rồi cười: bác biết con thế nào cũng đổ, nên mới rót đầy thế đấy."
+    },
+    {
+      "prompt": "a glass bottle of fish sauce on a kitchen shelf today next to an old chipped white enamel bowl, soft light, nobody in the frame",
+      "move": "pull",
+      "sfx": "",
+      "voice": "Giờ nước mắm mua cả chai. Nhưng chẳng bát nào đầy như bát ngày ấy. Theo dõi kênh nhé."
+    }
+  ]
+}
