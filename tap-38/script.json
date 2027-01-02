@@ -13,10 +13,6 @@
   {
    "clip": 2,
    "prompt": "Rain drops fall on broad banana leaves and a small village pond, ripples spread, static camera. No text."
-  },
-  {
-   "clip": 5,
-   "prompt": "Rain water drips from a tiled roof edge onto a wet wooden school desk by a window, static camera. No text."
   }
  ],
  "meta": {
@@ -41,7 +37,7 @@
    "prompt": "seen from behind at a tiled-roof porch in drizzle, two wrinkled old hands of a grandmother in dark brown sleeves tying the two corners of a worn clear plastic sheet into a knot at the front of a small child's neck, the plastic draped loosely over the child's back and satchel like a hooded cape, the child's black hair and the back of his head uncovered and clearly visible, the plastic never covers the face or the head tightly, only the grandmother's two hands visible",
    "move": "push",
    "sfx": "mua",
-   "voice": "Sáng mưa phùn năm 1991, bà lấy mảnh ni lông trùm kín đầu tôi, túm lại sau gáy."
+   "voice": "Sáng mưa phùn năm 1991, bà choàng mảnh ni lông lên vai tôi, buộc túm lại sau gáy."
   },
   {
    "prompt": "one small Vietnamese boy of about seven with short black hair in a faded dark blue jacket and dark trousers, a canvas school satchel on his back seen from behind walking alone along a wet narrow village lane between bamboo hedges, a worn clear plastic sheet draped over his head and satchel like a cape, drizzle, nobody else in the frame",
@@ -79,7 +75,7 @@
    "prompt": "a Vietnamese grandmother about seventy with grey hair tied in a low bun, no headscarf, dark brown buttoned blouse, black trousers seen from behind sitting on a low stool at the gate of a tiled-roof brick house in afternoon rain, a wet brown jute sack folded over her head and shoulders, a bamboo shoulder pole and two empty round baskets beside her, nobody else in the frame",
    "move": "push",
    "sfx": "mua",
-   "voice": "Chiều về, bà ngồi ở cổng, trên đầu trùm cái bao tải ướt sũng."
+   "voice": "Chiều về, bà ngồi ở cổng, trên vai khoác mỗi mảnh bao tải ướt sũng."
   },
   {
    "prompt": "close-up of two empty round bamboo market baskets with wet straw inside, lying under a dripping porch, a loose rope that once tied a cover, nobody in the frame",
