@@ -1,6 +1,6 @@
 [render] ElevenLabs con 182 ky tu, tap can 539: dung giong mien phi
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/287 [00:00<?, ?it/s]Loading weights: 100%|██████████| 287/287 [00:00<00:00, 7320.08it/s]
+Loading weights:   0%|          | 0/287 [00:00<?, ?it/s]Loading weights: 100%|██████████| 287/287 [00:00<00:00, 7142.35it/s]
 [render] ffmpeg -y -i jobs/tap/motion/clip_01.mp4 -an -vf ...
 [render] clip 1: dung video AI chuyen dong that
 [render] ffmpeg -y -i jobs/tap/motion/clip_06.mp4 -an -vf ...
