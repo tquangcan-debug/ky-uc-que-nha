@@ -25,12 +25,12 @@ def main():
         if VO.search(p):
             return False
         return not NGUOI.search(p)
-    items = sorted([k for k in sc.get("kling", []) if sc.get("motion_people") or an_toan(sc["clips"][int(k["clip"])]["prompt"])],
+    items = sorted([k for k in sc.get("kling", []) if not sc["clips"][int(k["clip"])].get("no_motion") and (sc.get("motion_people") or an_toan(sc["clips"][int(k["clip"])]["prompt"]))],
                    key=lambda k: k["clip"])
     have = {int(k["clip"]) for k in items}
     # con han muc thi lam them cac canh khac (chuyen dong nhe, tu nhien), uu tien canh dau video
     for i, c in enumerate(sc["clips"]):
-        if i not in have and not c.get("cta") and "today" not in c["prompt"] and an_toan(c["prompt"]):
+        if i not in have and not c.get("no_motion") and not c.get("cta") and "today" not in c["prompt"] and an_toan(c["prompt"]):
             items.append({"clip": i, "prompt": "Subtle natural motion in the scene: " + c["prompt"] +
                           ". Gentle slow camera movement, light breeze, realistic. No faces, no text."})
     os.makedirs(os.path.join(job, "motion"), exist_ok=True)
