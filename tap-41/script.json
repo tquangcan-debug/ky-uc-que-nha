@@ -1,0 +1,99 @@
+{
+ "title": "Mẹ gọi: Tết này con có về không? | Ngóng Tết",
+ "banner": "Bạn đang ở xa quê.\nMẹ gọi: Tết này con có về không?",
+ "banner_size": 80,
+ "banner_until": 6,
+ "thumbnail_clip": 1,
+ "thumbnail_text": "TẾT NÀY\nCON CÓ VỀ?",
+ "end_question": "Tết này bạn có về quê không?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, cinematic, no text, no readable words, no logos, no Chinese characters, no snow",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 2,
+   "prompt": "City traffic lights streak along a wet street at night seen from a high window, slow pan. No text."
+  },
+  {
+   "clip": 5,
+   "prompt": "Firewood flames flicker under a large black pot steaming in a village kitchen at night, static camera. No text."
+  },
+  {
+   "clip": 8,
+   "prompt": "A peach blossom branch sways gently at a village gate at dusk, very slow push in. No text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "Chín giờ tối ở thành phố, điện thoại rung. Mẹ hỏi câu năm nào cũng hỏi: Tết này con có về không?\nTết này bạn có về quê không? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #ngongtet #tetxaque #kyucquenha",
+  "tags": [
+   "Tết xa quê",
+   "mẹ gọi điện",
+   "về quê ăn Tết",
+   "ngóng Tết",
+   "Tết 2027",
+   "người xa quê",
+   "ký ức quê nhà"
+  ],
+  "tiktok": "Mẹ gọi: Tết này con có về không? #ngongtet #tetxaque #kyucquenha",
+  "playlist": "Tết xưa",
+  "publish": "2027-01-08T19:00:00+07:00"
+ },
+ "clips": [
+  {
+   "prompt": "close-up of a smartphone lying face up and vibrating on a small wooden desk in a dim rented room at night, the screen glowing with a blank bright call screen and no readable text, a mug and keys beside it, nobody in the frame",
+   "move": "push",
+   "sfx": "",
+   "voice": "Chín giờ tối, điện thoại rung. Là mẹ."
+  },
+  {
+   "prompt": "a Vietnamese man about 28 with short black hair in a grey hoodie seen from behind standing at the window of a small rented room in Ho Chi Minh City at night, holding a phone to his ear, city lights outside, nobody else in the frame",
+   "move": "push",
+   "sfx": "",
+   "voice": "Mẹ hỏi câu năm nào cũng hỏi: Tết này con có về không?"
+  },
+  {
+   "prompt": "a wet city street at night seen from a high window of a rented room, streaks of traffic lights, tall buildings, nobody close",
+   "move": "pull",
+   "sfx": "mua",
+   "seconds": 3,
+   "voice": ""
+  },
+  {
+   "prompt": "a half-packed black backpack lying open on a narrow bed in a small rented room at night, folded clothes beside it, warm desk lamp, nobody in the frame",
+   "move": "push",
+   "sfx": "",
+   "voice": "Năm nay không có ba mươi. Mẹ dặn: hai mươi chín đã giao thừa rồi, con về sớm một hôm."
+  },
+  {
+   "prompt": "a northern Vietnamese village kitchen at night in 1992, a Vietnamese village mother about 35 with black hair tied in a low bun and a dark woolen scarf around her neck, brown blouse seen from behind sitting on a low stool feeding firewood under a large black pot of boiling bánh chưng, warm firelight, nobody else in the frame",
+   "move": "pull",
+   "sfx": "lua_chay",
+   "voice": "Tôi nhớ những năm bé, đêm cuối năm mẹ ngồi canh nồi bánh chưng đến khuya."
+  },
+  {
+   "prompt": "close-up of firewood flames under a large black pot steaming in a village kitchen at night, nobody in the frame",
+   "move": "push",
+   "sfx": "lua_chay",
+   "seconds": 3,
+   "voice": ""
+  },
+  {
+   "prompt": "a Vietnamese man about 28 with short black hair in a grey hoodie seen from behind sitting at a small desk in a rented room at night looking at a laptop screen glowing with a blank white page and no readable text, nobody else in the frame",
+   "move": "push",
+   "sfx": "",
+   "voice": "Tôi mở máy tìm vé tàu. Chỉ còn vé ngồi cứng chuyến đêm."
+  },
+  {
+   "prompt": "a Vietnamese man about 28 with short black hair in a grey hoodie seen from behind at the window of a rented room at night, phone at his ear, his free hand resting on the window frame, city lights, nobody else in the frame",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Tôi bảo mẹ: con về. Đầu dây bên kia im một lúc, rồi mẹ cười."
+  },
+  {
+   "prompt": "the bamboo gate of a small tiled-roof brick house in a northern Vietnamese village at dusk, a blossoming pink peach branch beside it, a warm light in the doorway, nobody in the frame",
+   "move": "push",
+   "sfx": "la_cay",
+   "voice": "Chưa đầy một tháng nữa là Tết. Bạn đã có vé về nhà chưa? Theo dõi kênh nhé."
+  }
+ ]
+}
