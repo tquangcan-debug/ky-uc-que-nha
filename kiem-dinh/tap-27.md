@@ -1,25 +1,26 @@
 # Tập 27: Con lợn đất nuôi cả năm chờ Tết · 1992
 
-Chấm lần 3, bản dựng lại ngày 02/01/2027.
+Chấm lần 4, bản dựng lại ngày 02/01/2027 (cảnh 5 mới).
 
-KẾT LUẬN: KHÔNG ĐẠT
-ĐIỂM: 79/100
-MÃ VIDEO: dc07305a34a38695dd49b5b77d5fe4843f80d5f62191c23854d82fc445185302
+KẾT LUẬN: ĐẠT
+ĐIỂM: 84/100
+MÃ VIDEO: 3ed29d39cf07c4ef77dd840a0b165922dae9d06c1409ff46ed5179675f60e6b2
 
 | Mục | Điểm |
 |---|---|
 | 3 giây đầu | 21/25 |
-| Chân thực | 24/35 |
-| Hình khớp lời | 21/25 |
+| Chân thực | 28/35 |
+| Hình khớp lời | 22/25 |
 | Cảm xúc, nhịp kể | 13/15 |
 
 Âm thanh: -14,4 LUFS, đúng mức. Giọng đọc chưa nghe được nên không chấm.
 
 ## Lỗi (tính theo giây)
-- 27-34: bốn tờ tiền in chân dung người lạ, nhìn rõ suốt 7 giây; người xem nhận ra ngay không phải tiền Việt Nam (lỗi nặng)
-- Lỗi nhẹ: 24-27 cũng có một tờ lộ chân dung
+- Đã sửa tốt: 27-34 hai bàn tay trẻ em bình thường, tiền gấp thành xấp nhỏ, không còn lộ chân dung
+- Lỗi nhẹ: 24-27 còn một tờ lộ chân dung ở góc phải, khoảng 3 giây
 - Lỗi nhẹ: lợn mỗi cảnh một dáng
-- Đã sửa tốt: cảnh mở đầu, lợn vỡ, hai mẹ con đi chợ, mua dép
+- Lỗi nhẹ: khoảng giây 58 có mảng xanh đậm ở mép phải, giống một người bị cắt
+- Lỗi nhẹ: lời cuối hẹn tập sau là tờ lịch cuối năm, cần khớp với tập đăng kế tiếp
 
 ## Cách sửa
-Chỉ cần tạo lại cảnh 5: tiền gấp nhỏ thành xấp hoặc cuộn tròn trong lòng bàn tay, chỉ thấy cạnh giấy, không lộ mặt tiền. Các cảnh khác giữ nguyên. Số cảnh tính từ 0.
+Không bắt buộc sửa.
