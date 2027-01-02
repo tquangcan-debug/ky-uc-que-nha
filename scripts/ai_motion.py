@@ -24,7 +24,7 @@ def main():
     def an_toan(p):
         if VO.search(p):
             return False
-        return not NGUOI.search(p) or re.search(r"\b(far away|tiny|distant|silhouette)\b", p, re.I)
+        return not NGUOI.search(p)
     items = sorted([k for k in sc.get("kling", []) if sc.get("motion_people") or an_toan(sc["clips"][int(k["clip"])]["prompt"])],
                    key=lambda k: k["clip"])
     have = {int(k["clip"]) for k in items}
