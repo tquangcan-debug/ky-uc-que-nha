@@ -37,7 +37,7 @@
   },
   "clips": [
     {
-      "prompt": "close-up of two wrinkled old hands of a grandmother in a dark brown sleeve spreading a worn clear plastic sheet over the head and shoulders of a small child seen from behind in a faded dark blue jacket, drizzle, tiled-roof porch, only the grandmother's two hands visible, no faces",
+      "prompt": "seen from behind at a tiled-roof porch in drizzle, two wrinkled old hands of a grandmother in dark brown sleeves tying the two corners of a worn clear plastic sheet into a knot at the front of a small child's neck, the plastic draped loosely over the child's back and satchel like a hooded cape, the child's black hair and the back of his head uncovered and clearly visible, the plastic never covers the face or the head tightly, only the grandmother's two hands visible",
       "move": "push",
       "sfx": "mua",
       "voice": "Sáng mưa phùn năm 1991, bà lấy mảnh ni lông trùm kín đầu tôi, túm lại sau gáy."
@@ -49,7 +49,7 @@
       "voice": "Tôi bảy tuổi, lùi lũi đi như cái bánh chưng biết đi."
     },
     {
-      "prompt": "broad green banana leaves and a small village pond in drizzle, rain drops and ripples, grey light, nobody in the frame",
+      "prompt": "broad green banana leaves beside a small pond in a northern Vietnamese delta village in drizzle, low tiled-roof brick houses behind, no stilt houses, no wooden houses on stilts, rain ripples, grey light, nobody in the frame",
       "move": "push",
       "sfx": "mua",
       "seconds": 3,
@@ -62,7 +62,7 @@
       "voice": "Đến cổng trường, lũ bạn chỉ trỏ cười ầm lên."
     },
     {
-      "prompt": "close-up of the two small hands of one child in faded dark blue sleeves stuffing a crumpled clear plastic sheet into an old canvas school satchel, rain drops on the canvas, only two hands visible, no face",
+      "prompt": "close-up of exactly two small hands of one child in faded dark blue sleeves stuffing a crumpled clear plastic sheet into an old canvas school satchel lying on a wet bench, rain drops on the canvas, exactly two hands and no other hands in the frame, no face",
       "move": "push",
       "sfx": "mua",
       "voice": "Tôi giật phăng mảnh ni lông, nhét vào cặp, đội mưa chạy vào lớp."
