@@ -1,0 +1,110 @@
+{
+ "title": "Bảy tuổi được mẹ giao trông xe đạp giữa chợ Tết | Tết xưa",
+ "banner": "1993. Bạn bảy tuổi, được giao\ntrông chiếc xe đạp duy nhất của nhà.",
+ "banner_size": 80,
+ "banner_until": 6,
+ "thumbnail_clip": 4,
+ "thumbnail_text": "TRÔNG XE\nGIỮA CHỢ TẾT",
+ "end_question": "Ngày bé bạn có bị giao trông xe ở chợ không?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, northern Vietnam countryside in the winter before Tet 1993, authentic period details, no modern objects, no motorbikes, no phones, no cameras, no snow, no text, no logos, no Chinese characters, no red lanterns, no close-up faces, people seen from behind or far away, correct hands with five fingers, soft overcast winter daylight",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 2,
+   "prompt": "A crowded village Tet market seen from far, peach blossom branches sway in the wind, slow pan. No faces, no text."
+  },
+  {
+   "clip": 5,
+   "prompt": "An empty patch of earth at a market gate, a peach blossom petal drifts on the ground in the wind, static camera. No text."
+  },
+  {
+   "clip": 9,
+   "prompt": "An old bicycle leaning on a yellow wall, a dry twig trembles in the wind, soft light, very slow push in. No text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "Tết năm 1993, mẹ giao cho bạn trông chiếc xe đạp duy nhất của nhà ở cổng chợ. Bạn chỉ ngó ông cụ nặn tò he một chút...\nNgày bé bạn có bị giao trông xe ở chợ không? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #tetxua #kyuctuoitho #langque",
+  "tags": [
+   "chợ Tết",
+   "tò he",
+   "xe đạp",
+   "Tết xưa",
+   "tuổi thơ 8x 9x",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "ngóng Tết",
+   "mẹ",
+   "ký ức quê nhà"
+  ],
+  "tiktok": "Bảy tuổi được mẹ giao trông xe đạp giữa chợ Tết #tetxua #kyuctuoitho #langque",
+  "playlist": "Tết xưa",
+  "publish": "2027-01-04T19:00:00+07:00",
+  "sfx_credits": "Âm thanh (Wikimedia Commons): Rustling leaves (Gravity Sound).wav - Gravity Sound - CC BY 4.0"
+ },
+ "clips": [
+  {
+   "prompt": "close-up of the two small hands of one small Vietnamese boy of about seven with short black hair in a faded light blue knitted sweater and dark trousers gripping the worn rubber handlebar grips of an old black steel men's bicycle with a rear rack and a bamboo basket tied on it, parked on its kickstand at the gate of a crowded northern Vietnamese village Tet market in 1993, pink peach blossom branches blurred in the background, no face, only two hands visible",
+   "move": "push",
+   "sfx": "chuong_xe_dap",
+   "voice": "Tết năm 1993. Bạn bảy tuổi, mẹ dựng xe ở cổng chợ, dặn: đứng đây trông xe, không được đi đâu."
+  },
+  {
+   "prompt": "a Vietnamese village mother about 35 with black hair tied in a low bun and a dark woolen scarf around her neck, brown jacket seen from behind walking away into the crowded village Tet market carrying a bamboo basket, one small Vietnamese boy of about seven with short black hair in a faded light blue knitted sweater and dark trousers seen from behind standing next to an old black steel men's bicycle with a rear rack and a bamboo basket tied on it at the market gate watching her go, seen from far",
+   "move": "pull",
+   "sfx": "tv_la_cay",
+   "voice": "Cả nhà chỉ có mỗi chiếc xe ấy. Mất xe là mẹ phải đi bộ mười cây số về nhà."
+  },
+  {
+   "prompt": "wide view of a crowded northern Vietnamese village Tet market in 1993 seen from far, stalls of pink peach blossom branches and small kumquat trees, conical hats, bamboo baskets, no lanterns, no Chinese decorations, no people close to the camera",
+   "move": "push",
+   "sfx": "tre_choi",
+   "seconds": 3,
+   "voice": ""
+  },
+  {
+   "prompt": "close-up of the two wrinkled hands of an old man shaping a small colourful rice-dough figurine of a rooster on a bamboo stick, a wooden tray of coloured dough pieces and finished red, yellow and green rice-dough figurines of a buffalo and a rooster stuck on bamboo sticks in a bundle of straw, market background blurred, only two hands visible, no face",
+   "move": "push",
+   "sfx": "tv_la_cay",
+   "voice": "Cách ba bước chân, một ông cụ đang nặn tò he. Con gà, con trâu, vàng đỏ xanh đủ màu."
+  },
+  {
+   "prompt": "one small Vietnamese boy of about seven with short black hair in a faded light blue knitted sweater and dark trousers seen from behind crouching in front of a rice-dough figurine seller's small wooden tray at the market, watching closely, the seller seen only as two hands, nobody else in the frame",
+   "move": "pull",
+   "sfx": "",
+   "voice": "Bạn chỉ định ngó một chút thôi."
+  },
+  {
+   "prompt": "an empty patch of dry earth at the gate of a village market where a bicycle had stood, only a faint tyre mark and a fallen peach blossom petal on the ground, nobody in the frame",
+   "move": "push",
+   "sfx": "",
+   "voice": "Lúc quay lại, chỗ dựng xe trống trơn."
+  },
+  {
+   "prompt": "one small Vietnamese boy of about seven with short black hair in a faded light blue knitted sweater and dark trousers seen from behind standing alone and frozen at the empty market gate, his two arms hanging down at his sides, crowd blurred far away, nobody near him",
+   "move": "pull",
+   "sfx": "",
+   "seconds": 3,
+   "voice": ""
+  },
+  {
+   "prompt": "a Vietnamese village mother about 35 with black hair tied in a low bun and a dark woolen scarf around her neck, brown jacket seen from a distance walking an old black steel men's bicycle with a rear rack and a bamboo basket tied on it out from between the vegetable stalls toward the market gate, one small Vietnamese boy of about seven with short black hair in a faded light blue knitted sweater and dark trousers seen from behind running toward her, exactly two people, nobody else near them",
+   "move": "push",
+   "sfx": "chuong_xe_dap",
+   "voice": "Rồi mẹ dắt xe từ hàng rau đi ra. Thấy con mải xem, mẹ đã lặng lẽ dắt xe đi theo từ nãy."
+  },
+  {
+   "prompt": "close-up of a woman's hand giving a small red and yellow rice-dough rooster figurine on a bamboo stick to a small child's hand, a faded light blue knitted sleeve on the child's wrist, market background blurred, exactly two hands visible, no faces",
+   "move": "push",
+   "sfx": "tv_la_cay",
+   "voice": "Mẹ không mắng. Mẹ mua cho bạn một con tò he, rồi đèo về."
+  },
+  {
+   "prompt": "an old black steel bicycle with a rear rack leaning against a lime-washed yellow wall in a quiet village courtyard today, soft winter light, a dry peach blossom twig on the rack, nobody in the frame",
+   "move": "pull",
+   "sfx": "la_cay",
+   "seconds": 5,
+   "voice": "Giờ đi chợ Tết chẳng ai phải trông xe nữa. Nhưng con tò he hôm ấy, bạn nhớ mãi. Theo dõi kênh nhé."
+  }
+ ]
+}
