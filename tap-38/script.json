@@ -1,0 +1,97 @@
+{
+ "title": "Bà trùm ni lông cho tôi đi học, tôi giật ra giữa đường | Tuổi thơ 8x 9x",
+ "banner": "1991. Bà trùm ni lông cho tôi đi học.\nĐến cổng trường, tôi giật ra.",
+ "banner_size": 80,
+ "banner_until": 6,
+ "thumbnail_clip": 1,
+ "thumbnail_text": "MẢNH NI LÔNG\nCỦA BÀ",
+ "end_question": "Ngày bé, ai trùm áo mưa cho bạn đi học?",
+ "style": "Photorealistic photograph, realistic true-to-life colors, slightly faded like an old memory, authentic period details, no modern objects, no motorbikes, no phones, no cameras, no snow, no text, no logos, no Chinese characters, no close-up faces, people seen from behind or far away, correct hands with five fingers, damp packed earth paths without tyre tracks, northern Vietnam village in a drizzly winter of 1991, grey wet light",
+ "clip_seconds": 5,
+ "no_captions": true,
+ "kling": [
+  {
+   "clip": 2,
+   "prompt": "Rain drops fall on broad banana leaves and a small village pond, ripples spread, static camera. No text."
+  },
+  {
+   "clip": 5,
+   "prompt": "Rain water drips from a tiled roof edge onto a wet wooden school desk by a window, static camera. No text."
+  }
+ ],
+ "meta": {
+  "youtube_description": "Sáng mưa phùn năm 1991, bà trùm mảnh ni lông cho tôi đi học. Đến cổng trường, lũ bạn cười, tôi giật phăng ra...\nNgày bé, ai trùm áo mưa cho bạn đi học? Kể mình nghe nhé.\n\nHình ảnh và giọng đọc được tái hiện bằng AI dựa trên tư liệu và ký ức.\nGiọng đọc: AI tổng hợp tiếng Việt\n\n#Shorts #kyuctuoitho #tuoitho8x9x #langque",
+  "tags": [
+   "bà và cháu",
+   "áo mưa ni lông",
+   "đi học ngày mưa",
+   "tuổi thơ 8x 9x",
+   "ký ức tuổi thơ",
+   "làng quê Việt Nam xưa",
+   "bà nội",
+   "ký ức quê nhà"
+  ],
+  "tiktok": "Bà trùm ni lông cho tôi đi học, tôi giật ra giữa đường #kyuctuoitho #tuoitho8x9x",
+  "playlist": "Tuổi thơ 8x 9x",
+  "publish": "2027-01-05T19:00:00+07:00",
+  "sfx_credits": "Âm thanh (Wikimedia Commons): Rustling leaves (Gravity Sound).wav - Gravity Sound - CC BY 4.0"
+ },
+ "clips": [
+  {
+   "prompt": "close-up of two wrinkled old hands of a grandmother in a dark brown sleeve spreading a worn clear plastic sheet over the head and shoulders of a small child seen from behind in a faded dark blue jacket, drizzle, tiled-roof porch, only the grandmother's two hands visible, no faces",
+   "move": "push",
+   "sfx": "mua",
+   "voice": "Sáng mưa phùn năm 1991, bà lấy mảnh ni lông trùm kín đầu tôi, túm lại sau gáy."
+  },
+  {
+   "prompt": "one small Vietnamese boy of about seven with short black hair in a faded dark blue jacket and dark trousers, a canvas school satchel on his back seen from behind walking alone along a wet narrow village lane between bamboo hedges, a worn clear plastic sheet draped over his head and satchel like a cape, drizzle, nobody else in the frame",
+   "move": "pull",
+   "sfx": "mua",
+   "voice": "Tôi bảy tuổi, lùi lũi đi như cái bánh chưng biết đi."
+  },
+  {
+   "prompt": "broad green banana leaves and a small village pond in drizzle, rain drops and ripples, grey light, nobody in the frame",
+   "move": "push",
+   "sfx": "mua",
+   "seconds": 3,
+   "voice": ""
+  },
+  {
+   "prompt": "one small Vietnamese boy of about seven with short black hair in a faded dark blue jacket and dark trousers, a canvas school satchel on his back seen from behind with a clear plastic sheet over his head standing at a village school gate with old wooden doors, three other children in dark jackets far ahead by the classroom pointing toward him, drizzle",
+   "move": "push",
+   "sfx": "tre_choi",
+   "voice": "Đến cổng trường, lũ bạn chỉ trỏ cười ầm lên."
+  },
+  {
+   "prompt": "close-up of the two small hands of one child in faded dark blue sleeves stuffing a crumpled clear plastic sheet into an old canvas school satchel, rain drops on the canvas, only two hands visible, no face",
+   "move": "push",
+   "sfx": "mua",
+   "voice": "Tôi giật phăng mảnh ni lông, nhét vào cặp, đội mưa chạy vào lớp."
+  },
+  {
+   "prompt": "an old wooden school desk by an open wooden window in a village classroom, rain drops on the desk, an exercise book with wet smudged blue ink pages, nobody in the frame",
+   "move": "pull",
+   "sfx": "mua",
+   "seconds": 3,
+   "voice": ""
+  },
+  {
+   "prompt": "a Vietnamese grandmother about seventy with grey hair tied in a low bun, no headscarf, dark brown buttoned blouse, black trousers seen from behind sitting on a low stool at the gate of a tiled-roof brick house in afternoon rain, a wet brown jute sack folded over her head and shoulders, a bamboo shoulder pole and two empty round baskets beside her, nobody else in the frame",
+   "move": "push",
+   "sfx": "mua",
+   "voice": "Chiều về, bà ngồi ở cổng, trên đầu trùm cái bao tải ướt sũng."
+  },
+  {
+   "prompt": "close-up of two empty round bamboo market baskets with wet straw inside, lying under a dripping porch, a loose rope that once tied a cover, nobody in the frame",
+   "move": "pull",
+   "sfx": "tv_la_cay",
+   "voice": "Mãi sau tôi mới biết, đó là tấm ni lông bà vẫn che thúng hàng đi chợ. Sáng ấy, bà nhường nó cho tôi."
+  },
+  {
+   "prompt": "a neatly folded old clear plastic sheet on a wooden shelf by a window with rain outside today, soft grey light, nobody in the frame",
+   "move": "push",
+   "sfx": "mua",
+   "voice": "Giờ tôi có đủ áo mưa. Chỉ là không còn ai trùm cho mình nữa. Theo dõi kênh nhé."
+  }
+ ]
+}
