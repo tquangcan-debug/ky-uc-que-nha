@@ -37,13 +37,13 @@
   },
   "clips": [
     {
-      "prompt": "close-up of the two small hands of one child in faded brown knitted sleeves holding a chipped white enamel bowl filled to the brim with amber fish sauce, the surface trembling, dusk light on a dirt path, only two hands visible, no face",
+      "prompt": "close-up of a chipped white enamel bowl filled to the brim with amber fish sauce standing alone on a worn brick doorstep at dusk, the surface of the sauce trembling with a tiny ripple, no hands, no people, nobody in the frame",
       "move": "push",
       "sfx": "",
       "voice": "Năm 1990. Bạn tám tuổi, mẹ sai sang nhà bác hàng xóm xin bát nước mắm chấm rau."
     },
     {
-      "prompt": "close-up of two wrinkled old hands ladling amber fish sauce from a large brown glazed clay jar into a chipped white enamel bowl held by two small hands in faded brown knitted sleeves, exactly four hands visible, no faces, dusk",
+      "prompt": "close-up of a thin stream of amber fish sauce pouring from the lip of a large brown glazed clay jar into a chipped white enamel bowl standing on a wooden table, dusk light, no hands visible, no people, nobody in the frame",
       "move": "push",
       "sfx": "",
       "voice": "Bác rót đầy tận miệng bát, dặn: đi từ từ thôi con."
@@ -68,13 +68,13 @@
       "voice": "Một con vịt chạy ngang, bạn khựng lại, nước mắm sóng sánh ra ngoài."
     },
     {
-      "prompt": "one small Vietnamese boy of about eight with short black hair in a faded brown knitted sweater and dark shorts, barefoot seen from behind standing at the bamboo gate of a small tiled-roof house at dusk, holding a half-full white bowl with both hands, his mother far away in the lit doorway, exactly two people",
+      "prompt": "one small Vietnamese boy of about eight with short black hair in a faded brown knitted sweater and dark shorts, barefoot, seen from behind standing still at the bamboo gate of a small tiled-roof house at dusk, his arms held in front of his body so that nothing in his hands is visible, the lit doorway far away, nobody else in the frame",
       "move": "pull",
       "sfx": "",
       "voice": "Về đến cổng, bát chỉ còn hơn một nửa. Bạn sợ bị mắng."
     },
     {
-      "prompt": "a wooden tray on a straw mat at dusk with a bowl of boiled water spinach, steaming, a half-full chipped white enamel bowl of fish sauce, two rice bowls and chopsticks, oil lamp light, nobody in the frame",
+      "prompt": "indoors at night, a small wooden tray on a straw mat in front of a dark earthen wall, a bowl of steaming boiled water spinach, a half-full chipped white enamel bowl of fish sauce, two rice bowls and chopsticks, warm oil lamp light, no window, no road, no people, no hands",
       "move": "push",
       "sfx": "",
       "seconds": 3,
@@ -87,7 +87,7 @@
       "voice": "Mẹ nhìn bát rồi cười: bác biết con thế nào cũng đổ, nên mới rót đầy thế đấy."
     },
     {
-      "prompt": "a glass bottle of fish sauce on a kitchen shelf today next to an old chipped white enamel bowl, soft light, nobody in the frame",
+      "prompt": "a clear glass bottle of amber fish sauce and an old chipped white enamel bowl side by side on a wooden kitchen shelf against a plain wall today, soft light, no people, no hands, nobody in the frame",
       "move": "pull",
       "sfx": "",
       "voice": "Giờ nước mắm mua cả chai. Nhưng chẳng bát nào đầy như bát ngày ấy. Theo dõi kênh nhé."
